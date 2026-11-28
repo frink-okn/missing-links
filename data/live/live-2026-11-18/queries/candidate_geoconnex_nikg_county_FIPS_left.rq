@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 <http://gnis-ld.org/lod/gnis/ontology/county> ?v2 . } BIND(REPLACE(STR(?v2),'^.*/counties/([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0) FILTER(STR(?k0) = "http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.17031") } LIMIT 1

@@ -1,0 +1,52 @@
+{
+ "note": "Pinned evidence. Regenerate with scripts/snapshot_connection_map.py; never edit these files by hand.",
+ "default_snapshots": {
+  "catalog": "catalog-2026-11-18",
+  "map": "map-2026-10-15c",
+  "ablation": "ablation-2026-11-19",
+  "live": "live-2026-11-18"
+ },
+ "sources": {
+  "catalog-2026-11-18": {
+   "kind": "crosswalk catalog",
+   "origin": "NewAnalysis/live_catalog_2026-11-18/current_crosswalks.json",
+   "sha256": "73409dd7f79e5a8cd757fe57c3b9f251f69ee2605a942148747fd20352f999d1",
+   "catalog_url": "https://raw.githubusercontent.com/sbl-sdsc/mcp-okn/main/metadata/crosswalks.json",
+   "catalog_commit": "e3026853fa2cab13b1e303cdd0a59798898ebe23",
+   "catalog_verified_on": "2026-11-09",
+   "retrieved": "2026-11-18"
+  },
+  "map-2026-10-15c": {
+   "kind": "computed connection map",
+   "origin": "okn_connection_map/runs/2026-10-15c",
+   "sha256": {
+    "map.json": "0c968bf04c1e8e8bbf4377d871e1ab0e503f9b63392c9c467e8a6fbe598454e2",
+    "plan.json": "71d1512dafb08c70986216c17d3b2ad6a52298f410061f4a7eb470cf6255d03d",
+    "keysets_state.json": "907bf384a8ff08e03b3bc70ce2c2e79ebb36319d4945b49c13df0f966825fddb",
+    "profile.json": "ddb81fc6721ac81fcee3cc2dfc8b98e47d06cc625e630fb53f3ef9753cc5edb4"
+   },
+   "profiled_at": "2026-10-16T00:00:50+00:00",
+   "key_schemes_exported": [
+    "state_FIPS"
+   ]
+  },
+  "ablation-2026-11-19": {
+   "kind": "re-extraction (ablation)",
+   "origin": "NewAnalysis/ablation_release_2026-11-19",
+   "sha256": {
+    "pair_scheme_coverage.csv": "b55612b3f44847ffe5ff6915bf2c4eb9ad7cdda17b6f74562c1b19e418c4106a",
+    "endpoint_status_change.csv": "3533fa4ae252377d6f5ceaad07486a3590a00f6b833a47ff85760c5deafe93b4"
+   }
+  },
+  "live-2026-11-18": {
+   "kind": "live query audit",
+   "origin": "NewAnalysis/live_catalog_2026-11-18",
+   "sha256": {
+    "candidate_route_fate.csv": "9462b860a170874c803dab02fb52c52ca689d593df4bf088dfd31f2c00c33104",
+    "live_query_log.jsonl": "14d89c2970ab9f46f66117da706c4e1a7641383a25dc1c966d5f2e3928960d09",
+    "optimized_witness_log.jsonl": "713094d43822d24550ef528f8d6a18c2e3a32d6b7a405b416f3753f8947a22ae"
+   },
+   "queries_copied": 169
+  }
+ }
+}

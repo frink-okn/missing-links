@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/dreamkg> { ?v1 <http://schema.org/postalCode> ?k0 . } FILTER(STR(?k0) = "17602") } LIMIT 1

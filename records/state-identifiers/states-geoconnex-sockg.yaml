@@ -1,0 +1,68 @@
+id: states-geoconnex-sockg
+title: "GeoConnex and SOCKG share 18 states but the catalog has no entry and its join tool refuses the pair"
+problem_type: missing_join
+identifier_type: state identifier
+graphs:
+  - graph: geoconnex
+    namespace: https://geoconnex.us/ref/states/
+    example_id: https://geoconnex.us/ref/states/01
+    representation: "object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)"
+  - graph: sockg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI in the KWG form, instance of kwg-ont:AdministrativeRegion_1 (catalog K5, H2)"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    The computed map finds 18 shared states, all of SOCKG's states,
+    and the November re-extraction finds the same 18 after
+    canonicalisation (0 raw exact, because GeoConnex uses a
+    geoconnex.us reference IRI and SOCKG the KWG IRI). A live witness
+    on 2026-11-19 found state 01 in both graphs. The catalog has no
+    entry for the pair, and its join tool reports known_non_join only
+    by inheriting GeoConnex's single-graph notes, which are about S2
+    cells and water-system IRIs, not states.
+  queries:
+    - "data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_left.rq"
+    - "data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_right.rq"
+  counts:
+    - "Computed map, shared state keys: 18 (map-2026-10-15c)"
+    - "November re-extraction: raw exact 0, canonical 18 (ablation-2026-11-19)"
+    - "Live witness, sample state_FIPS:01: found in both graphs (live-2026-11-18, logged 2026-11-19T01:17Z as a retry of a 01:10Z attempt)"
+    - "State codes per graph (map-2026-10-15c keys): GeoConnex 56, SOCKG 18; all 18 SOCKG states are in GeoConnex"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: uncataloged_route
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries: []
+      other_entries_for_pair: []
+      tool_status: known_non_join
+      refusal_basis: single_graph_inherited
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 18
+    november:
+      snapshot: ablation-2026-11-19
+      raw_exact_keys: 0
+      canonical_direct_keys: 18
+    live_witness:
+      snapshot: live-2026-11-18
+      sample_key: state_FIPS:01
+      result: found+found
+    note: >
+      tool_status known_non_join comes from geoconnex's single-graph
+      notes in known_non_joins (S2 Level-13 and SAWGraph PWS reference
+      IRIs); none of them concerns states.
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  The data supports the join; what is missing is the catalog entry,
+  so an agent planning from the catalog will not join these graphs
+  on states. The fix is a catalog entry, for example on the pattern
+  of L3 and K5: extract the 2-digit FIPS from GeoConnex's GNIS state
+  object and from SOCKG's KWG IRI, and intersect. The catalog's own
+  SU1 example question already names geoconnex and sockg as
+  state_FIPS-keyed members. A full live count has not been run.

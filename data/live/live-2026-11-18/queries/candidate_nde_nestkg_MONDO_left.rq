@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/nde> { ?v1 <http://schema.org/healthCondition> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) } FILTER(STR(?k0) = "http://purl.obolibrary.org/obo/MONDO_0000553") } LIMIT 1

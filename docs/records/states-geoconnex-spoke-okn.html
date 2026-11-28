@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>states-geoconnex-spoke-okn — missing-links</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f2f2f2; }
+code { background: #f2f2f2; padding: 0.1rem 0.3rem; word-break: break-all; }
+pre { background: #f6f8fa; padding: 0.6rem; overflow-x: auto; font-size: 0.85rem; }
+a { color: #0b5cad; }
+td.cell a { display: block; }
+td.cell code { word-break: normal; overflow-wrap: normal; }
+.badge { display: inline-block; padding: 0 0.4rem; border-radius: 0.6rem; font-size: 0.8rem; border: 1px solid #999; white-space: nowrap; }
+.f-uncataloged_route { background: #fff1d6; border-color: #b7791f; }
+.f-cataloged { background: #e3f4e6; border-color: #2f7d3b; }
+.f-catalog_only { background: #e8eefb; border-color: #3a5ea8; }
+.f-no_evidence { background: #f0f0f0; border-color: #777; }
+.muted { color: #57606a; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; }
+dt { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>missing-links</h1>
+<p><a href="../index.html">Records</a> · <a href="../matrix.html">Cross-graph matrix</a></p>
+<h2>states-geoconnex-spoke-okn</h2>
+<p><strong>GeoConnex and SPOKE-OKN share 52 states and territories but the catalog has no state entry for the pair</strong></p><dl><dt>Id</dt><dd><code>states-geoconnex-spoke-okn</code></dd><dt>Status</dt><dd>open</dd><dt>Problem type</dt><dd>missing_join</dd><dt>Identifier</dt><dd>state identifier</dd><dt>Proposed standard</dt><dd><code>to_be_confirmed</code></dd><dt>Created</dt><dd>2026-11-27</dd><dt>Record file</dt><dd><a href="https://github.com/frink-okn/missing-links/blob/main/records/state-identifiers/states-geoconnex-spoke-okn.yaml"><code>records/state-identifiers/states-geoconnex-spoke-okn.yaml</code></a></dd></dl><h3>Graphs and what each uses</h3><table><tr><th>Graph</th><th>Namespace</th><th>Example</th><th>Representation</th><th>KGF release</th></tr><tr><td>geoconnex</td><td><code>https://geoconnex.us/ref/states/</code></td><td><code>https://geoconnex.us/ref/states/01</code></td><td>object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)</td><td>v0.0.4</td></tr><tr><td>spoke-okn</td><td><code>https://purl.org/okn/frink/kg/spoke-okn/location/</code></td><td><code>https://purl.org/okn/frink/kg/spoke-okn/location/01</code></td><td>node IRI .../location/{FIPS2}, a schema:AdministrativeArea state node (catalog K4)</td><td>v0.0.6</td></tr></table><h3>What the crosswalks and the connection map say</h3><table><tr><th>Pair</th><td>geoconnex × spoke-okn</td></tr><tr><th>Scheme</th><td><code>state_FIPS</code></td></tr><tr><th>Finding</th><td><span class="badge f-uncataloged_route">missing from catalog</span> The computed map finds shared keys, but the catalog has no entry for this scheme.</td></tr><tr><th>Catalog entries for this scheme</th><td><strong>none</strong></td></tr><tr><th>Catalog entries on other schemes</th><td><code>L2-county-fips-geoconnex-spokeokn</code></td></tr><tr><th>Catalog snapshot</th><td><code>catalog-2026-11-18</code></td></tr><tr><th>Computed map, shared keys</th><td>52 <span class="muted">(map-2026-10-15c)</span></td></tr><tr><th>November re-extraction</th><td>no row for this pair</td></tr></table><h3>Evidence</h3><p>The computed map finds 52 shared state codes: the 50 states, DC and Puerto Rico. The catalog has county entry L2 for this pair but no state entry. GeoConnex writes a state as a geoconnex.us reference IRI and SPOKE-OKN as a .../location/{FIPS2} node IRI, so the join needs the same FIPS extraction as L3 and K4. A live count on 2026-11-28 returned 52, the same as the October key sets.
+</p><h4>Queries</h4><ul><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-spoke-okn/witness_state_fips_count.rq"><code>evidence/states-geoconnex-spoke-okn/witness_state_fips_count.rq</code></a><details><summary>show</summary><pre># GeoConnex x SPOKE-OKN on 2-digit state FIPS: how many states are shared?
+# Expected from the October key sets (map-2026-10-15c): 52
+# (50 states + DC + Puerto Rico 72). Run live 2026-11-28: 52 (see the .csv
+# and live_log.jsonl beside this file).
+# Pattern follows catalog entries L3 (GeoConnex side) and K4 (SPOKE-OKN
+# side): extract the FIPS from the GNIS state object in one DISTINCT
+# sub-select, rebuild the SPOKE-OKN location IRI, then probe SPOKE-OKN.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-spoke-okn/witness_state_fips_count.rq
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?fips WHERE {
+      GRAPH &lt;https://purl.org/okn/frink/kg/geoconnex&gt; {
+        ?x &lt;http://gnis-ld.org/lod/gnis/ontology/state&gt; ?st . }
+      BIND(REPLACE(STR(?st), &#x27;^.*/states/([0-9]{2}).*$&#x27;, &#x27;$1&#x27;) AS ?fips)
+      FILTER(REGEX(?fips, &#x27;^[0-9]{2}$&#x27;)) } }
+  BIND(IRI(CONCAT(&#x27;https://purl.org/okn/frink/kg/spoke-okn/location/&#x27;, ?fips)) AS ?loc)
+  GRAPH &lt;https://purl.org/okn/frink/kg/spoke-okn&gt; { ?loc ?p ?o . }
+}
+</pre><p class="muted">Saved result:</p><pre>n
+52
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-spoke-okn/witness_state_fips_count.csv"><code>evidence/states-geoconnex-spoke-okn/witness_state_fips_count.csv</code></a><details><summary>show</summary><pre>n
+52
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-spoke-okn/live_log.jsonl"><code>evidence/states-geoconnex-spoke-okn/live_log.jsonl</code></a></li></ul><h4>Counts</h4><ul><li>Live count of shared state FIPS: 52 (2026-11-28T02:44Z, federation SPARQL endpoint, 3.6 s)</li><li>Computed map, shared state keys: 52 (map-2026-10-15c)</li><li>The November re-extraction could not count SPOKE-OKN&#x27;s state endpoint (count_failed), so there is no November figure for this pair.</li><li>State codes per graph (map-2026-10-15c keys): GeoConnex 56, SPOKE-OKN 52; only in GeoConnex: 60, 66, 69, 78</li><li>Catalog entries for the pair on other schemes: L2 (county_FIPS)</li></ul><p class="muted">Source: Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18</p><h3>Failed matches</h3><p>None recorded.</p><h3>Notes</h3><p>Confirmed live on 2026-11-28 (52). It is the only state pair that includes Puerto Rico, so a state-level standard should say whether territories are in scope.
+</p>
+</body>
+</html>

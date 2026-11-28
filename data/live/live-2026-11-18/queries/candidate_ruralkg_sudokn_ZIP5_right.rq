@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { { SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { BIND(IRI(CONCAT('https://schema.org/','postalCode')) AS ?v1) ?v2 ?v1 ?v3 . } BIND(REPLACE(STR(?v3),'[^0-9]','') AS ?v4) BIND(IF(STRLEN(?v4)=4, CONCAT('0',?v4), SUBSTR(?v4,1,5)) AS ?k0) } } FILTER(STR(?k0) = "00603") } LIMIT 1

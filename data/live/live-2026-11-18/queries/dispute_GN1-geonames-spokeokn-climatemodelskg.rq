@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?g) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?c <https://climatepub4kg.github.io/ontology#geonameid> ?g . }
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?s <https://purl.org/okn/frink/kg/spoke-okn/schema/code> ?g . }
+}

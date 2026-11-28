@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-ice> { ?v1 <https://ice.ntp.niehs.nih.gov/property/assay_entrez_gene_id> ?v2 . BIND(REPLACE(STR(?v2),'.*/gene/','') AS ?v3) FILTER(?v3 != 'None') } BIND(IRI(CONCAT('http://identifiers.org/ncbigene/', ?v3)) AS ?k0) FILTER(STR(?k0) = "http://identifiers.org/ncbigene/112744") } LIMIT 1

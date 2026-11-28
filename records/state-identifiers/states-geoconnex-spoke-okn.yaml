@@ -1,0 +1,51 @@
+id: states-geoconnex-spoke-okn
+title: "GeoConnex and SPOKE-OKN share 52 states and territories but the catalog has no state entry for the pair"
+problem_type: missing_join
+identifier_type: state identifier
+graphs:
+  - graph: geoconnex
+    namespace: https://geoconnex.us/ref/states/
+    example_id: https://geoconnex.us/ref/states/01
+    representation: "object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)"
+  - graph: spoke-okn
+    namespace: https://purl.org/okn/frink/kg/spoke-okn/location/
+    example_id: https://purl.org/okn/frink/kg/spoke-okn/location/01
+    representation: "node IRI .../location/{FIPS2}, a schema:AdministrativeArea state node (catalog K4)"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    The computed map finds 52 shared state codes: the 50 states, DC
+    and Puerto Rico. The catalog has county entry L2 for this pair but
+    no state entry. GeoConnex writes a state as a geoconnex.us
+    reference IRI and SPOKE-OKN as a .../location/{FIPS2} node IRI, so
+    the join needs the same FIPS extraction as L3 and K4. A live count
+    on 2026-11-28 returned 52, the same as the October key sets.
+  queries:
+    - "evidence/states-geoconnex-spoke-okn/witness_state_fips_count.rq"
+    - "evidence/states-geoconnex-spoke-okn/witness_state_fips_count.csv"
+    - "evidence/states-geoconnex-spoke-okn/live_log.jsonl"
+  counts:
+    - "Live count of shared state FIPS: 52 (2026-11-28T02:44Z, federation SPARQL endpoint, 3.6 s)"
+    - "Computed map, shared state keys: 52 (map-2026-10-15c)"
+    - "The November re-extraction could not count SPOKE-OKN's state endpoint (count_failed), so there is no November figure for this pair."
+    - "State codes per graph (map-2026-10-15c keys): GeoConnex 56, SPOKE-OKN 52; only in GeoConnex: 60, 66, 69, 78"
+    - "Catalog entries for the pair on other schemes: L2 (county_FIPS)"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: uncataloged_route
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries: []
+      other_entries_for_pair: [L2-county-fips-geoconnex-spokeokn]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 52
+    november: null
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  Confirmed live on 2026-11-28 (52). It is the only state pair that
+  includes Puerto Rico, so a state-level standard should say whether
+  territories are in scope.

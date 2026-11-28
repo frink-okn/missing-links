@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-toxcast> { ?v1 <http://edamontology.org/has_identifier> ?k0 . } FILTER(STR(?k0) = "http://identifiers.org/cas/112-80-1") } LIMIT 1

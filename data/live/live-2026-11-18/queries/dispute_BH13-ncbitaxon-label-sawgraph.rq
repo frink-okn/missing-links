@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?taxon) AS ?n) WHERE {
+  { SELECT DISTINCT ?taxon WHERE { { GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?_taxon1 a <http://w3id.org/sawgraph/v1/us-wqp#Taxon> ; <http://www.w3.org/2000/01/rdf-schema#label> ?_taxon2 . } GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?taxon <http://www.w3.org/2000/01/rdf-schema#label> ?_taxon2 . FILTER(STRSTARTS(STR(?taxon),'http://purl.obolibrary.org/obo/NCBITaxon_')) } } UNION { GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?taxon <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?_taxon3 . FILTER(STRSTARTS(STR(?taxon),'http://purl.obolibrary.org/obo/NCBITaxon_')) } MINUS { GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?_taxon4 <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?taxon . FILTER(?_taxon4 != ?taxon && STRSTARTS(STR(?_taxon4),'http://purl.obolibrary.org/obo/NCBITaxon_')) } } } } }
+  GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?taxon <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+}

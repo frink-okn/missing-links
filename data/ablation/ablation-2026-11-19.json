@@ -1,0 +1,2968 @@
+{
+ "snapshot": "ablation-2026-11-19",
+ "description": "November re-extraction: shared keys per pair and scheme, raw and canonical, and each endpoint's October vs November status.",
+ "pair_scheme_coverage": [
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biobricks-ice",
+   "scheme": "CAS",
+   "raw_exact_keys": 339,
+   "canonical_direct_keys": 339
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biobricks-ice",
+   "scheme": "Entrez",
+   "raw_exact_keys": 169,
+   "canonical_direct_keys": 171
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biobricks-mesh",
+   "scheme": "CAS",
+   "raw_exact_keys": 26,
+   "canonical_direct_keys": 26
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biobricks-tox21",
+   "scheme": "CAS",
+   "raw_exact_keys": 285,
+   "canonical_direct_keys": 285
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "raw_exact_keys": 290,
+   "canonical_direct_keys": 290
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biomarkerkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 86,
+   "canonical_direct_keys": 86
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "biomarkerkg",
+   "scheme": "UniProt",
+   "raw_exact_keys": 92,
+   "canonical_direct_keys": 92
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "digcfdekg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 1431,
+   "canonical_direct_keys": 1431
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 7,
+   "canonical_direct_keys": 7
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "nde",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 62,
+   "canonical_direct_keys": 62
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "nestkg",
+   "scheme": "UniProt",
+   "raw_exact_keys": 1412,
+   "canonical_direct_keys": 1412
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "pankgraph",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 1470,
+   "canonical_direct_keys": 1470
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "prokn",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 1468
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "rdkg",
+   "scheme": "DrugBank",
+   "raw_exact_keys": 124,
+   "canonical_direct_keys": 124
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "rdkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 1193,
+   "canonical_direct_keys": 1193
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "sawgraph",
+   "scheme": "CAS",
+   "raw_exact_keys": 1,
+   "canonical_direct_keys": 1
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "sawgraph",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 8,
+   "canonical_direct_keys": 8
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "sockg",
+   "scheme": "CAS",
+   "raw_exact_keys": 8,
+   "canonical_direct_keys": 8
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-genelab",
+   "scheme": "Entrez",
+   "raw_exact_keys": 1472,
+   "canonical_direct_keys": 1472
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 7,
+   "canonical_direct_keys": 7
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "CHEBI",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 99
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "ChEMBL",
+   "raw_exact_keys": 75,
+   "canonical_direct_keys": 75
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "DrugBank",
+   "raw_exact_keys": 27,
+   "canonical_direct_keys": 27
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 1385,
+   "canonical_direct_keys": 1385
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 1393,
+   "canonical_direct_keys": 1393
+  },
+  {
+   "graph_a": "biobricks-aopwiki",
+   "graph_b": "spoke-okn",
+   "scheme": "PubChem_CID",
+   "raw_exact_keys": 87,
+   "canonical_direct_keys": 87
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "biobricks-mesh",
+   "scheme": "CAS",
+   "raw_exact_keys": 6924,
+   "canonical_direct_keys": 6924
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "biobricks-tox21",
+   "scheme": "CAS",
+   "raw_exact_keys": 8730,
+   "canonical_direct_keys": 8730
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "raw_exact_keys": 8997,
+   "canonical_direct_keys": 8997
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "biomarkerkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 36,
+   "canonical_direct_keys": 36
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "digcfdekg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 395,
+   "canonical_direct_keys": 400
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "rdkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 358,
+   "canonical_direct_keys": 363
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "sawgraph",
+   "scheme": "CAS",
+   "raw_exact_keys": 44,
+   "canonical_direct_keys": 44
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "sockg",
+   "scheme": "CAS",
+   "raw_exact_keys": 68,
+   "canonical_direct_keys": 68
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "spoke-genelab",
+   "scheme": "Entrez",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 424
+  },
+  {
+   "graph_a": "biobricks-ice",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 393
+  },
+  {
+   "graph_a": "biobricks-mesh",
+   "graph_b": "biobricks-tox21",
+   "scheme": "CAS",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 1103
+  },
+  {
+   "graph_a": "biobricks-mesh",
+   "graph_b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "raw_exact_keys": 1146,
+   "canonical_direct_keys": 1146
+  },
+  {
+   "graph_a": "biobricks-mesh",
+   "graph_b": "sawgraph",
+   "scheme": "CAS",
+   "raw_exact_keys": 6,
+   "canonical_direct_keys": 6
+  },
+  {
+   "graph_a": "biobricks-mesh",
+   "graph_b": "sockg",
+   "scheme": "CAS",
+   "raw_exact_keys": 5,
+   "canonical_direct_keys": 5
+  },
+  {
+   "graph_a": "biobricks-tox21",
+   "graph_b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "raw_exact_keys": 8723,
+   "canonical_direct_keys": 8723
+  },
+  {
+   "graph_a": "biobricks-tox21",
+   "graph_b": "sawgraph",
+   "scheme": "CAS",
+   "raw_exact_keys": 11,
+   "canonical_direct_keys": 11
+  },
+  {
+   "graph_a": "biobricks-tox21",
+   "graph_b": "sockg",
+   "scheme": "CAS",
+   "raw_exact_keys": 55,
+   "canonical_direct_keys": 55
+  },
+  {
+   "graph_a": "biobricks-toxcast",
+   "graph_b": "sawgraph",
+   "scheme": "CAS",
+   "raw_exact_keys": 34,
+   "canonical_direct_keys": 34
+  },
+  {
+   "graph_a": "biobricks-toxcast",
+   "graph_b": "sockg",
+   "scheme": "CAS",
+   "raw_exact_keys": 59,
+   "canonical_direct_keys": 59
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "digcfdekg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 200,
+   "canonical_direct_keys": 200
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "digcfdekg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 117,
+   "canonical_direct_keys": 117
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "CL",
+   "raw_exact_keys": 8,
+   "canonical_direct_keys": 8
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 21,
+   "canonical_direct_keys": 21
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "UBERON",
+   "raw_exact_keys": 27,
+   "canonical_direct_keys": 27
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "nde",
+   "scheme": "MONDO",
+   "raw_exact_keys": 601,
+   "canonical_direct_keys": 601
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "nestkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 13,
+   "canonical_direct_keys": 13
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "nestkg",
+   "scheme": "UniProt",
+   "raw_exact_keys": 230,
+   "canonical_direct_keys": 230
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "oard-kg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 290,
+   "canonical_direct_keys": 290
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 263,
+   "canonical_direct_keys": 263
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "rdkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 167,
+   "canonical_direct_keys": 167
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 754,
+   "canonical_direct_keys": 754
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "spoke-genelab",
+   "scheme": "Entrez",
+   "raw_exact_keys": 200,
+   "canonical_direct_keys": 200
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "spoke-genelab",
+   "scheme": "UBERON",
+   "raw_exact_keys": 6,
+   "canonical_direct_keys": 6
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 191,
+   "canonical_direct_keys": 191
+  },
+  {
+   "graph_a": "biomarkerkg",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 70,
+   "canonical_direct_keys": 70
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "EFO",
+   "raw_exact_keys": 8,
+   "canonical_direct_keys": 8
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 10,
+   "canonical_direct_keys": 10
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "gene-expression-atlas-okn",
+   "scheme": "Orphanet",
+   "raw_exact_keys": 15,
+   "canonical_direct_keys": 15
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "nde",
+   "scheme": "MONDO",
+   "raw_exact_keys": 158,
+   "canonical_direct_keys": 158
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "nestkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "oard-kg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 37,
+   "canonical_direct_keys": 37
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "prokn",
+   "scheme": "EFO",
+   "raw_exact_keys": 25,
+   "canonical_direct_keys": 25
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 47,
+   "canonical_direct_keys": 47
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "prokn",
+   "scheme": "Orphanet",
+   "raw_exact_keys": 172,
+   "canonical_direct_keys": 172
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "rdkg",
+   "scheme": "Entrez",
+   "raw_exact_keys": 8934,
+   "canonical_direct_keys": 8934
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 180,
+   "canonical_direct_keys": 180
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "spoke-genelab",
+   "scheme": "Entrez",
+   "raw_exact_keys": 19747,
+   "canonical_direct_keys": 19747
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 16052,
+   "canonical_direct_keys": 16052
+  },
+  {
+   "graph_a": "digcfdekg",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 26,
+   "canonical_direct_keys": 26
+  },
+  {
+   "graph_a": "dreamkg",
+   "graph_b": "medical-device-kg",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 231,
+   "canonical_direct_keys": 231
+  },
+  {
+   "graph_a": "dreamkg",
+   "graph_b": "ruralkg",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 127,
+   "canonical_direct_keys": 127
+  },
+  {
+   "graph_a": "dreamkg",
+   "graph_b": "scales",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 235,
+   "canonical_direct_keys": 235
+  },
+  {
+   "graph_a": "dreamkg",
+   "graph_b": "spoke-okn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 235,
+   "canonical_direct_keys": 235
+  },
+  {
+   "graph_a": "dreamkg",
+   "graph_b": "sudokn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 171,
+   "canonical_direct_keys": 171
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nde",
+   "scheme": "DOID",
+   "raw_exact_keys": 1,
+   "canonical_direct_keys": 1
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nde",
+   "scheme": "HP",
+   "raw_exact_keys": 3,
+   "canonical_direct_keys": 3
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nde",
+   "scheme": "MONDO",
+   "raw_exact_keys": 24,
+   "canonical_direct_keys": 24
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nde",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 6,
+   "canonical_direct_keys": 6
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nde",
+   "scheme": "NCIT",
+   "raw_exact_keys": 1,
+   "canonical_direct_keys": 1
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "nestkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 1,
+   "canonical_direct_keys": 1
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "oard-kg",
+   "scheme": "HP",
+   "raw_exact_keys": 14,
+   "canonical_direct_keys": 14
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "oard-kg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 7,
+   "canonical_direct_keys": 7
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "prokn",
+   "scheme": "EFO",
+   "raw_exact_keys": 288,
+   "canonical_direct_keys": 288
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "prokn",
+   "scheme": "HP",
+   "raw_exact_keys": 6,
+   "canonical_direct_keys": 6
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 24,
+   "canonical_direct_keys": 24
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "prokn",
+   "scheme": "Orphanet",
+   "raw_exact_keys": 28,
+   "canonical_direct_keys": 28
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 28,
+   "canonical_direct_keys": 28
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "spoke-genelab",
+   "scheme": "CL",
+   "raw_exact_keys": 4,
+   "canonical_direct_keys": 4
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 8,
+   "canonical_direct_keys": 8
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "spoke-genelab",
+   "scheme": "UBERON",
+   "raw_exact_keys": 27,
+   "canonical_direct_keys": 27
+  },
+  {
+   "graph_a": "gene-expression-atlas-okn",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "nikg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "ruralkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 3222,
+   "canonical_direct_keys": 3222
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "sockg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 31,
+   "canonical_direct_keys": 31
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "sockg",
+   "scheme": "state_FIPS",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 18
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "spatialkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 3114,
+   "canonical_direct_keys": 3114
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "spatialkg",
+   "scheme": "state_FIPS",
+   "raw_exact_keys": 51,
+   "canonical_direct_keys": 51
+  },
+  {
+   "graph_a": "geoconnex",
+   "graph_b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 3184,
+   "canonical_direct_keys": 3184
+  },
+  {
+   "graph_a": "medical-device-kg",
+   "graph_b": "ruralkg",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 5118,
+   "canonical_direct_keys": 5145
+  },
+  {
+   "graph_a": "medical-device-kg",
+   "graph_b": "scales",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 19089,
+   "canonical_direct_keys": 19089
+  },
+  {
+   "graph_a": "medical-device-kg",
+   "graph_b": "spoke-okn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 19563,
+   "canonical_direct_keys": 19563
+  },
+  {
+   "graph_a": "medical-device-kg",
+   "graph_b": "sudokn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 11067,
+   "canonical_direct_keys": 11183
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "nestkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 13,
+   "canonical_direct_keys": 13
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "oard-kg",
+   "scheme": "HP",
+   "raw_exact_keys": 252,
+   "canonical_direct_keys": 252
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "oard-kg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 889,
+   "canonical_direct_keys": 889
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "prokn",
+   "scheme": "HP",
+   "raw_exact_keys": 57,
+   "canonical_direct_keys": 57
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 756,
+   "canonical_direct_keys": 756
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "prokn",
+   "scheme": "NCIT",
+   "raw_exact_keys": 7,
+   "canonical_direct_keys": 7
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2907,
+   "canonical_direct_keys": 2907
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "sawgraph",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 37,
+   "canonical_direct_keys": 37
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 7,
+   "canonical_direct_keys": 7
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "spoke-okn",
+   "scheme": "DOID",
+   "raw_exact_keys": 20,
+   "canonical_direct_keys": 20
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "spoke-okn",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 23,
+   "canonical_direct_keys": 23
+  },
+  {
+   "graph_a": "nde",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 284,
+   "canonical_direct_keys": 284
+  },
+  {
+   "graph_a": "nestkg",
+   "graph_b": "oard-kg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 4,
+   "canonical_direct_keys": 4
+  },
+  {
+   "graph_a": "nestkg",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "nestkg",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 12,
+   "canonical_direct_keys": 12
+  },
+  {
+   "graph_a": "nikg",
+   "graph_b": "ruralkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "nikg",
+   "graph_b": "spatialkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "nikg",
+   "graph_b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "oard-kg",
+   "graph_b": "prokn",
+   "scheme": "HP",
+   "raw_exact_keys": 253,
+   "canonical_direct_keys": 253
+  },
+  {
+   "graph_a": "oard-kg",
+   "graph_b": "prokn",
+   "scheme": "MONDO",
+   "raw_exact_keys": 470,
+   "canonical_direct_keys": 470
+  },
+  {
+   "graph_a": "oard-kg",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2014,
+   "canonical_direct_keys": 2014
+  },
+  {
+   "graph_a": "oard-kg",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 212,
+   "canonical_direct_keys": 212
+  },
+  {
+   "graph_a": "pankgraph",
+   "graph_b": "prokn",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 37835,
+   "canonical_direct_keys": 37835
+  },
+  {
+   "graph_a": "pankgraph",
+   "graph_b": "prokn",
+   "scheme": "GO",
+   "raw_exact_keys": 3,
+   "canonical_direct_keys": 3
+  },
+  {
+   "graph_a": "pankgraph",
+   "graph_b": "prokn",
+   "scheme": "dbSNP",
+   "raw_exact_keys": 214,
+   "canonical_direct_keys": 214
+  },
+  {
+   "graph_a": "pankgraph",
+   "graph_b": "spoke-okn",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 16314,
+   "canonical_direct_keys": 16314
+  },
+  {
+   "graph_a": "prokn",
+   "graph_b": "rdkg",
+   "scheme": "MONDO",
+   "raw_exact_keys": 2901,
+   "canonical_direct_keys": 2901
+  },
+  {
+   "graph_a": "prokn",
+   "graph_b": "spoke-okn",
+   "scheme": "DOID",
+   "raw_exact_keys": 1,
+   "canonical_direct_keys": 1
+  },
+  {
+   "graph_a": "prokn",
+   "graph_b": "spoke-okn",
+   "scheme": "Ensembl",
+   "raw_exact_keys": 16140,
+   "canonical_direct_keys": 16140
+  },
+  {
+   "graph_a": "prokn",
+   "graph_b": "spoke-okn",
+   "scheme": "InChIKey",
+   "raw_exact_keys": 143,
+   "canonical_direct_keys": 143
+  },
+  {
+   "graph_a": "prokn",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 222,
+   "canonical_direct_keys": 222
+  },
+  {
+   "graph_a": "rdkg",
+   "graph_b": "ruralkg",
+   "scheme": "DrugBank",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "rdkg",
+   "graph_b": "spoke-genelab",
+   "scheme": "Entrez",
+   "raw_exact_keys": 9034,
+   "canonical_direct_keys": 9034
+  },
+  {
+   "graph_a": "rdkg",
+   "graph_b": "spoke-okn",
+   "scheme": "DrugBank",
+   "raw_exact_keys": 43,
+   "canonical_direct_keys": 43
+  },
+  {
+   "graph_a": "rdkg",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 8475,
+   "canonical_direct_keys": 8475
+  },
+  {
+   "graph_a": "rdkg",
+   "graph_b": "ubergraph",
+   "scheme": "MONDO",
+   "raw_exact_keys": 1418,
+   "canonical_direct_keys": 1418
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "scales",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 5297,
+   "canonical_direct_keys": 5327
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "sockg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 31,
+   "canonical_direct_keys": 31
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "spatialkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 3104
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "spoke-okn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 5390,
+   "canonical_direct_keys": 5420
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 0,
+   "canonical_direct_keys": 3196
+  },
+  {
+   "graph_a": "ruralkg",
+   "graph_b": "sudokn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 4028,
+   "canonical_direct_keys": 4032
+  },
+  {
+   "graph_a": "scales",
+   "graph_b": "spoke-okn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 40911,
+   "canonical_direct_keys": 40911
+  },
+  {
+   "graph_a": "scales",
+   "graph_b": "sudokn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 13355,
+   "canonical_direct_keys": 13450
+  },
+  {
+   "graph_a": "sockg",
+   "graph_b": "spatialkg",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 31,
+   "canonical_direct_keys": 31
+  },
+  {
+   "graph_a": "sockg",
+   "graph_b": "spatialkg",
+   "scheme": "state_FIPS",
+   "raw_exact_keys": 18,
+   "canonical_direct_keys": 18
+  },
+  {
+   "graph_a": "sockg",
+   "graph_b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 31,
+   "canonical_direct_keys": 31
+  },
+  {
+   "graph_a": "spatialkg",
+   "graph_b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "raw_exact_keys": 3095,
+   "canonical_direct_keys": 3095
+  },
+  {
+   "graph_a": "spoke-genelab",
+   "graph_b": "spoke-okn",
+   "scheme": "Entrez",
+   "raw_exact_keys": 16326,
+   "canonical_direct_keys": 16326
+  },
+  {
+   "graph_a": "spoke-genelab",
+   "graph_b": "spoke-okn",
+   "scheme": "NCBITaxon",
+   "raw_exact_keys": 2,
+   "canonical_direct_keys": 2
+  },
+  {
+   "graph_a": "spoke-okn",
+   "graph_b": "sudokn",
+   "scheme": "ZIP5",
+   "raw_exact_keys": 13647,
+   "canonical_direct_keys": 13742
+  },
+  {
+   "graph_a": "spoke-okn",
+   "graph_b": "ubergraph",
+   "scheme": "MeSH",
+   "raw_exact_keys": 135,
+   "canonical_direct_keys": 135
+  }
+ ],
+ "endpoint_status": [
+  {
+   "endpoint_id": "60f4fd3a73",
+   "graph": "biobricks-aopwiki",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "392",
+   "november_downloaded": "392"
+  },
+  {
+   "endpoint_id": "f5c34cedc0",
+   "graph": "biobricks-toxcast",
+   "hints": "CAS|CHEBI",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "19084",
+   "november_downloaded": "19084"
+  },
+  {
+   "endpoint_id": "ac2951e1a7",
+   "graph": "biobricks-aopwiki",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1478",
+   "november_downloaded": "1478"
+  },
+  {
+   "endpoint_id": "24fc7ae226",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "Ensembl",
+   "october_status": "ok_uncounted",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "284509",
+   "november_downloaded": "284509"
+  },
+  {
+   "endpoint_id": "6dafd36d36",
+   "graph": "biobricks-aopwiki",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "7883",
+   "november_downloaded": "7883"
+  },
+  {
+   "endpoint_id": "2cec9c5126",
+   "graph": "prokn",
+   "hints": "UniProt|Ensembl",
+   "october_status": "ok_uncounted",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "203946",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "c0302c4921",
+   "graph": "biobricks-aopwiki",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1480",
+   "november_downloaded": "1480"
+  },
+  {
+   "endpoint_id": "123bb40dca",
+   "graph": "rdkg",
+   "hints": "Entrez|MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "31469",
+   "november_downloaded": "31469"
+  },
+  {
+   "endpoint_id": "8b2e6481ef",
+   "graph": "biobricks-aopwiki",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1480",
+   "november_downloaded": "1480"
+  },
+  {
+   "endpoint_id": "d7f6148afe",
+   "graph": "spoke-genelab",
+   "hints": "Entrez",
+   "october_status": "ok_uncounted",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "130781",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "5248b8e520",
+   "graph": "spoke-okn",
+   "hints": "Ensembl",
+   "october_status": "ok_uncounted",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "16316",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "dba367cb1d",
+   "graph": "biobricks-ice",
+   "hints": "CAS|CHEBI",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "399458",
+   "november_downloaded": "399458"
+  },
+  {
+   "endpoint_id": "40d2322c50",
+   "graph": "biobricks-toxcast",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "9542",
+   "november_downloaded": "9542"
+  },
+  {
+   "endpoint_id": "e8d5c13ddc",
+   "graph": "spoke-okn",
+   "hints": "MeSH",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "165",
+   "november_downloaded": "165"
+  },
+  {
+   "endpoint_id": "9e480dfbe5",
+   "graph": "biobricks-mesh",
+   "hints": "MeSH",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "4113bc1827",
+   "graph": "ubergraph",
+   "hints": "MeSH",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "10004",
+   "november_downloaded": "10004"
+  },
+  {
+   "endpoint_id": "139aed0876",
+   "graph": "spoke-okn",
+   "hints": "PubChem_CID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "762",
+   "november_downloaded": "762"
+  },
+  {
+   "endpoint_id": "3b0961e6be",
+   "graph": "biobricks-pubchem-annotations",
+   "hints": "PubChem_CID",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "32329b7641",
+   "graph": "biobricks-tox21",
+   "hints": "CAS|CHEBI",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "8947",
+   "november_downloaded": "8947"
+  },
+  {
+   "endpoint_id": "320f0d245c",
+   "graph": "biomarkerkg",
+   "hints": "MONDO|DOID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "912",
+   "november_downloaded": "912"
+  },
+  {
+   "endpoint_id": "f3c2fe84ed",
+   "graph": "prokn",
+   "hints": "MONDO|OMIM|Orphanet",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "7527",
+   "november_downloaded": "7527"
+  },
+  {
+   "endpoint_id": "ac8726d76d",
+   "graph": "fiokg",
+   "hints": "S2_L13|county_FIPS",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "c9051506d3",
+   "graph": "sawgraph",
+   "hints": "S2_L13",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "53e91f2e8b",
+   "graph": "spatialkg",
+   "hints": "S2_L13",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "1b4669c90b",
+   "graph": "spatialkg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "6228",
+   "november_downloaded": "6228"
+  },
+  {
+   "endpoint_id": "d12edd9a8b",
+   "graph": "spoke-okn",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3196",
+   "november_downloaded": "3196"
+  },
+  {
+   "endpoint_id": "14cb62f583",
+   "graph": "spoke-okn",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16316",
+   "november_downloaded": "16316"
+  },
+  {
+   "endpoint_id": "5ad35fc994",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "Ensembl",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "cddf905973",
+   "graph": "geoconnex",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3243",
+   "november_downloaded": "3243"
+  },
+  {
+   "endpoint_id": "799526de8a",
+   "graph": "geoconnex",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "56",
+   "november_downloaded": "56"
+  },
+  {
+   "endpoint_id": "effa4ee732",
+   "graph": "spatialkg",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "102",
+   "november_downloaded": "102"
+  },
+  {
+   "endpoint_id": "4ebbf8c56b",
+   "graph": "geoconnex",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3243",
+   "november_downloaded": "3243"
+  },
+  {
+   "endpoint_id": "e0f45be552",
+   "graph": "spoke-okn",
+   "hints": "county_FIPS|Entrez|state_FIPS",
+   "october_status": "ok_uncounted",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "112221",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "f064ca89c6",
+   "graph": "hydrologykg",
+   "hints": "S2_L13",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "106138",
+   "november_downloaded": "106138"
+  },
+  {
+   "endpoint_id": "12082be059",
+   "graph": "nde",
+   "hints": "MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3364",
+   "november_downloaded": "3364"
+  },
+  {
+   "endpoint_id": "cc396c6c73",
+   "graph": "oard-kg",
+   "hints": "MONDO|HP|DOID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "8793",
+   "november_downloaded": "8793"
+  },
+  {
+   "endpoint_id": "f45efc85d9",
+   "graph": "nikg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "2",
+   "november_downloaded": "2"
+  },
+  {
+   "endpoint_id": "b477b94168",
+   "graph": "spatialkg",
+   "hints": "county_FIPS",
+   "october_status": "count_failed",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "e98dae0063",
+   "graph": "nikg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "2",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "f4a1692366",
+   "graph": "wildlifekn",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "137",
+   "november_downloaded": "137"
+  },
+  {
+   "endpoint_id": "518f1f1202",
+   "graph": "spatialkg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "67",
+   "november_downloaded": "67"
+  },
+  {
+   "endpoint_id": "6adf514e3f",
+   "graph": "oard-kg",
+   "hints": "HP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "6496",
+   "november_downloaded": "6496"
+  },
+  {
+   "endpoint_id": "6e35e5bf89",
+   "graph": "prokn",
+   "hints": "HP|Entrez|HGNC|GO",
+   "october_status": "count_failed",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "8eb81d10a5",
+   "graph": "oard-kg",
+   "hints": "MONDO|OMIM|Orphanet",
+   "october_status": "ok",
+   "november_status": "count_failed",
+   "comparable": "False",
+   "october_downloaded": "2297",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "144e768811",
+   "graph": "pankgraph",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "78687",
+   "november_downloaded": "78687"
+  },
+  {
+   "endpoint_id": "3aaee37983",
+   "graph": "pankgraph",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "78687",
+   "november_downloaded": "78687"
+  },
+  {
+   "endpoint_id": "cf2d137dc1",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "Ensembl",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "f015cc1feb",
+   "graph": "spoke-okn",
+   "hints": "Entrez|HGNC",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16346",
+   "november_downloaded": "16346"
+  },
+  {
+   "endpoint_id": "d8c011d345",
+   "graph": "rdkg",
+   "hints": "MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "22176",
+   "november_downloaded": "22176"
+  },
+  {
+   "endpoint_id": "4b3ffb1481",
+   "graph": "rdkg",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "9293",
+   "november_downloaded": "9293"
+  },
+  {
+   "endpoint_id": "a56532064a",
+   "graph": "sawgraph",
+   "hints": "S2_L13",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "86b445820d",
+   "graph": "sawgraph",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "160",
+   "november_downloaded": "160"
+  },
+  {
+   "endpoint_id": "e08eab6a77",
+   "graph": "ubergraph",
+   "hints": "NCBITaxon",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "a47d7209ad",
+   "graph": "spoke-genelab",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "9",
+   "november_downloaded": "9"
+  },
+  {
+   "endpoint_id": "fc2409333b",
+   "graph": "spoke-okn",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "34570",
+   "november_downloaded": "34570"
+  },
+  {
+   "endpoint_id": "63ab196f18",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "8",
+   "november_downloaded": "8"
+  },
+  {
+   "endpoint_id": "9a3afd3bee",
+   "graph": "biobricks-aopwiki",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "166",
+   "november_downloaded": "166"
+  },
+  {
+   "endpoint_id": "5f7a5b8582",
+   "graph": "nde",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1808",
+   "november_downloaded": "1808"
+  },
+  {
+   "endpoint_id": "48759c0f84",
+   "graph": "spoke-genelab",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "46",
+   "november_downloaded": "46"
+  },
+  {
+   "endpoint_id": "7ab040b07b",
+   "graph": "wildlifekn",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "361",
+   "november_downloaded": "361"
+  },
+  {
+   "endpoint_id": "1d9cea701d",
+   "graph": "ubergraph",
+   "hints": "NCBITaxon",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "73ba7388fa",
+   "graph": "scales",
+   "hints": "county_FIPS",
+   "october_status": "empty",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "8e6e20d738",
+   "graph": "scales",
+   "hints": "county_FIPS",
+   "october_status": "empty",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "d4efb55ca1",
+   "graph": "scales",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "233",
+   "november_downloaded": "233"
+  },
+  {
+   "endpoint_id": "407d6813e8",
+   "graph": "ruralkg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "4500",
+   "november_downloaded": "4500"
+  },
+  {
+   "endpoint_id": "01eca0b82e",
+   "graph": "securechainkg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "67",
+   "november_downloaded": "67"
+  },
+  {
+   "endpoint_id": "8cdd4e1c75",
+   "graph": "sudokn",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "59",
+   "november_downloaded": "59"
+  },
+  {
+   "endpoint_id": "93fe5a7782",
+   "graph": "sockg",
+   "hints": "S2_L13",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1069",
+   "november_downloaded": "1069"
+  },
+  {
+   "endpoint_id": "8bac151b41",
+   "graph": "sawgraph",
+   "hints": "S2_L13",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "bc08da311e",
+   "graph": "sockg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "62",
+   "november_downloaded": "62"
+  },
+  {
+   "endpoint_id": "a3c736c4c0",
+   "graph": "spoke-genelab",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "139719",
+   "november_downloaded": "139719"
+  },
+  {
+   "endpoint_id": "6fb125385c",
+   "graph": "spoke-okn",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16346",
+   "november_downloaded": "16346"
+  },
+  {
+   "endpoint_id": "09f44964f3",
+   "graph": "spoke-okn",
+   "hints": "CHEBI|CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "900",
+   "november_downloaded": "900"
+  },
+  {
+   "endpoint_id": "6f000b90b9",
+   "graph": "spoke-okn",
+   "hints": "MONDO|DOID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "180",
+   "november_downloaded": "180"
+  },
+  {
+   "endpoint_id": "92584408f5",
+   "graph": "spoke-okn",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "42724",
+   "november_downloaded": "42724"
+  },
+  {
+   "endpoint_id": "acc7f15005",
+   "graph": "dreamkg",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "235",
+   "november_downloaded": "235"
+  },
+  {
+   "endpoint_id": "3cf1a9cd5e",
+   "graph": "nde",
+   "hints": "DOID|MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "4613",
+   "november_downloaded": "4613"
+  },
+  {
+   "endpoint_id": "db95cb685a",
+   "graph": "biomarkerkg",
+   "hints": "MONDO|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "912",
+   "november_downloaded": "912"
+  },
+  {
+   "endpoint_id": "49b5cf4c5f",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "HP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "13",
+   "november_downloaded": "13"
+  },
+  {
+   "endpoint_id": "375460c665",
+   "graph": "prokn",
+   "hints": "MONDO|DOID",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "11ce55c49a",
+   "graph": "rdkg",
+   "hints": "MONDO|DOID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "17205",
+   "november_downloaded": "17205"
+  },
+  {
+   "endpoint_id": "bd28a492a0",
+   "graph": "ruralkg",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "5420",
+   "november_downloaded": "5420"
+  },
+  {
+   "endpoint_id": "299962528d",
+   "graph": "ruralkg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3234",
+   "november_downloaded": "3234"
+  },
+  {
+   "endpoint_id": "dfc0b9346c",
+   "graph": "sockg",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "31",
+   "november_downloaded": "31"
+  },
+  {
+   "endpoint_id": "6cddf97647",
+   "graph": "sockg",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "18",
+   "november_downloaded": "18"
+  },
+  {
+   "endpoint_id": "b6f4bde148",
+   "graph": "spoke-okn",
+   "hints": "county_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3196",
+   "november_downloaded": "3196"
+  },
+  {
+   "endpoint_id": "a3172a8ab1",
+   "graph": "spatialkg",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "51",
+   "november_downloaded": "51"
+  },
+  {
+   "endpoint_id": "779a1c9b8b",
+   "graph": "ubergraph",
+   "hints": "MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1592",
+   "november_downloaded": "1592"
+  },
+  {
+   "endpoint_id": "545096616e",
+   "graph": "oard-kg",
+   "hints": "MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "8793",
+   "november_downloaded": "8793"
+  },
+  {
+   "endpoint_id": "de98f3ad03",
+   "graph": "ufokn",
+   "hints": "S2_L13",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "97087",
+   "november_downloaded": "97087"
+  },
+  {
+   "endpoint_id": "9077323d3b",
+   "graph": "rdkg",
+   "hints": "DrugBank",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "2074",
+   "november_downloaded": "2074"
+  },
+  {
+   "endpoint_id": "df850753d5",
+   "graph": "spoke-okn",
+   "hints": "DrugBank|PubChem_CID|ChEMBL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3825",
+   "november_downloaded": "3825"
+  },
+  {
+   "endpoint_id": "247b4034a7",
+   "graph": "ruralkg",
+   "hints": "DrugBank",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "7",
+   "november_downloaded": "7"
+  },
+  {
+   "endpoint_id": "32de8da35f",
+   "graph": "rdkg",
+   "hints": "DrugBank",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16875",
+   "november_downloaded": "16875"
+  },
+  {
+   "endpoint_id": "3d7132e0f7",
+   "graph": "sudokn",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "938",
+   "november_downloaded": "938"
+  },
+  {
+   "endpoint_id": "e8857ac71f",
+   "graph": "spatialkg",
+   "hints": "state_FIPS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "51",
+   "november_downloaded": "51"
+  },
+  {
+   "endpoint_id": "cf92afa22d",
+   "graph": "ubergraph",
+   "hints": "MONDO|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "21381",
+   "november_downloaded": "21381"
+  },
+  {
+   "endpoint_id": "b2bbb96543",
+   "graph": "biohealth",
+   "hints": "MONDO|UMLS|HP|DOID|UBERON|MeSH",
+   "october_status": "ok_uncounted",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "246726",
+   "november_downloaded": "246726"
+  },
+  {
+   "endpoint_id": "54ba7f5119",
+   "graph": "ubergraph",
+   "hints": "HP|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "12762",
+   "november_downloaded": "12762"
+  },
+  {
+   "endpoint_id": "f64c1d75e8",
+   "graph": "ubergraph",
+   "hints": "MONDO|DOID|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "11127",
+   "november_downloaded": "11127"
+  },
+  {
+   "endpoint_id": "037c49a5d5",
+   "graph": "oard-kg",
+   "hints": "HP|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "6496",
+   "november_downloaded": "6496"
+  },
+  {
+   "endpoint_id": "fdb40e492d",
+   "graph": "nde",
+   "hints": "MONDO|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3364",
+   "november_downloaded": "3364"
+  },
+  {
+   "endpoint_id": "b73918f81f",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "HP|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "13",
+   "november_downloaded": "13"
+  },
+  {
+   "endpoint_id": "ece0dc904d",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "UBERON|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "362",
+   "november_downloaded": "362"
+  },
+  {
+   "endpoint_id": "5b011137b9",
+   "graph": "spoke-genelab",
+   "hints": "UBERON|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "42",
+   "november_downloaded": "42"
+  },
+  {
+   "endpoint_id": "dac9d0c05d",
+   "graph": "spoke-okn",
+   "hints": "NCBITaxon",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "34570",
+   "november_downloaded": "34570"
+  },
+  {
+   "endpoint_id": "12b80d9c4a",
+   "graph": "biohealth",
+   "hints": "NCBITaxon|UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "250847",
+   "november_downloaded": "250847"
+  },
+  {
+   "endpoint_id": "7468b6b57c",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "UBERON|CL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "2457",
+   "november_downloaded": "2457"
+  },
+  {
+   "endpoint_id": "783193ccca",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "CL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "223",
+   "november_downloaded": "223"
+  },
+  {
+   "endpoint_id": "3282d095ee",
+   "graph": "prokn",
+   "hints": "CL",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "8e5b3443d8",
+   "graph": "spoke-genelab",
+   "hints": "CL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "7",
+   "november_downloaded": "7"
+  },
+  {
+   "endpoint_id": "7f64242b5c",
+   "graph": "digcfdekg",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "21710",
+   "november_downloaded": "21710"
+  },
+  {
+   "endpoint_id": "f1a58dc039",
+   "graph": "digcfdekg",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "21710",
+   "november_downloaded": "21710"
+  },
+  {
+   "endpoint_id": "3d2cd512ce",
+   "graph": "digcfdekg",
+   "hints": "Entrez|HGNC|Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "21710",
+   "november_downloaded": "21710"
+  },
+  {
+   "endpoint_id": "c2ff8ca021",
+   "graph": "digcfdekg",
+   "hints": "MONDO|EFO|Orphanet",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "3439",
+   "november_downloaded": "3439"
+  },
+  {
+   "endpoint_id": "132788b675",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "MONDO|EFO|Orphanet",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "869",
+   "november_downloaded": "869"
+  },
+  {
+   "endpoint_id": "684675688d",
+   "graph": "spoke-okn",
+   "hints": "UMLS|MeSH",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "10",
+   "november_downloaded": "10"
+  },
+  {
+   "endpoint_id": "edbe3e3ff9",
+   "graph": "spoke-okn",
+   "hints": "UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1426",
+   "november_downloaded": "1426"
+  },
+  {
+   "endpoint_id": "8de1fb57cc",
+   "graph": "biomarkerkg",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "214",
+   "november_downloaded": "214"
+  },
+  {
+   "endpoint_id": "b99a73399c",
+   "graph": "biomarkerkg",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "214",
+   "november_downloaded": "214"
+  },
+  {
+   "endpoint_id": "4b11a64263",
+   "graph": "biobricks-aopwiki",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "13692",
+   "november_downloaded": "13692"
+  },
+  {
+   "endpoint_id": "b2435b07e5",
+   "graph": "biomarkerkg",
+   "hints": "CL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "12",
+   "november_downloaded": "12"
+  },
+  {
+   "endpoint_id": "d8a18f9d88",
+   "graph": "pankgraph",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "78687",
+   "november_downloaded": "78687"
+  },
+  {
+   "endpoint_id": "8f15f60ac2",
+   "graph": "spoke-okn",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16316",
+   "november_downloaded": "16316"
+  },
+  {
+   "endpoint_id": "4abf2d6a2c",
+   "graph": "prokn",
+   "hints": "Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "38372",
+   "november_downloaded": "38372"
+  },
+  {
+   "endpoint_id": "8116fd5f35",
+   "graph": "prokn",
+   "hints": "Entrez|Ensembl",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "8325",
+   "november_downloaded": "8325"
+  },
+  {
+   "endpoint_id": "8ea254450c",
+   "graph": "pankgraph",
+   "hints": "GO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "17448",
+   "november_downloaded": "17448"
+  },
+  {
+   "endpoint_id": "f1b329220d",
+   "graph": "gene-expression-atlas-okn",
+   "hints": "Reactome",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "1483",
+   "november_downloaded": "1483"
+  },
+  {
+   "endpoint_id": "3c0a9449d4",
+   "graph": "prokn",
+   "hints": "Reactome",
+   "october_status": "empty",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "edc06b92b9",
+   "graph": "sawgraph",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "114",
+   "november_downloaded": "114"
+  },
+  {
+   "endpoint_id": "5e2ac75433",
+   "graph": "dreamkg",
+   "hints": "UMLS",
+   "october_status": "empty",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "f95f69b500",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "394",
+   "november_downloaded": "394"
+  },
+  {
+   "endpoint_id": "e0b621e78b",
+   "graph": "securechainkg",
+   "hints": "",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "e3e5454950",
+   "graph": "sockg",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "82",
+   "november_downloaded": "82"
+  },
+  {
+   "endpoint_id": "5cbd8f424c",
+   "graph": "biobricks-ice",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "525",
+   "november_downloaded": "525"
+  },
+  {
+   "endpoint_id": "4953915508",
+   "graph": "biobricks-ice",
+   "hints": "UMLS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "58",
+   "november_downloaded": "58"
+  },
+  {
+   "endpoint_id": "caa25f1f3c",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "34847",
+   "november_downloaded": "34847"
+  },
+  {
+   "endpoint_id": "67692f7308",
+   "graph": "spoke-okn",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "6066",
+   "november_downloaded": "6066"
+  },
+  {
+   "endpoint_id": "06707e970b",
+   "graph": "spoke-okn",
+   "hints": "InChIKey",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "762",
+   "november_downloaded": "762"
+  },
+  {
+   "endpoint_id": "10b7604b21",
+   "graph": "prokn",
+   "hints": "InChIKey",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "304376",
+   "november_downloaded": "304376"
+  },
+  {
+   "endpoint_id": "5410ce983e",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "10699",
+   "november_downloaded": "10699"
+  },
+  {
+   "endpoint_id": "d2a441718a",
+   "graph": "nasa-gesdisc-kg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "457036",
+   "november_downloaded": "457036"
+  },
+  {
+   "endpoint_id": "dd78bfce24",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "5463",
+   "november_downloaded": "5463"
+  },
+  {
+   "endpoint_id": "bc9c64aab3",
+   "graph": "nasa-gesdisc-kg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "918",
+   "november_downloaded": "918"
+  },
+  {
+   "endpoint_id": "f7194587dc",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "4135",
+   "november_downloaded": "4135"
+  },
+  {
+   "endpoint_id": "cf73836cc9",
+   "graph": "nasa-gesdisc-kg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "441",
+   "november_downloaded": "441"
+  },
+  {
+   "endpoint_id": "0b89152444",
+   "graph": "geoconnex",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "107122",
+   "november_downloaded": "107122"
+  },
+  {
+   "endpoint_id": "478cd0d8b2",
+   "graph": "hydrologykg",
+   "hints": "",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "56f9a82780",
+   "graph": "biobricks-ice",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "199729",
+   "november_downloaded": "199729"
+  },
+  {
+   "endpoint_id": "fb8de602df",
+   "graph": "biobricks-mesh",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "163134",
+   "november_downloaded": "163134"
+  },
+  {
+   "endpoint_id": "66faa9d9f3",
+   "graph": "biobricks-toxcast",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "9542",
+   "november_downloaded": "9542"
+  },
+  {
+   "endpoint_id": "0a8dab3a41",
+   "graph": "biobricks-aopwiki",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "391",
+   "november_downloaded": "391"
+  },
+  {
+   "endpoint_id": "97f7b1bc74",
+   "graph": "sawgraph",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "78",
+   "november_downloaded": "78"
+  },
+  {
+   "endpoint_id": "753075cee5",
+   "graph": "sockg",
+   "hints": "CAS",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "80",
+   "november_downloaded": "80"
+  },
+  {
+   "endpoint_id": "7b6f3bb386",
+   "graph": "biobricks-aopwiki",
+   "hints": "PubChem_CID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "403",
+   "november_downloaded": "403"
+  },
+  {
+   "endpoint_id": "30d37e4e67",
+   "graph": "biobricks-aopwiki",
+   "hints": "PubChem_CID",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "403",
+   "november_downloaded": "403"
+  },
+  {
+   "endpoint_id": "e5d0d35629",
+   "graph": "biobricks-aopwiki",
+   "hints": "ChEMBL",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "333",
+   "november_downloaded": "333"
+  },
+  {
+   "endpoint_id": "0b43047448",
+   "graph": "biobricks-aopwiki",
+   "hints": "DrugBank",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "210",
+   "november_downloaded": "210"
+  },
+  {
+   "endpoint_id": "34e0a04096",
+   "graph": "ruralkg",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "5420",
+   "november_downloaded": "5420"
+  },
+  {
+   "endpoint_id": "eaf43eae1e",
+   "graph": "scales",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "40918",
+   "november_downloaded": "40918"
+  },
+  {
+   "endpoint_id": "bf8826814d",
+   "graph": "dreamkg",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "235",
+   "november_downloaded": "235"
+  },
+  {
+   "endpoint_id": "188181a9b0",
+   "graph": "climatemodelskg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "39220",
+   "november_downloaded": "39220"
+  },
+  {
+   "endpoint_id": "a41c1e5600",
+   "graph": "nasa-gesdisc-kg",
+   "hints": "",
+   "october_status": "too_large",
+   "november_status": "too_large",
+   "comparable": "False",
+   "october_downloaded": "",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "6ea34df257",
+   "graph": "sudokn",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16010",
+   "november_downloaded": "16010"
+  },
+  {
+   "endpoint_id": "3194993714",
+   "graph": "nestkg",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16767",
+   "november_downloaded": "16767"
+  },
+  {
+   "endpoint_id": "fa6ecbab56",
+   "graph": "biobricks-aopwiki",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "7437",
+   "november_downloaded": "7437"
+  },
+  {
+   "endpoint_id": "ada730b040",
+   "graph": "biomarkerkg",
+   "hints": "UniProt",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "245",
+   "november_downloaded": "245"
+  },
+  {
+   "endpoint_id": "16c60a28e5",
+   "graph": "nestkg",
+   "hints": "MONDO",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "14",
+   "november_downloaded": "14"
+  },
+  {
+   "endpoint_id": "8d125f5d87",
+   "graph": "biomarkerkg",
+   "hints": "MONDO|dbSNP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "912",
+   "november_downloaded": "912"
+  },
+  {
+   "endpoint_id": "1de7a336ab",
+   "graph": "medical-device-kg",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "24317",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "627b13748e",
+   "graph": "sudokn",
+   "hints": "ZIP5",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "16010",
+   "november_downloaded": "16010"
+  },
+  {
+   "endpoint_id": "eae3c94fc8",
+   "graph": "biomarkerkg",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "201",
+   "november_downloaded": "201"
+  },
+  {
+   "endpoint_id": "94d349092a",
+   "graph": "spoke-okn",
+   "hints": "Entrez",
+   "october_status": "ok_truncated",
+   "november_status": "ok_truncated",
+   "comparable": "False",
+   "october_downloaded": "500001",
+   "november_downloaded": "500001"
+  },
+  {
+   "endpoint_id": "949ef5c414",
+   "graph": "spoke-genelab",
+   "hints": "Entrez",
+   "october_status": "ok_truncated",
+   "november_status": "ok_truncated",
+   "comparable": "False",
+   "october_downloaded": "500001",
+   "november_downloaded": "500001"
+  },
+  {
+   "endpoint_id": "75d73e9ad5",
+   "graph": "digcfdekg",
+   "hints": "Entrez",
+   "october_status": "ok_truncated",
+   "november_status": "ok_truncated",
+   "comparable": "False",
+   "october_downloaded": "500001",
+   "november_downloaded": "500001"
+  },
+  {
+   "endpoint_id": "44f24afb14",
+   "graph": "biomarkerkg",
+   "hints": "Entrez",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "201",
+   "november_downloaded": "201"
+  },
+  {
+   "endpoint_id": "4da0d1255e",
+   "graph": "rdkg",
+   "hints": "Entrez",
+   "october_status": "ok_uncounted",
+   "november_status": "ok_uncounted",
+   "comparable": "False",
+   "october_downloaded": "72376",
+   "november_downloaded": "72376"
+  },
+  {
+   "endpoint_id": "f972526a55",
+   "graph": "pankgraph",
+   "hints": "dbSNP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "19448",
+   "november_downloaded": "19448"
+  },
+  {
+   "endpoint_id": "1d4a35d29b",
+   "graph": "biomarkerkg",
+   "hints": "UBERON",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "53",
+   "november_downloaded": "53"
+  },
+  {
+   "endpoint_id": "b5436140be",
+   "graph": "medical-device-kg",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "empty",
+   "comparable": "True",
+   "october_downloaded": "23715",
+   "november_downloaded": ""
+  },
+  {
+   "endpoint_id": "645d2852bc",
+   "graph": "sudokn",
+   "hints": "",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "30520",
+   "november_downloaded": "30520"
+  },
+  {
+   "endpoint_id": "ab81ace6e7",
+   "graph": "prokn",
+   "hints": "dbSNP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "68695",
+   "november_downloaded": "68695"
+  },
+  {
+   "endpoint_id": "8c3ee042c3",
+   "graph": "prokn",
+   "hints": "dbSNP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "68695",
+   "november_downloaded": "68695"
+  },
+  {
+   "endpoint_id": "b8ecd03f55",
+   "graph": "pankgraph",
+   "hints": "dbSNP",
+   "october_status": "ok",
+   "november_status": "ok",
+   "comparable": "True",
+   "october_downloaded": "19448",
+   "november_downloaded": "19448"
+  }
+ ]
+}

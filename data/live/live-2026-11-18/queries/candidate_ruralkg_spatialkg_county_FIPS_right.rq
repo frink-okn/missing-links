@@ -1,0 +1,2 @@
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> . } FILTER(STR(?k0) = "http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01001") } LIMIT 1

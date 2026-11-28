@@ -1,0 +1,18 @@
+# Step 1 of 2: what are RuralKG's KWG resource IRIs typed as?
+# Why: KGF's namespace inventory lists 3,309 RuralKG IRIs in
+# http://stko-kwg.geog.ucsb.edu/lod/resource/ (all of them as subjects),
+# and RuralKG's county endpoint holds 3,234 counties, so about 75 other
+# KWG IRIs are unexplained. States would show up here, for example typed
+# kwg-ont:AdministrativeRegion_1, with a 2-digit administrativeRegion.USA.NN IRI.
+# Cheap: the predicate is fixed (rdf:type), and the string tests run only
+# on typed nodes, after the namespace prefix check.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.rq
+SELECT ?type (COUNT(DISTINCT ?r) AS ?n) (COUNT(DISTINCT ?state) AS ?state_shaped) (SAMPLE(?r) AS ?example)
+WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?r a ?type . }
+  FILTER(STRSTARTS(STR(?r), "http://stko-kwg.geog.ucsb.edu/lod/resource/"))
+  BIND(IF(REGEX(STR(?r), "administrativeRegion[.]USA[.][0-9]{2}$"), ?r, ?unbound) AS ?state)
+}
+GROUP BY ?type
+ORDER BY DESC(?n)

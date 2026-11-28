@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/nikg> { ?v1 <http://stko-kwg.geog.ucsb.edu/lod/ontology/sfWithin> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://metadata.phila.gov/kwgr_administrativeRegion_USA_')) } BIND(REPLACE(STR(?v2),'^.*administrativeRegion_USA_([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0) FILTER(STR(?k0) = "http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.17031") } LIMIT 1

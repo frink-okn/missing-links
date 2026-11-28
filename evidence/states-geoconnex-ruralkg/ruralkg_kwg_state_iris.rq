@@ -1,0 +1,18 @@
+# Does RuralKG hold any KWG state IRI (administrativeRegion.USA.NN)?
+# Why: KGF's namespace inventory (map-2026-10-15c releases) lists 3,309
+# RuralKG IRIs in http://stko-kwg.geog.ucsb.edu/lod/resource/, the
+# namespace KWG state IRIs live in, but no saved run looked for states.
+# Checks both roles (subject and object). RuralKG is small (~885k triples).
+# RESULT: timed out after 120 s on 2026-11-28 (see live_log.jsonl): the UNION
+# over both roles with a REGEX on every term scans the whole graph twice.
+# Superseded by ruralkg_kwg_types.rq and ruralkg_kwg_predicates.rq.
+# Kept as a record of what was tried. Originally run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_state_iris.rq
+# An empty result means RuralKG has no KWG state IRI; record that.
+SELECT DISTINCT ?region WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> {
+    { ?region ?p ?o . } UNION { ?s ?p ?region . }
+  }
+  FILTER(isIRI(?region) && REGEX(STR(?region), "administrativeRegion[.]USA[.][0-9]{2}$"))
+}
+LIMIT 100

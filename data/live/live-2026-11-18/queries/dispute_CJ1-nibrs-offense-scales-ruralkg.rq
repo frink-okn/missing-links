@@ -1,0 +1,6 @@
+PREFIX fbi: <http://fbi.gov/cjis/nibrs/2023.0/>
+PREFIX rk: <http://sail.ua.edu/ruralkg/variable/>
+SELECT (COUNT(DISTINCT ?off) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/scales> { ?ch fbi:OffenseUCRCode ?off . }
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?ans rk:answerContent ?off . }
+}

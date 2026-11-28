@@ -1,0 +1,50 @@
+id: states-spatialkg-spoke-okn
+title: "SpatialKG and SPOKE-OKN join on 51 states after rebuilding the location IRI; Puerto Rico is only in SPOKE-OKN"
+problem_type: different_namespaces
+identifier_type: state identifier
+graphs:
+  - graph: spatialkg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS"
+  - graph: spoke-okn
+    namespace: https://purl.org/okn/frink/kg/spoke-okn/location/
+    example_id: https://purl.org/okn/frink/kg/spoke-okn/location/01
+    representation: "node IRI .../location/{FIPS2}, a schema:AdministrativeArea state node (catalog K4)"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    The pair joins on states. Catalog entry K4 records 51 shared
+    states and the computed map finds 51. SpatialKG writes a state as
+    a KWG administrative-region IRI and SPOKE-OKN as a
+    .../location/{FIPS2} node IRI. SPOKE-OKN has one state code
+    SpatialKG lacks: Puerto Rico (72).
+  queries:
+    - "evidence/states-spatialkg-spoke-okn/catalog_K4-state-fips.rq"
+  counts:
+    - "Catalog K4 verified_count: 51 (catalog-2026-11-18, verified_on 2026-11-09); its skeleton query was not re-run by us"
+    - "Computed map, shared state keys: 51 (map-2026-10-15c)"
+    - "The November re-extraction could not count SPOKE-OKN's state endpoint (count_failed), so there is no November figure for this pair."
+    - "State codes per graph (map-2026-10-15c keys): SpatialKG 51, SPOKE-OKN 52; only in SPOKE-OKN: 72"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: cataloged
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries:
+        - id: K4-state-fips
+          verified_count: 51
+          skeleton_verified: true
+      other_entries_for_pair: [K1-county-fips]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 51
+    november: null
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  Catalog K4's hinge note says SPOKE-OKN additionally carries
+  PR/territory, which the key sets confirm is exactly Puerto Rico,
+  72.

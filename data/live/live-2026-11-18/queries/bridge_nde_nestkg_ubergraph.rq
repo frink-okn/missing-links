@@ -1,0 +1,2 @@
+
+SELECT ?k0 ?k1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?k1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?k0 . FILTER(STRSTARTS(STR(?k1),'http://purl.obolibrary.org/obo/MONDO_')) } FILTER(STRENDS(STR(?k0), "0050686") && STRENDS(STR(?k1), "0004992")) } LIMIT 50

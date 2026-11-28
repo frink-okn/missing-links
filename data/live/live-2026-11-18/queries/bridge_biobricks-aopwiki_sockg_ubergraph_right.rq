@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v1 <http://w3id.org/coso/v1/contaminoso#casNumber> ?v2 . } BIND(IRI(CONCAT('http://identifiers.org/cas/', STR(?v2))) AS ?k0) FILTER(STR(?k0) = "http://identifiers.org/cas/1912-24-9") } LIMIT 1

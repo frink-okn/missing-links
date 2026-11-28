@@ -1,0 +1,6 @@
+SELECT (COUNT(DISTINCT ?k) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?c a <https://climatepub4kg.github.io/ontology#Platform> ; <https://climatepub4kg.github.io/ontology#name> ?cn .
+    BIND(LCASE(STR(?cn)) AS ?k) }
+  GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?d <https://purl.org/okn/frink/kg/nasa-gesdisc/schema/HAS_PLATFORM> ?x . ?x <http://www.w3.org/2000/01/rdf-schema#label> ?nl .
+    BIND(LCASE(STR(?nl)) AS ?k) }
+}

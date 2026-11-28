@@ -1,121 +1,115 @@
-# Test missing-links locally, before creating the repository
+# Test missing-links locally, before pushing
 
-Do this on your own computer, in the folder you copied the
-skeleton into. Nothing here needs an account, a server, or a
-language model. The only requirement is Python 3.10 or later.
+Do this on your own computer, in the repository folder, before you
+push a branch. Nothing here needs an account, a server, or a
+language model. You need Python 3.10 or later and PyYAML. The
+optional LinkML step needs `pip install linkml`.
 
-## 1. Get into the folder
-
-In Anaconda Prompt, or any terminal:
+In Anaconda Prompt (or any terminal):
 
 ```bash
 cd missing-links
-```
-
-Check Python:
-
-```bash
-python --version
-```
-
-You need 3.10 or later. If `python` does not work, try
-`python3 --version` and use `python3` in the commands below.
-
-## 2. Install PyYAML
-
-```bash
+conda activate OKN          # or any environment with Python 3.10+
 pip install pyyaml
 ```
 
-PyYAML is the only dependency. It reads the YAML record files.
-There is no other install step.
+If `python3` does not work on Windows, use `python` below.
 
-## 3. Validate the records
-
-```bash
-python scripts/validate_records.py
-```
-
-You should see:
-
-```
-OK: 3 record(s) valid.
-```
-
-That means all three example records pass: the two graphs, the
-problem type, the identifier type, the proposed standard (or
-`to_be_confirmed`), and the evidence summary are all present.
-
-## 4. Build the views
+## 1. Run the tests
 
 ```bash
-python scripts/build_views.py
+python3 -m unittest discover -s tests -v
 ```
 
-You should see:
+Every test should pass (`OK` at the end). The tests cover the pinned
+evidence, the validator (including one test per kind of broken
+record), the views, the skill validator, the snapshot script, and
+the live client against a local stand-in server. No test reaches
+the real federation.
 
-```
-Wrote 3 record(s) to docs/index.html and docs/matrix.html.
-```
-
-## 5. Look at the views
-
-Open these two files in a browser, by double-clicking them:
-
-- `docs/index.html` — the list of the three records.
-- `docs/matrix.html` — the cross-graph matrix. GeoConnex,
-  RuralKG, and SpatialKG are the rows and columns. Each pair
-  with a record shows that record's id and its status, `open`.
-  The other cells are empty.
-
-No server is needed. They are plain static pages.
-
-## 6. Check that a bad record fails
-
-This is the test that matters most, because it is what the
-GitHub Action will do on a pull request.
-
-1. Make a copy of one record, for example
-   `records/state-identifiers/states-geoconnex-ruralkg.yaml`,
-   and delete the `evidence:` block from the copy, or change
-   `status: open` to `status: finished`.
-2. Run the validator again:
+## 2. Validate the records
 
 ```bash
-python scripts/validate_records.py
+python3 scripts/validate_records.py
 ```
 
-It should fail, and name the file and the field that is wrong.
-3. Delete the copy you made, and run the validator once more.
-   It should pass again.
+You should see `OK: 9 record(s) valid against catalog-2026-11-18,
+map-2026-10-15c, ablation-2026-11-19, live-2026-11-18.`
 
-If the validator passes a record with no evidence, or with a
-status that is not one of `open`, `under_review`, `accepted`,
-or `rejected`, do not create the repository yet. Tell me what
-it did, and I will fix it.
+## 3. Validate the skill
 
-## 7. Check the workflows read correctly
+```bash
+python3 scripts/validate_skills.py
+```
 
-Open these two files and check they look like plain text, with
-no error in your editor:
+You should see `OK: 1 skill(s) valid: research.` This also runs
+the skill's offline example commands.
 
-- `.github/workflows/validate.yml`
-- `.github/workflows/pages.yml`
+## 4. Build and look at the views
 
-You do not need to run them locally. They run on GitHub, after
-the repository is created. `validate.yml` runs on every pull
-request. `pages.yml` runs only on merge to main, and publishes
-the views.
+```bash
+python3 scripts/build_views.py
+```
 
-## 8. Only then, create the repository
+Open `docs/matrix.html` in a browser. Each cell names the records
+for a pair, with a finding badge and status. Select a record id: it
+opens `docs/records/<id>.html`, with the graphs and what each uses,
+what the crosswalk catalog and the connection map say, the cited
+queries (select "show"), and the counts.
 
-Do not create the repository in the organisation until steps
-3 to 6 pass on your computer.
+Then check git sees no change to `docs/` beyond what you meant
+(`git status docs`). CI fails if the committed `docs/` does not
+match a fresh build.
 
-When you do create it, create an empty repository, then copy
-these files into it, add them, commit, and push. Do not copy
-the zip file itself, and do not use force push. Enable Pages
-once, in Settings > Pages > Source: GitHub Actions, before
-the first merge to main. The first `pages.yml` run will fail
-until Pages is enabled, in the same way it did for the
-connection-map repo.
+## 5. Check that a bad record fails
+
+1. Copy a record, for example
+   `records/state-identifiers/states-geoconnex-sockg.yaml`, and in the
+   copy change `shared_keys: 18` to `shared_keys: 19`.
+2. Run `python3 scripts/validate_records.py`. It must fail, name the
+   file, and say the pinned evidence says 18, with the command to
+   regenerate the block.
+3. Restore the value (or delete the copy) and run it again. It
+   passes.
+
+## 6. Optional: LinkML, as CI runs it
+
+```bash
+pip install "linkml>=1.9,<2"
+linkml-lint schema/missing_link.yaml
+linkml-validate -s schema/missing_link.yaml -C MissingLinkRecord records/state-identifiers/*.yaml
+linkml-validate -s schema/missing_link.yaml -C MissingLinkRecord tests/fixtures/bad_record_linkml.yaml
+```
+
+The first two should report no problems; the last must fail.
+
+## 7. Optional: the live checks
+
+These need the network and are never run by CI. Each one settles a
+value that is still `to_be_confirmed`, and saves its result beside
+the query:
+
+```bash
+python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq
+python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/witness_state_fips_count.rq
+python3 scripts/kgf_live.py sparql evidence/states-ruralkg-spatialkg/witness_state_count.rq
+```
+
+These finish the RuralKG state records: which 56 state codes RuralKG
+holds, and how many it shares with GeoConnex and with SpatialKG. The
+earlier checks (the two witness counts, 52 and 18, and the RuralKG
+predicate census) were run on 2026-11-28 and are saved under
+`evidence/`. Update the records from what these return, re-run steps
+1 to 4, and commit the saved `.csv` and `live_log.jsonl` files with
+them.
+
+## 8. Try the skill
+
+Start a Claude session in this folder and type:
+
+```
+/research US state identifiers across the federation
+```
+
+It should find the same nine pairs and report that the records are
+up to date, listing what is still `to_be_confirmed`.

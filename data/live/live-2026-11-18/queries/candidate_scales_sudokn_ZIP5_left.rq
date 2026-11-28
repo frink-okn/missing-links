@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { { SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/scales> { ?v1 <http://release.niem.gov/niem/niem-core/5.0/#AddressPostalCode> ?v2 . } BIND(REPLACE(STR(?v2),"[^0-9]","") AS ?v3) BIND(IF(STRLEN(?v3)=3, CONCAT("00",?v3), IF(STRLEN(?v3)=4, CONCAT("0",?v3), SUBSTR(?v3,1,5))) AS ?k0) } } FILTER(STR(?k0) = "00501") } LIMIT 1

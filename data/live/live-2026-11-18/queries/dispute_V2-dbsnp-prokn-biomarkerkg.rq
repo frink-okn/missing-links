@@ -1,0 +1,10 @@
+SELECT (COUNT(DISTINCT ?rs) AS ?n) WHERE {
+  { SELECT DISTINCT ?rs WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/prokn> {
+        ?v a <http://purl.uniprot.org/core/Natural_Variant_Annotation> ;
+           <http://schema.org/description> ?d . }
+      FILTER(CONTAINS(STR(?d),'dbSNP:rs'))
+      BIND(REPLACE(STR(?d),'^.*dbSNP:rs([0-9]+).*$','$1') AS ?rs) } }
+  BIND(IRI(CONCAT('https://www.ncbi.nlm.nih.gov/snp/rs',?rs)) AS ?b)
+  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?s ?p ?b . }
+}

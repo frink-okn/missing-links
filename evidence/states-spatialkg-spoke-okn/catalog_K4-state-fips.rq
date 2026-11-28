@@ -1,0 +1,10 @@
+# Skeleton query of catalog entry K4-state-fips (catalog-2026-11-18, commit e3026853fa2cab13b1e303cdd0a59798898ebe23).
+# Catalog verified_count: 51.
+# Run against https://apps.okn.us/federation/sparql
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?fips WHERE { GRAPH <https://purl.org/okn/frink/kg/spatialkg> {
+      ?reg <http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS> ?fips ;
+           a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . } } }
+  BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?fips)) AS ?loc)
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?loc ?p ?o . }
+}

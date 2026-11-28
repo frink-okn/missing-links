@@ -1,0 +1,12 @@
+SELECT (COUNT(DISTINCT ?ez) AS ?n) WHERE {
+  { SELECT DISTINCT ?ez WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> {
+        VALUES ?bp { <http://purl.obolibrary.org/obo/OBCI_1000009>
+                     <http://purl.obolibrary.org/obo/OBCI_1000015>
+                     <http://purl.obolibrary.org/obo/OBCI_1000016>
+                     <http://purl.obolibrary.org/obo/OBCI_1000017> }
+        ?s ?bp ?g . FILTER(STRSTARTS(STR(?g),'https://pubchem.ncbi.nlm.nih.gov/rest/rdf/gene/GID')) }
+      BIND(REPLACE(STR(?g),'^.*/gene/GID','') AS ?ez) } }
+  BIND(IRI(CONCAT('http://www.ncbi.nlm.nih.gov/gene/',?ez)) AS ?gg)
+  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?gg ?pp ?oo }
+}

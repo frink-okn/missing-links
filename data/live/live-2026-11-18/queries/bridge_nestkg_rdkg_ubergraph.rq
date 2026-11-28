@@ -1,0 +1,2 @@
+
+SELECT ?k0 ?k1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?k0 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v1 . FILTER(STRSTARTS(STR(?v1),'Orphanet:')) } BIND(IRI(CONCAT('http://www.orpha.net/ORDO/Orphanet_',REPLACE(STR(?v1),'^Orphanet:',''))) AS ?k1) FILTER(STRENDS(STR(?k0), "0005036") && STRENDS(STR(?k1), "464463")) } LIMIT 50

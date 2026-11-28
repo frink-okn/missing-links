@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?k0 . } FILTER(STR(?k0) = "https://identifiers.org/chebi/CHEBI:15930") } LIMIT 1

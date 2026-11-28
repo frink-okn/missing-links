@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://aopkb.org/aop_ontology#has_chemical_entity> ?v2 . } BIND(IRI(REPLACE(STR(?v2),'https://identifiers.org/cas/','http://identifiers.org/cas/')) AS ?k0) FILTER(STR(?k0) = "http://identifiers.org/cas/1763-23-1") } LIMIT 1

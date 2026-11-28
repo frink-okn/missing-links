@@ -1,0 +1,3 @@
+
+SELECT ?k0 WHERE { VALUES ?k0 { <http://identifiers.org/ensembl/ENSDARG00000067976> } GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 ?v1 ?v2 . }  } LIMIT 1
+

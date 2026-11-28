@@ -1,0 +1,6 @@
+SELECT (COUNT(DISTINCT ?bare) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?p1 <https://climatepub4kg.github.io/ontology#doi> ?d1 .
+    BIND(LCASE(REPLACE(STR(?d1),"^https?://(dx[.])?doi[.]org/","")) AS ?bare) }
+  GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?p2 <http://purl.org/ontology/bibo/doi> ?d2 .
+    BIND(LCASE(REPLACE(STR(?d2),"^https?://(dx[.])?doi[.]org/","")) AS ?bare) }
+}

@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { { SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?v1 <https://purl.org/okn/frink/kg/digcfdekg/schema/geneToTrait> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://www.ebi.ac.uk/efo/EFO_') || STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_') || CONTAINS(STR(?k0),'Orphanet_')) } } } FILTER(STR(?k0) = "http://purl.obolibrary.org/obo/MONDO_0004992") } LIMIT 1

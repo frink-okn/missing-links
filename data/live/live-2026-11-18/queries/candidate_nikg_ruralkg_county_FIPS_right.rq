@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { { SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?v2 <http://sail.ua.edu/ruralkg/settlementtype/censusCounty> ?v3 . } FILTER(STRSTARTS(STR(?v3),'http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.')) BIND(REPLACE(STR(?v3),'^.*administrativeRegion[.]USA[.]([0-9]{5}).*$','$1') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{5}$')) } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0) FILTER(STR(?k0) = "https://purl.org/okn/frink/kg/spoke-okn/location/17031") } LIMIT 1

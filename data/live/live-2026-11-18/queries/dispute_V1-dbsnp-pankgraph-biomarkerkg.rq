@@ -1,0 +1,7 @@
+SELECT (COUNT(DISTINCT ?rs) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?g <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?snp .
+    FILTER(STRSTARTS(STR(?snp),'https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/')) }
+  BIND(REPLACE(STR(?snp),'^.*/refsnp/','') AS ?rs)
+  BIND(IRI(CONCAT('https://www.ncbi.nlm.nih.gov/snp/rs',?rs)) AS ?b)
+  GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?s ?p ?b . }
+}

@@ -1,0 +1,14 @@
+# Which 56 state IRIs does RuralKG hold? (ruralkg_kwg_predicates.rq found 56
+# administrativeRegion.USA.NN objects of https://schema.org/containedInPlace
+# on 2026-11-28.) Lists them, to compare with the 51 in SpatialKG and the
+# 56 in GeoConnex. The predicate is bound with IRI(CONCAT(...)), as the
+# catalog's methodology note advises for HTTPS schema.org predicates.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq
+SELECT DISTINCT ?state WHERE {
+  BIND(IRI(CONCAT("https://schema.org/", "containedInPlace")) AS ?p)
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?x ?p ?state . }
+  FILTER(STRSTARTS(STR(?state), "http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA."))
+  FILTER(REGEX(STR(?state), "administrativeRegion[.]USA[.][0-9]{2}$"))
+}
+ORDER BY ?state

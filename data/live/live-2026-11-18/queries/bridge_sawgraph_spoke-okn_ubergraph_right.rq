@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/CHEBI_')) } FILTER(STR(?k0) = "http://purl.obolibrary.org/obo/CHEBI_132446") } LIMIT 1

@@ -1,0 +1,8 @@
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?state WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> {
+      ?a <http://asu.edu/semantics/SUDOKN/locatedInState>/<http://www.w3.org/2000/01/rdf-schema#label> ?state . } } }
+  GRAPH <https://purl.org/okn/frink/kg/spatialkg> {
+    ?r a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> ;
+       <http://www.w3.org/2000/01/rdf-schema#label> ?state ;
+       <http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS> ?fips . }
+}
