@@ -1,0 +1,50 @@
+id: states-sockg-spoke-okn
+title: "SOCKG and SPOKE-OKN join on 18 states only after rebuilding SPOKE-OKN's location IRI from the KWG form"
+problem_type: different_namespaces
+identifier_type: state identifier
+graphs:
+  - graph: sockg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI in the KWG form, instance of kwg-ont:AdministrativeRegion_1 (catalog K5, H2)"
+  - graph: spoke-okn
+    namespace: https://purl.org/okn/frink/kg/spoke-okn/location/
+    example_id: https://purl.org/okn/frink/kg/spoke-okn/location/01
+    representation: "node IRI .../location/{FIPS2}, a schema:AdministrativeArea state node (catalog K4)"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    The pair joins on states. Catalog entry K5 records 18 shared
+    states and the computed map finds 18. SOCKG writes a state as a
+    KWG administrative-region IRI and SPOKE-OKN as a
+    .../location/{FIPS2} node IRI, so the join extracts the FIPS from
+    one and rebuilds the other.
+  queries:
+    - "evidence/states-sockg-spoke-okn/catalog_K5-state-fips.rq"
+  counts:
+    - "Catalog K5 verified_count: 18 (catalog-2026-11-18, verified_on 2026-11-09); its skeleton query was not re-run by us"
+    - "Computed map, shared state keys: 18 (map-2026-10-15c)"
+    - "The November re-extraction could not count SPOKE-OKN's state endpoint (count_failed), so there is no November figure for this pair."
+    - "State codes per graph (map-2026-10-15c keys): SOCKG 18, SPOKE-OKN 52"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: cataloged
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries:
+        - id: K5-state-fips
+          verified_count: 18
+          skeleton_verified: true
+      other_entries_for_pair: [K3-county-fips]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 18
+    november: null
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  Catalog K5 records about 36 SOCKG state nodes against 18 distinct
+  state codes in the key set; worth a check before a standard is
+  chosen (see states-sockg-spatialkg).

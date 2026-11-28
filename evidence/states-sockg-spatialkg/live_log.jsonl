@@ -1,0 +1,1 @@
+{"name": "witness_state_fips_count", "query_file": "evidence/states-sockg-spatialkg/witness_state_fips_count.rq", "endpoint": "https://apps.okn.us/federation/sparql", "checked_at": "2026-11-28T02:44:46.357417+00:00", "ok": true, "status": 200, "body": "n\n18\n", "elapsed_s": 0.265}

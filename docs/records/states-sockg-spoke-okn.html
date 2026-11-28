@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>states-sockg-spoke-okn — missing-links</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f2f2f2; }
+code { background: #f2f2f2; padding: 0.1rem 0.3rem; word-break: break-all; }
+pre { background: #f6f8fa; padding: 0.6rem; overflow-x: auto; font-size: 0.85rem; }
+a { color: #0b5cad; }
+td.cell a { display: block; }
+td.cell code { word-break: normal; overflow-wrap: normal; }
+.badge { display: inline-block; padding: 0 0.4rem; border-radius: 0.6rem; font-size: 0.8rem; border: 1px solid #999; white-space: nowrap; }
+.f-uncataloged_route { background: #fff1d6; border-color: #b7791f; }
+.f-cataloged { background: #e3f4e6; border-color: #2f7d3b; }
+.f-catalog_only { background: #e8eefb; border-color: #3a5ea8; }
+.f-no_evidence { background: #f0f0f0; border-color: #777; }
+.muted { color: #57606a; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; }
+dt { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>missing-links</h1>
+<p><a href="../index.html">Records</a> · <a href="../matrix.html">Cross-graph matrix</a></p>
+<h2>states-sockg-spoke-okn</h2>
+<p><strong>SOCKG and SPOKE-OKN join on 18 states only after rebuilding SPOKE-OKN&#x27;s location IRI from the KWG form</strong></p><dl><dt>Id</dt><dd><code>states-sockg-spoke-okn</code></dd><dt>Status</dt><dd>open</dd><dt>Problem type</dt><dd>different_namespaces</dd><dt>Identifier</dt><dd>state identifier</dd><dt>Proposed standard</dt><dd><code>to_be_confirmed</code></dd><dt>Created</dt><dd>2026-11-27</dd><dt>Record file</dt><dd><a href="https://github.com/frink-okn/missing-links/blob/main/records/state-identifiers/states-sockg-spoke-okn.yaml"><code>records/state-identifiers/states-sockg-spoke-okn.yaml</code></a></dd></dl><h3>Graphs and what each uses</h3><table><tr><th>Graph</th><th>Namespace</th><th>Example</th><th>Representation</th><th>KGF release</th></tr><tr><td>sockg</td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.</code></td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01</code></td><td>node IRI in the KWG form, instance of kwg-ont:AdministrativeRegion_1 (catalog K5, H2)</td><td>v0.0.10</td></tr><tr><td>spoke-okn</td><td><code>https://purl.org/okn/frink/kg/spoke-okn/location/</code></td><td><code>https://purl.org/okn/frink/kg/spoke-okn/location/01</code></td><td>node IRI .../location/{FIPS2}, a schema:AdministrativeArea state node (catalog K4)</td><td>v0.0.6</td></tr></table><h3>What the crosswalks and the connection map say</h3><table><tr><th>Pair</th><td>sockg × spoke-okn</td></tr><tr><th>Scheme</th><td><code>state_FIPS</code></td></tr><tr><th>Finding</th><td><span class="badge f-cataloged">in catalog</span> The catalog has a verified entry for this scheme and the computed map finds shared keys.</td></tr><tr><th>Catalog entries for this scheme</th><td><ul><li><code>K5-state-fips</code>: verified count 18, skeleton query verified: yes<br><span class="muted">key namespace:</span> http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA. (rebuilt) ; bare 2-digit state FIPS in spoke-okn<br><span class="muted">normalisation:</span> Same 2-digit-FIPS extract-and-rebuild as K4; join to sockg&#x27;s AdministrativeRegion_1 state nodes (KWG form, base-file H2).</li></ul></td></tr><tr><th>Catalog entries on other schemes</th><td><code>K3-county-fips</code></td></tr><tr><th>Catalog snapshot</th><td><code>catalog-2026-11-18</code></td></tr><tr><th>Computed map, shared keys</th><td>18 <span class="muted">(map-2026-10-15c)</span></td></tr><tr><th>November re-extraction</th><td>no row for this pair</td></tr></table><h3>Evidence</h3><p>The pair joins on states. Catalog entry K5 records 18 shared states and the computed map finds 18. SOCKG writes a state as a KWG administrative-region IRI and SPOKE-OKN as a .../location/{FIPS2} node IRI, so the join extracts the FIPS from one and rebuilds the other.
+</p><h4>Queries</h4><ul><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-sockg-spoke-okn/catalog_K5-state-fips.rq"><code>evidence/states-sockg-spoke-okn/catalog_K5-state-fips.rq</code></a><details><summary>show</summary><pre># Skeleton query of catalog entry K5-state-fips (catalog-2026-11-18, commit e3026853fa2cab13b1e303cdd0a59798898ebe23).
+# Catalog verified_count: 18.
+# Run against https://apps.okn.us/federation/sparql
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?fips WHERE { GRAPH &lt;https://purl.org/okn/frink/kg/sockg&gt; {
+      ?reg a &lt;http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1&gt; . }
+      BIND(REPLACE(STR(?reg),&#x27;^.*administrativeRegion[.]USA[.]([0-9]{2}).*$&#x27;,&#x27;$1&#x27;) AS ?fips)
+      FILTER(REGEX(?fips,&#x27;^[0-9]{2}$&#x27;)) } }
+  BIND(IRI(CONCAT(&#x27;https://purl.org/okn/frink/kg/spoke-okn/location/&#x27;, ?fips)) AS ?loc)
+  GRAPH &lt;https://purl.org/okn/frink/kg/spoke-okn&gt; { ?loc ?p ?o . }
+}
+</pre></details></li></ul><h4>Counts</h4><ul><li>Catalog K5 verified_count: 18 (catalog-2026-11-18, verified_on 2026-11-09); its skeleton query was not re-run by us</li><li>Computed map, shared state keys: 18 (map-2026-10-15c)</li><li>The November re-extraction could not count SPOKE-OKN&#x27;s state endpoint (count_failed), so there is no November figure for this pair.</li><li>State codes per graph (map-2026-10-15c keys): SOCKG 18, SPOKE-OKN 52</li></ul><p class="muted">Source: Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18</p><h3>Failed matches</h3><p>None recorded.</p><h3>Notes</h3><p>Catalog K5 records about 36 SOCKG state nodes against 18 distinct state codes in the key set; worth a check before a standard is chosen (see states-sockg-spatialkg).
+</p>
+</body>
+</html>

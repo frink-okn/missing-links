@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?sec) AS ?n) WHERE {
+  { SELECT DISTINCT ?sec WHERE { GRAPH <https://purl.org/okn/frink/kg/securechainkg> { ?a <http://asu.edu/semantics/SUDOKN/suppliesToIndustry> ?si . } BIND(LCASE(REPLACE(STR(?si),'^.*/SUDOKN/(.*)-inst$','$1')) AS ?sec) } }
+  { SELECT DISTINCT ?sec WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { ?b <http://asu.edu/semantics/SUDOKN/suppliesToIndustry> ?di . } BIND(LCASE(REPLACE(REPLACE(STR(?di),'^.*/SUDOKN/(.*)-industry-individual$','$1'),'%20','')) AS ?sec) } }
+}

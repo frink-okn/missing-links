@@ -1,0 +1,3 @@
+
+SELECT ?k0 WHERE { VALUES ?k0 { <http://www.orpha.net/ORDO/Orphanet_319276> } GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?k0 ?v1 ?v2 }  } LIMIT 1
+

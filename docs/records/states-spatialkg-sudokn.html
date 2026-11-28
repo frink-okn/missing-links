@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>states-spatialkg-sudokn — missing-links</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f2f2f2; }
+code { background: #f2f2f2; padding: 0.1rem 0.3rem; word-break: break-all; }
+pre { background: #f6f8fa; padding: 0.6rem; overflow-x: auto; font-size: 0.85rem; }
+a { color: #0b5cad; }
+td.cell a { display: block; }
+td.cell code { word-break: normal; overflow-wrap: normal; }
+.badge { display: inline-block; padding: 0 0.4rem; border-radius: 0.6rem; font-size: 0.8rem; border: 1px solid #999; white-space: nowrap; }
+.f-uncataloged_route { background: #fff1d6; border-color: #b7791f; }
+.f-cataloged { background: #e3f4e6; border-color: #2f7d3b; }
+.f-catalog_only { background: #e8eefb; border-color: #3a5ea8; }
+.f-no_evidence { background: #f0f0f0; border-color: #777; }
+.muted { color: #57606a; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; }
+dt { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>missing-links</h1>
+<p><a href="../index.html">Records</a> · <a href="../matrix.html">Cross-graph matrix</a></p>
+<h2>states-spatialkg-sudokn</h2>
+<p><strong>SUDOKN has no state identifier: it joins SpatialKG on 51 states by exact state-name label only</strong></p><dl><dt>Id</dt><dd><code>states-spatialkg-sudokn</code></dd><dt>Status</dt><dd>open</dd><dt>Problem type</dt><dd>other</dd><dt>Identifier</dt><dd>state identifier</dd><dt>Proposed standard</dt><dd><code>to_be_confirmed</code></dd><dt>Created</dt><dd>2026-11-27</dd><dt>Record file</dt><dd><a href="https://github.com/frink-okn/missing-links/blob/main/records/state-identifiers/states-spatialkg-sudokn.yaml"><code>records/state-identifiers/states-spatialkg-sudokn.yaml</code></a></dd></dl><h3>Graphs and what each uses</h3><table><tr><th>Graph</th><th>Namespace</th><th>Example</th><th>Representation</th><th>KGF release</th></tr><tr><td>spatialkg</td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.</code></td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01</code></td><td>node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS</td><td>v0.0.6</td></tr><tr><td>sudokn</td><td><code>none</code></td><td><code>to_be_confirmed</code></td><td>no state IRI or FIPS; the state is a free-text rdfs:label reached by SUDOKN:locatedInState (catalog SU1)</td><td>v0.0.10</td></tr></table><h3>What the crosswalks and the connection map say</h3><table><tr><th>Pair</th><td>spatialkg × sudokn</td></tr><tr><th>Scheme</th><td><code>state_FIPS</code></td></tr><tr><th>Finding</th><td><span class="badge f-catalog_only">catalog only</span> The catalog has an entry, but the computed map finds no shared identifier keys.</td></tr><tr><th>Catalog entries for this scheme</th><td><ul><li><code>SU1-state-sudokn-spatialkg</code>: verified count 51, skeleton query verified: yes<br><span class="muted">key namespace:</span> SUDOKN locatedInState rdfs:label (full state name, e.g. &#x27;Ohio&#x27;) == spatialkg AdministrativeRegion_1 rdfs:label; state FIPS via http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS<br><span class="muted">normalisation:</span> SUDOKN has no FIPS or admin-region IRI; it stores the state only as a free-text label on the GeospatialSite (company -&gt; geosite via the shared web-domain prefix -&gt; locatedInState/rdfs:label). spatialkg&#x27;s AdministrativeRegion_1 node carries the same full state-name string as rdfs:label plus kwg-ont:hasFIPS. Join on the exact label string; non-US states (Ontario, Bavaria, ...) drop out. Location lives on -geosite-N-instance nodes, NOT on -company-instance; for NAICS-scoped queries reconstruct the geosite IRI from the company&#x27;s web-domain prefix.</li></ul></td></tr><tr><th>Catalog entries on other schemes</th><td><code>SU2-s2computed-sudokn-spatialkg</code></td></tr><tr><th>Catalog snapshot</th><td><code>catalog-2026-11-18</code></td></tr><tr><th>Computed map, shared keys</th><td>none <span class="muted">(map-2026-10-15c)</span></td></tr><tr><th>November re-extraction</th><td>no row for this pair</td></tr></table><h3>Evidence</h3><p>Catalog entry SU1 joins the pair on 51 states, and its skeleton query returned 51 live on 2026-11-19. But SUDOKN holds no state IRI or FIPS code: the join matches SUDOKN&#x27;s free-text state label to SpatialKG&#x27;s rdfs:label. The computed map therefore finds no shared identifier keys, which is why the finding is catalog_only.
+</p><h4>Queries</h4><ul><li><a href="https://github.com/frink-okn/missing-links/blob/main/data/live/live-2026-11-18/queries/dispute_SU1-state-sudokn-spatialkg.rq"><code>data/live/live-2026-11-18/queries/dispute_SU1-state-sudokn-spatialkg.rq</code></a><details><summary>show</summary><pre>SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?state WHERE { GRAPH &lt;https://purl.org/okn/frink/kg/sudokn&gt; {
+      ?a &lt;http://asu.edu/semantics/SUDOKN/locatedInState&gt;/&lt;http://www.w3.org/2000/01/rdf-schema#label&gt; ?state . } } }
+  GRAPH &lt;https://purl.org/okn/frink/kg/spatialkg&gt; {
+    ?r a &lt;http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1&gt; ;
+       &lt;http://www.w3.org/2000/01/rdf-schema#label&gt; ?state ;
+       &lt;http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS&gt; ?fips . }
+}
+</pre></details></li></ul><h4>Counts</h4><ul><li>Catalog SU1 verified_count: 51 (catalog-2026-11-18, verified_on 2026-11-09)</li><li>SU1 skeleton query re-run live: 51 (live-2026-11-18, logged 2026-11-19T01:06Z)</li><li>Computed map: no state_FIPS keys for SUDOKN; its state endpoint returns 938 label values (map-2026-10-15c, ablation-2026-11-19)</li></ul><p class="muted">Source: Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18</p><h3>Failed matches</h3><p>None recorded.</p><h3>Notes</h3><p>A label join is weaker than an identifier join: it depends on exact spelling, and non-US regions drop out. SU1&#x27;s hinge note says the 51 regions are &quot;50 states + DC/PR&quot;, but SpatialKG&#x27;s 51 state codes in map-2026-10-15c include DC and not Puerto Rico; the note may need correcting. The fix on SUDOKN&#x27;s side would be to carry the FIPS code or a KWG state IRI.
+</p>
+</body>
+</html>

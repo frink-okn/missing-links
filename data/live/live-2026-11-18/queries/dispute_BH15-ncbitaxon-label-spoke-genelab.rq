@@ -1,0 +1,6 @@
+SELECT (COUNT(DISTINCT ?taxon) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?gene <https://purl.org/okn/frink/kg/spoke-genelab/schema/taxonomy> ?ts . FILTER(STRSTARTS(STR(?ts),'http://purl.obolibrary.org/obo/NCBITaxon_')) }
+  BIND(IRI(STR(?ts)) AS ?taxon)
+  GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?taxon <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+}

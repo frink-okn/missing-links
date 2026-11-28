@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>states-ruralkg-spatialkg — missing-links</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f2f2f2; }
+code { background: #f2f2f2; padding: 0.1rem 0.3rem; word-break: break-all; }
+pre { background: #f6f8fa; padding: 0.6rem; overflow-x: auto; font-size: 0.85rem; }
+a { color: #0b5cad; }
+td.cell a { display: block; }
+td.cell code { word-break: normal; overflow-wrap: normal; }
+.badge { display: inline-block; padding: 0 0.4rem; border-radius: 0.6rem; font-size: 0.8rem; border: 1px solid #999; white-space: nowrap; }
+.f-uncataloged_route { background: #fff1d6; border-color: #b7791f; }
+.f-cataloged { background: #e3f4e6; border-color: #2f7d3b; }
+.f-catalog_only { background: #e8eefb; border-color: #3a5ea8; }
+.f-no_evidence { background: #f0f0f0; border-color: #777; }
+.muted { color: #57606a; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; }
+dt { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>missing-links</h1>
+<p><a href="../index.html">Records</a> · <a href="../matrix.html">Cross-graph matrix</a></p>
+<h2>states-ruralkg-spatialkg</h2>
+<p><strong>RuralKG and SpatialKG share 51 states on the same KWG IRI, but neither the catalog nor the connection map knows RuralKG has states</strong></p><dl><dt>Id</dt><dd><code>states-ruralkg-spatialkg</code></dd><dt>Status</dt><dd>open</dd><dt>Problem type</dt><dd>missing_join</dd><dt>Identifier</dt><dd>state identifier</dd><dt>Proposed standard</dt><dd><code>to_be_confirmed</code></dd><dt>Created</dt><dd>2026-11-21</dd><dt>Record file</dt><dd><a href="https://github.com/frink-okn/missing-links/blob/main/records/state-identifiers/states-ruralkg-spatialkg.yaml"><code>records/state-identifiers/states-ruralkg-spatialkg.yaml</code></a></dd></dl><h3>Graphs and what each uses</h3><table><tr><th>Graph</th><th>Namespace</th><th>Example</th><th>Representation</th><th>KGF release</th></tr><tr><td>ruralkg</td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.</code></td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01</code></td><td>object of https://schema.org/containedInPlace, a KWG administrativeRegion.USA.{FIPS2} IRI with no rdf:type in RuralKG (live, 2026-11-28)</td><td>v0.2.10</td></tr><tr><td>spatialkg</td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.</code></td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01</code></td><td>node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS</td><td>v0.0.6</td></tr></table><h3>What the crosswalks and the connection map say</h3><table><tr><th>Pair</th><td>ruralkg × spatialkg</td></tr><tr><th>Scheme</th><td><code>state_FIPS</code></td></tr><tr><th>Finding</th><td><span class="badge f-no_evidence">no evidence</span> Neither the catalog nor the computed map has anything for this pair and scheme.</td></tr><tr><th>Catalog entries for this scheme</th><td><strong>none</strong></td></tr><tr><th>Catalog entries on other schemes</th><td>none</td></tr><tr><th>Catalog snapshot</th><td><code>catalog-2026-11-18</code></td></tr><tr><th>Computed map, shared keys</th><td>none <span class="muted">(map-2026-10-15c)</span></td></tr><tr><th>November re-extraction</th><td>no row for this pair</td></tr><tr><th>Note</th><td>no_evidence describes the pinned snapshots only. The live query of 2026-11-28 (evidence/states-geoconnex- ruralkg/ruralkg_kwg_predicates.csv) shows RuralKG holds 56 KWG state IRIs; the next connection-map run should extract schema:containedInPlace for RuralKG.
+</td></tr></table><h3>Evidence</h3><p>RuralKG does hold US states, and nothing in the federation&#x27;s evidence knew it. A live query on 2026-11-28 found 56 KWG state IRIs (administrativeRegion.USA.NN) as objects of schema:containedInPlace in RuralKG, beside its counties. The catalog has no entry for this pair on any scheme, and the computed map never looked, because it only reads the patterns catalog entries point at (for RuralKG, censusCounty, which holds counties only). RuralKG and SpatialKG write a state as the same KWG IRI, so no rewrite is needed: a live count on 2026-11-28 found all 51 SpatialKG states in RuralKG.
+</p><h4>Queries</h4><ul><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_state_codes.csv"><code>evidence/states-geoconnex-ruralkg/ruralkg_state_codes.csv</code></a><details><summary>show</summary><pre>state
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.02
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.04
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.05
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.06
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.08
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.09
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.10
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.11
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.12
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.13
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.15
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.16
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.17
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.18
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.19
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.20
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.21
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.22
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.23
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.24
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.25
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.26
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.27
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.28
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.29
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.30
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.31
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.32
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.33
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.34
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.35
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.36
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.37
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.38
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.39
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.40
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.41
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.42
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.44
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.45
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.46
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.47
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.48
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.49
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.50
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.51
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.53
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.54
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.55
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.56
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.60
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.66
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.69
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.72
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.78
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.rq"><code>evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.rq</code></a><details><summary>show</summary><pre># Step 2 of 2: which RuralKG predicates point at KWG resource IRIs, and
+# do any of those objects look like states (administrativeRegion.USA.NN)?
+# Object role only (KGF counts 3,303 KWG IRIs as objects). One pass over
+# RuralKG (~885k triples); the REGEX runs only on rows that already
+# passed the namespace prefix check. Catalog entry K2 says counties are
+# reached through http://sail.ua.edu/ruralkg/settlementtype/censusCounty.
+# Run with (allow longer than the default if needed):
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.rq --timeout 180
+SELECT ?p (COUNT(DISTINCT ?r) AS ?n) (COUNT(DISTINCT ?state) AS ?state_shaped) (SAMPLE(?r) AS ?example)
+WHERE {
+  GRAPH &lt;https://purl.org/okn/frink/kg/ruralkg&gt; { ?s ?p ?r . }
+  FILTER(isIRI(?r) &amp;&amp; STRSTARTS(STR(?r), &quot;http://stko-kwg.geog.ucsb.edu/lod/resource/&quot;))
+  BIND(IF(REGEX(STR(?r), &quot;administrativeRegion[.]USA[.][0-9]{2}$&quot;), ?r, ?unbound) AS ?state)
+}
+GROUP BY ?p
+ORDER BY DESC(?n)
+</pre><p class="muted">Saved result:</p><pre>p,n,state_shaped,example
+https://schema.org/containedInPlace,3268,56,http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.37171
+http://sail.ua.edu/ruralkg/settlementtype/censusCounty,3234,0,http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01001
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.csv"><code>evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.csv</code></a><details><summary>show</summary><pre>p,n,state_shaped,example
+https://schema.org/containedInPlace,3268,56,http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.37171
+http://sail.ua.edu/ruralkg/settlementtype/censusCounty,3234,0,http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01001
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.rq"><code>evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.rq</code></a><details><summary>show</summary><pre># Step 1 of 2: what are RuralKG&#x27;s KWG resource IRIs typed as?
+# Why: KGF&#x27;s namespace inventory lists 3,309 RuralKG IRIs in
+# http://stko-kwg.geog.ucsb.edu/lod/resource/ (all of them as subjects),
+# and RuralKG&#x27;s county endpoint holds 3,234 counties, so about 75 other
+# KWG IRIs are unexplained. States would show up here, for example typed
+# kwg-ont:AdministrativeRegion_1, with a 2-digit administrativeRegion.USA.NN IRI.
+# Cheap: the predicate is fixed (rdf:type), and the string tests run only
+# on typed nodes, after the namespace prefix check.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.rq
+SELECT ?type (COUNT(DISTINCT ?r) AS ?n) (COUNT(DISTINCT ?state) AS ?state_shaped) (SAMPLE(?r) AS ?example)
+WHERE {
+  GRAPH &lt;https://purl.org/okn/frink/kg/ruralkg&gt; { ?r a ?type . }
+  FILTER(STRSTARTS(STR(?r), &quot;http://stko-kwg.geog.ucsb.edu/lod/resource/&quot;))
+  BIND(IF(REGEX(STR(?r), &quot;administrativeRegion[.]USA[.][0-9]{2}$&quot;), ?r, ?unbound) AS ?state)
+}
+GROUP BY ?type
+ORDER BY DESC(?n)
+</pre><p class="muted">Saved result:</p><pre>type,n,state_shaped,example
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.csv"><code>evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.csv</code></a><details><summary>show</summary><pre>type,n,state_shaped,example
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_kwg_state_iris.rq"><code>evidence/states-geoconnex-ruralkg/ruralkg_kwg_state_iris.rq</code></a><details><summary>show</summary><pre># Does RuralKG hold any KWG state IRI (administrativeRegion.USA.NN)?
+# Why: KGF&#x27;s namespace inventory (map-2026-10-15c releases) lists 3,309
+# RuralKG IRIs in http://stko-kwg.geog.ucsb.edu/lod/resource/, the
+# namespace KWG state IRIs live in, but no saved run looked for states.
+# Checks both roles (subject and object). RuralKG is small (~885k triples).
+# RESULT: timed out after 120 s on 2026-11-28 (see live_log.jsonl): the UNION
+# over both roles with a REGEX on every term scans the whole graph twice.
+# Superseded by ruralkg_kwg_types.rq and ruralkg_kwg_predicates.rq.
+# Kept as a record of what was tried. Originally run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_state_iris.rq
+# An empty result means RuralKG has no KWG state IRI; record that.
+SELECT DISTINCT ?region WHERE {
+  GRAPH &lt;https://purl.org/okn/frink/kg/ruralkg&gt; {
+    { ?region ?p ?o . } UNION { ?s ?p ?region . }
+  }
+  FILTER(isIRI(?region) &amp;&amp; REGEX(STR(?region), &quot;administrativeRegion[.]USA[.][0-9]{2}$&quot;))
+}
+LIMIT 100
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq"><code>evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq</code></a><details><summary>show</summary><pre># Which 56 state IRIs does RuralKG hold? (ruralkg_kwg_predicates.rq found 56
+# administrativeRegion.USA.NN objects of https://schema.org/containedInPlace
+# on 2026-11-28.) Lists them, to compare with the 51 in SpatialKG and the
+# 56 in GeoConnex. The predicate is bound with IRI(CONCAT(...)), as the
+# catalog&#x27;s methodology note advises for HTTPS schema.org predicates.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq
+SELECT DISTINCT ?state WHERE {
+  BIND(IRI(CONCAT(&quot;https://schema.org/&quot;, &quot;containedInPlace&quot;)) AS ?p)
+  GRAPH &lt;https://purl.org/okn/frink/kg/ruralkg&gt; { ?x ?p ?state . }
+  FILTER(STRSTARTS(STR(?state), &quot;http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.&quot;))
+  FILTER(REGEX(STR(?state), &quot;administrativeRegion[.]USA[.][0-9]{2}$&quot;))
+}
+ORDER BY ?state
+</pre><p class="muted">Saved result:</p><pre>state
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.02
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.04
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.05
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.06
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.08
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.09
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.10
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.11
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.12
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.13
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.15
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.16
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.17
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.18
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.19
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.20
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.21
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.22
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.23
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.24
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.25
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.26
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.27
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.28
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.29
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.30
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.31
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.32
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.33
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.34
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.35
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.36
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.37
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.38
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.39
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.40
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.41
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.42
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.44
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.45
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.46
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.47
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.48
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.49
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.50
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.51
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.53
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.54
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.55
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.56
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.60
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.66
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.69
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.72
+http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.78
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-geoconnex-ruralkg/live_log.jsonl"><code>evidence/states-geoconnex-ruralkg/live_log.jsonl</code></a></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-ruralkg-spatialkg/witness_state_count.rq"><code>evidence/states-ruralkg-spatialkg/witness_state_count.rq</code></a><details><summary>show</summary><pre># RuralKG x SpatialKG on KWG state IRIs: how many states are shared?
+# Both graphs use the same KWG IRI, so no rewrite is needed. Drives from
+# RuralKG&#x27;s state objects of https://schema.org/containedInPlace (56 found
+# on 2026-11-28), then checks each is a SpatialKG AdministrativeRegion_1.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-ruralkg-spatialkg/witness_state_count.rq
+SELECT (COUNT(DISTINCT ?state) AS ?n) WHERE {
+  { SELECT DISTINCT ?state WHERE {
+      BIND(IRI(CONCAT(&quot;https://schema.org/&quot;, &quot;containedInPlace&quot;)) AS ?p)
+      GRAPH &lt;https://purl.org/okn/frink/kg/ruralkg&gt; { ?x ?p ?state . }
+      FILTER(STRSTARTS(STR(?state), &quot;http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.&quot;))
+      FILTER(REGEX(STR(?state), &quot;administrativeRegion[.]USA[.][0-9]{2}$&quot;)) } }
+  GRAPH &lt;https://purl.org/okn/frink/kg/spatialkg&gt; {
+    ?state a &lt;http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1&gt; . }
+}
+</pre><p class="muted">Saved result:</p><pre>n
+51
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-ruralkg-spatialkg/witness_state_count.csv"><code>evidence/states-ruralkg-spatialkg/witness_state_count.csv</code></a><details><summary>show</summary><pre>n
+51
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/evidence/states-ruralkg-spatialkg/live_log.jsonl"><code>evidence/states-ruralkg-spatialkg/live_log.jsonl</code></a></li></ul><h4>Counts</h4><ul><li>Live, 2026-11-28: RuralKG&#x27;s 56 state codes (ruralkg_state_codes.csv): 01-56 less the unused codes, plus 60, 66, 69, 72, 78</li><li>Live, 2026-11-28: schema:containedInPlace has 3,268 distinct KWG objects, 56 of them state IRIs; settlementtype:censusCounty has 3,234, none of them states (ruralkg_kwg_predicates.csv)</li><li>Live, 2026-11-28: no RuralKG KWG IRI has an rdf:type (ruralkg_kwg_types.csv, header only)</li><li>RuralKG endpoints in the saved runs: county_FIPS 3,234, ZIP5 5,420 (two endpoints), DrugBank 7, one untyped pattern, no state_FIPS (ablation-2026-11-19)</li><li>KGF namespace inventory: 3,309 RuralKG IRIs in http://stko-kwg.geog.ucsb.edu/lod/resource/ (map-2026-10-15c releases)</li><li>Live count of shared KWG state IRIs: 51 (2026-11-28T17:59Z, federation SPARQL endpoint, 1.2 s); RuralKG&#x27;s extra codes 60, 66, 69, 72, 78 are not in SpatialKG</li><li>County FIPS, RuralKG x SpatialKG: 3,104 shared after canonicalisation, 0 raw exact (map-2026-10-15c, ablation-2026-11-19). County evidence, not state evidence</li></ul><p class="muted">Source: Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18</p><h3>Failed matches</h3><p>None recorded.</p><h3>Notes</h3><p>This is a missing link that the connection map cannot see by construction: it only extracts identifiers from patterns the catalog already names, so a graph&#x27;s other identifier-bearing predicates stay invisible until someone looks. KGF&#x27;s inventory hinted at it: 3,309 RuralKG IRIs in the KWG namespace against 3,234 counties. RuralKG&#x27;s 56 codes also contain all of SPOKE-OKN&#x27;s 52 and SOCKG&#x27;s 18, so RuralKG x SPOKE-OKN and RuralKG x SOCKG are likely further uncataloged state routes, not yet recorded. Counties are a separate question: RuralKG and SpatialKG share 3,104 counties only after canonicalisation. The catalog&#x27;s one pair-specific refusal for this pair is about ZIP5 (SpatialKG&#x27;s ZipCodeArea has no instances), not states or counties. The earlier draft&#x27;s failed match, a raw county string match, was removed: raw values match 0 times, so it was not a failed join attempt.
+</p>
+</body>
+</html>

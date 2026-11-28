@@ -1,0 +1,6556 @@
+{
+ "snapshot": "map-2026-10-15c",
+ "description": "Computed connection map: direct shared-key overlaps per pair and scheme.",
+ "profiled_at": "2026-10-16T00:00:50+00:00",
+ "graphs": [
+  "biobricks-aopwiki",
+  "biobricks-ice",
+  "biobricks-mesh",
+  "biobricks-tox21",
+  "biobricks-toxcast",
+  "biohealth",
+  "biomarkerkg",
+  "climatemodelskg",
+  "digcfdekg",
+  "dreamkg",
+  "gene-expression-atlas-okn",
+  "geoconnex",
+  "hydrologykg",
+  "medical-device-kg",
+  "nasa-gesdisc-kg",
+  "nde",
+  "nestkg",
+  "nikg",
+  "oard-kg",
+  "pankgraph",
+  "prokn",
+  "rdkg",
+  "ruralkg",
+  "sawgraph",
+  "scales",
+  "securechainkg",
+  "sockg",
+  "spatialkg",
+  "spoke-genelab",
+  "spoke-okn",
+  "sudokn",
+  "ubergraph",
+  "ufokn",
+  "wildlifekn"
+ ],
+ "direct": [
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biobricks-ice",
+   "scheme": "CAS",
+   "shared": 339
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biobricks-mesh",
+   "scheme": "CAS",
+   "shared": 26
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biobricks-tox21",
+   "scheme": "CAS",
+   "shared": 285
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "shared": 290
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "sawgraph",
+   "scheme": "CAS",
+   "shared": 1
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "sockg",
+   "scheme": "CAS",
+   "shared": 8
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "biobricks-mesh",
+   "scheme": "CAS",
+   "shared": 6924
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "biobricks-tox21",
+   "scheme": "CAS",
+   "shared": 8730
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "shared": 8997
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "sawgraph",
+   "scheme": "CAS",
+   "shared": 44
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "sockg",
+   "scheme": "CAS",
+   "shared": 68
+  },
+  {
+   "a": "biobricks-mesh",
+   "b": "biobricks-tox21",
+   "scheme": "CAS",
+   "shared": 1103
+  },
+  {
+   "a": "biobricks-mesh",
+   "b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "shared": 1146
+  },
+  {
+   "a": "biobricks-mesh",
+   "b": "sawgraph",
+   "scheme": "CAS",
+   "shared": 6
+  },
+  {
+   "a": "biobricks-mesh",
+   "b": "sockg",
+   "scheme": "CAS",
+   "shared": 5
+  },
+  {
+   "a": "biobricks-tox21",
+   "b": "biobricks-toxcast",
+   "scheme": "CAS",
+   "shared": 8723
+  },
+  {
+   "a": "biobricks-tox21",
+   "b": "sawgraph",
+   "scheme": "CAS",
+   "shared": 11
+  },
+  {
+   "a": "biobricks-tox21",
+   "b": "sockg",
+   "scheme": "CAS",
+   "shared": 55
+  },
+  {
+   "a": "biobricks-toxcast",
+   "b": "sawgraph",
+   "scheme": "CAS",
+   "shared": 34
+  },
+  {
+   "a": "biobricks-toxcast",
+   "b": "sockg",
+   "scheme": "CAS",
+   "shared": 59
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "rdkg",
+   "scheme": "CHEBI",
+   "shared": 4
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "CHEBI",
+   "shared": 99
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-okn",
+   "scheme": "CHEBI",
+   "shared": 9
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "CL",
+   "shared": 8
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "rdkg",
+   "scheme": "CL",
+   "shared": 2
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "rdkg",
+   "scheme": "CL",
+   "shared": 10
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "spoke-genelab",
+   "scheme": "CL",
+   "shared": 4
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-genelab",
+   "scheme": "CL",
+   "shared": 1
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "ChEMBL",
+   "shared": 75
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nde",
+   "scheme": "DOID",
+   "shared": 1
+  },
+  {
+   "a": "nde",
+   "b": "spoke-okn",
+   "scheme": "DOID",
+   "shared": 20
+  },
+  {
+   "a": "prokn",
+   "b": "spoke-okn",
+   "scheme": "DOID",
+   "shared": 1
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "rdkg",
+   "scheme": "DrugBank",
+   "shared": 124
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "DrugBank",
+   "shared": 27
+  },
+  {
+   "a": "rdkg",
+   "b": "ruralkg",
+   "scheme": "DrugBank",
+   "shared": 2
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-okn",
+   "scheme": "DrugBank",
+   "shared": 43
+  },
+  {
+   "a": "digcfdekg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "EFO",
+   "shared": 8
+  },
+  {
+   "a": "digcfdekg",
+   "b": "prokn",
+   "scheme": "EFO",
+   "shared": 25
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "prokn",
+   "scheme": "EFO",
+   "shared": 288
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "Ensembl",
+   "shared": 1355
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "pankgraph",
+   "scheme": "Ensembl",
+   "shared": 1470
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "prokn",
+   "scheme": "Ensembl",
+   "shared": 1468
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "Ensembl",
+   "shared": 1385
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "pankgraph",
+   "scheme": "Ensembl",
+   "shared": 38804
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "prokn",
+   "scheme": "Ensembl",
+   "shared": 19121
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "spoke-okn",
+   "scheme": "Ensembl",
+   "shared": 15132
+  },
+  {
+   "a": "pankgraph",
+   "b": "prokn",
+   "scheme": "Ensembl",
+   "shared": 37835
+  },
+  {
+   "a": "pankgraph",
+   "b": "spoke-okn",
+   "scheme": "Ensembl",
+   "shared": 16314
+  },
+  {
+   "a": "prokn",
+   "b": "spoke-okn",
+   "scheme": "Ensembl",
+   "shared": 16140
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biobricks-ice",
+   "scheme": "Entrez",
+   "shared": 171
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biomarkerkg",
+   "scheme": "Entrez",
+   "shared": 86
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "digcfdekg",
+   "scheme": "Entrez",
+   "shared": 1446
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "rdkg",
+   "scheme": "Entrez",
+   "shared": 1193
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-genelab",
+   "scheme": "Entrez",
+   "shared": 1472
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 1393
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "biomarkerkg",
+   "scheme": "Entrez",
+   "shared": 36
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "digcfdekg",
+   "scheme": "Entrez",
+   "shared": 401
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "rdkg",
+   "scheme": "Entrez",
+   "shared": 363
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "spoke-genelab",
+   "scheme": "Entrez",
+   "shared": 424
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 393
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "digcfdekg",
+   "scheme": "Entrez",
+   "shared": 200
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "rdkg",
+   "scheme": "Entrez",
+   "shared": 167
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "spoke-genelab",
+   "scheme": "Entrez",
+   "shared": 200
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 191
+  },
+  {
+   "a": "digcfdekg",
+   "b": "rdkg",
+   "scheme": "Entrez",
+   "shared": 9219
+  },
+  {
+   "a": "digcfdekg",
+   "b": "spoke-genelab",
+   "scheme": "Entrez",
+   "shared": 28556
+  },
+  {
+   "a": "digcfdekg",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 16320
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-genelab",
+   "scheme": "Entrez",
+   "shared": 9034
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 8475
+  },
+  {
+   "a": "spoke-genelab",
+   "b": "spoke-okn",
+   "scheme": "Entrez",
+   "shared": 16326
+  },
+  {
+   "a": "digcfdekg",
+   "b": "pankgraph",
+   "scheme": "GO",
+   "shared": 18
+  },
+  {
+   "a": "pankgraph",
+   "b": "prokn",
+   "scheme": "GO",
+   "shared": 3
+  },
+  {
+   "a": "pankgraph",
+   "b": "rdkg",
+   "scheme": "GO",
+   "shared": 134
+  },
+  {
+   "a": "digcfdekg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "HP",
+   "shared": 1
+  },
+  {
+   "a": "digcfdekg",
+   "b": "nde",
+   "scheme": "HP",
+   "shared": 13
+  },
+  {
+   "a": "digcfdekg",
+   "b": "oard-kg",
+   "scheme": "HP",
+   "shared": 63
+  },
+  {
+   "a": "digcfdekg",
+   "b": "prokn",
+   "scheme": "HP",
+   "shared": 20
+  },
+  {
+   "a": "digcfdekg",
+   "b": "rdkg",
+   "scheme": "HP",
+   "shared": 62
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nde",
+   "scheme": "HP",
+   "shared": 3
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "oard-kg",
+   "scheme": "HP",
+   "shared": 14
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "prokn",
+   "scheme": "HP",
+   "shared": 6
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "rdkg",
+   "scheme": "HP",
+   "shared": 14
+  },
+  {
+   "a": "nde",
+   "b": "oard-kg",
+   "scheme": "HP",
+   "shared": 252
+  },
+  {
+   "a": "nde",
+   "b": "prokn",
+   "scheme": "HP",
+   "shared": 57
+  },
+  {
+   "a": "nde",
+   "b": "rdkg",
+   "scheme": "HP",
+   "shared": 251
+  },
+  {
+   "a": "oard-kg",
+   "b": "prokn",
+   "scheme": "HP",
+   "shared": 253
+  },
+  {
+   "a": "oard-kg",
+   "b": "rdkg",
+   "scheme": "HP",
+   "shared": 5746
+  },
+  {
+   "a": "prokn",
+   "b": "rdkg",
+   "scheme": "HP",
+   "shared": 274
+  },
+  {
+   "a": "prokn",
+   "b": "spoke-okn",
+   "scheme": "InChIKey",
+   "shared": 143
+  },
+  {
+   "a": "biohealth",
+   "b": "climatemodelskg",
+   "scheme": "LABEL",
+   "shared": 168
+  },
+  {
+   "a": "biohealth",
+   "b": "medical-device-kg",
+   "scheme": "LABEL",
+   "shared": 80
+  },
+  {
+   "a": "biohealth",
+   "b": "nasa-gesdisc-kg",
+   "scheme": "LABEL",
+   "shared": 38
+  },
+  {
+   "a": "biohealth",
+   "b": "ruralkg",
+   "scheme": "LABEL",
+   "shared": 246
+  },
+  {
+   "a": "biohealth",
+   "b": "scales",
+   "scheme": "LABEL",
+   "shared": 17
+  },
+  {
+   "a": "biohealth",
+   "b": "securechainkg",
+   "scheme": "LABEL",
+   "shared": 10
+  },
+  {
+   "a": "biohealth",
+   "b": "spatialkg",
+   "scheme": "LABEL",
+   "shared": 38
+  },
+  {
+   "a": "biohealth",
+   "b": "spoke-okn",
+   "scheme": "LABEL",
+   "shared": 106
+  },
+  {
+   "a": "biohealth",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 211
+  },
+  {
+   "a": "biohealth",
+   "b": "wildlifekn",
+   "scheme": "LABEL",
+   "shared": 105
+  },
+  {
+   "a": "climatemodelskg",
+   "b": "medical-device-kg",
+   "scheme": "LABEL",
+   "shared": 30
+  },
+  {
+   "a": "climatemodelskg",
+   "b": "nasa-gesdisc-kg",
+   "scheme": "LABEL",
+   "shared": 591
+  },
+  {
+   "a": "climatemodelskg",
+   "b": "ruralkg",
+   "scheme": "LABEL",
+   "shared": 7
+  },
+  {
+   "a": "climatemodelskg",
+   "b": "spatialkg",
+   "scheme": "LABEL",
+   "shared": 2
+  },
+  {
+   "a": "climatemodelskg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 60
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "nasa-gesdisc-kg",
+   "scheme": "LABEL",
+   "shared": 11
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "ruralkg",
+   "scheme": "LABEL",
+   "shared": 2
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 364
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "wildlifekn",
+   "scheme": "LABEL",
+   "shared": 1
+  },
+  {
+   "a": "nasa-gesdisc-kg",
+   "b": "ruralkg",
+   "scheme": "LABEL",
+   "shared": 3
+  },
+  {
+   "a": "nasa-gesdisc-kg",
+   "b": "securechainkg",
+   "scheme": "LABEL",
+   "shared": 1
+  },
+  {
+   "a": "nasa-gesdisc-kg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 20
+  },
+  {
+   "a": "ruralkg",
+   "b": "scales",
+   "scheme": "LABEL",
+   "shared": 40
+  },
+  {
+   "a": "ruralkg",
+   "b": "securechainkg",
+   "scheme": "LABEL",
+   "shared": 5
+  },
+  {
+   "a": "ruralkg",
+   "b": "spatialkg",
+   "scheme": "LABEL",
+   "shared": 51
+  },
+  {
+   "a": "ruralkg",
+   "b": "spoke-okn",
+   "scheme": "LABEL",
+   "shared": 12
+  },
+  {
+   "a": "ruralkg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 63
+  },
+  {
+   "a": "scales",
+   "b": "spoke-okn",
+   "scheme": "LABEL",
+   "shared": 1
+  },
+  {
+   "a": "securechainkg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 58
+  },
+  {
+   "a": "spatialkg",
+   "b": "sudokn",
+   "scheme": "LABEL",
+   "shared": 51
+  },
+  {
+   "a": "spatialkg",
+   "b": "wildlifekn",
+   "scheme": "LABEL",
+   "shared": 62
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "digcfdekg",
+   "scheme": "MONDO",
+   "shared": 117
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "MONDO",
+   "shared": 21
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "nde",
+   "scheme": "MONDO",
+   "shared": 601
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "nestkg",
+   "scheme": "MONDO",
+   "shared": 13
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "oard-kg",
+   "scheme": "MONDO",
+   "shared": 290
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 263
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 754
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 70
+  },
+  {
+   "a": "digcfdekg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "MONDO",
+   "shared": 10
+  },
+  {
+   "a": "digcfdekg",
+   "b": "nde",
+   "scheme": "MONDO",
+   "shared": 158
+  },
+  {
+   "a": "digcfdekg",
+   "b": "nestkg",
+   "scheme": "MONDO",
+   "shared": 2
+  },
+  {
+   "a": "digcfdekg",
+   "b": "oard-kg",
+   "scheme": "MONDO",
+   "shared": 37
+  },
+  {
+   "a": "digcfdekg",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 47
+  },
+  {
+   "a": "digcfdekg",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 180
+  },
+  {
+   "a": "digcfdekg",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 26
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nde",
+   "scheme": "MONDO",
+   "shared": 24
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nestkg",
+   "scheme": "MONDO",
+   "shared": 1
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "oard-kg",
+   "scheme": "MONDO",
+   "shared": 7
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 24
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 28
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 2
+  },
+  {
+   "a": "nde",
+   "b": "nestkg",
+   "scheme": "MONDO",
+   "shared": 13
+  },
+  {
+   "a": "nde",
+   "b": "oard-kg",
+   "scheme": "MONDO",
+   "shared": 889
+  },
+  {
+   "a": "nde",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 756
+  },
+  {
+   "a": "nde",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 2907
+  },
+  {
+   "a": "nde",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 284
+  },
+  {
+   "a": "nestkg",
+   "b": "oard-kg",
+   "scheme": "MONDO",
+   "shared": 4
+  },
+  {
+   "a": "nestkg",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 2
+  },
+  {
+   "a": "nestkg",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 12
+  },
+  {
+   "a": "oard-kg",
+   "b": "prokn",
+   "scheme": "MONDO",
+   "shared": 470
+  },
+  {
+   "a": "oard-kg",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 2014
+  },
+  {
+   "a": "oard-kg",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 212
+  },
+  {
+   "a": "prokn",
+   "b": "rdkg",
+   "scheme": "MONDO",
+   "shared": 2901
+  },
+  {
+   "a": "prokn",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 222
+  },
+  {
+   "a": "rdkg",
+   "b": "ubergraph",
+   "scheme": "MONDO",
+   "shared": 1418
+  },
+  {
+   "a": "spoke-okn",
+   "b": "ubergraph",
+   "scheme": "MeSH",
+   "shared": 135
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "NCBITaxon",
+   "shared": 7
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "nde",
+   "scheme": "NCBITaxon",
+   "shared": 62
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "sawgraph",
+   "scheme": "NCBITaxon",
+   "shared": 8
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "shared": 7
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nde",
+   "scheme": "NCBITaxon",
+   "shared": 6
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "shared": 8
+  },
+  {
+   "a": "nde",
+   "b": "sawgraph",
+   "scheme": "NCBITaxon",
+   "shared": 37
+  },
+  {
+   "a": "nde",
+   "b": "spoke-genelab",
+   "scheme": "NCBITaxon",
+   "shared": 7
+  },
+  {
+   "a": "nde",
+   "b": "spoke-okn",
+   "scheme": "NCBITaxon",
+   "shared": 23
+  },
+  {
+   "a": "spoke-genelab",
+   "b": "spoke-okn",
+   "scheme": "NCBITaxon",
+   "shared": 2
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "nde",
+   "scheme": "NCIT",
+   "shared": 1
+  },
+  {
+   "a": "nde",
+   "b": "prokn",
+   "scheme": "NCIT",
+   "shared": 7
+  },
+  {
+   "a": "digcfdekg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "Orphanet",
+   "shared": 21
+  },
+  {
+   "a": "digcfdekg",
+   "b": "prokn",
+   "scheme": "Orphanet",
+   "shared": 360
+  },
+  {
+   "a": "digcfdekg",
+   "b": "rdkg",
+   "scheme": "Orphanet",
+   "shared": 746
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "prokn",
+   "scheme": "Orphanet",
+   "shared": 28
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "rdkg",
+   "scheme": "Orphanet",
+   "shared": 3
+  },
+  {
+   "a": "prokn",
+   "b": "rdkg",
+   "scheme": "Orphanet",
+   "shared": 90
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "spoke-okn",
+   "scheme": "PubChem_CID",
+   "shared": 87
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "gene-expression-atlas-okn",
+   "scheme": "UBERON",
+   "shared": 27
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "rdkg",
+   "scheme": "UBERON",
+   "shared": 3
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "spoke-genelab",
+   "scheme": "UBERON",
+   "shared": 6
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "rdkg",
+   "scheme": "UBERON",
+   "shared": 19
+  },
+  {
+   "a": "gene-expression-atlas-okn",
+   "b": "spoke-genelab",
+   "scheme": "UBERON",
+   "shared": 27
+  },
+  {
+   "a": "rdkg",
+   "b": "spoke-genelab",
+   "scheme": "UBERON",
+   "shared": 3
+  },
+  {
+   "a": "biobricks-ice",
+   "b": "biohealth",
+   "scheme": "UMLS",
+   "shared": 46
+  },
+  {
+   "a": "biohealth",
+   "b": "ubergraph",
+   "scheme": "UMLS",
+   "shared": 13566
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "biomarkerkg",
+   "scheme": "UniProt",
+   "shared": 92
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "nestkg",
+   "scheme": "UniProt",
+   "shared": 1412
+  },
+  {
+   "a": "biobricks-aopwiki",
+   "b": "prokn",
+   "scheme": "UniProt",
+   "shared": 1800
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "nestkg",
+   "scheme": "UniProt",
+   "shared": 230
+  },
+  {
+   "a": "biomarkerkg",
+   "b": "prokn",
+   "scheme": "UniProt",
+   "shared": 238
+  },
+  {
+   "a": "nestkg",
+   "b": "prokn",
+   "scheme": "UniProt",
+   "shared": 16729
+  },
+  {
+   "a": "dreamkg",
+   "b": "medical-device-kg",
+   "scheme": "ZIP5",
+   "shared": 231
+  },
+  {
+   "a": "dreamkg",
+   "b": "ruralkg",
+   "scheme": "ZIP5",
+   "shared": 127
+  },
+  {
+   "a": "dreamkg",
+   "b": "scales",
+   "scheme": "ZIP5",
+   "shared": 235
+  },
+  {
+   "a": "dreamkg",
+   "b": "spoke-okn",
+   "scheme": "ZIP5",
+   "shared": 235
+  },
+  {
+   "a": "dreamkg",
+   "b": "sudokn",
+   "scheme": "ZIP5",
+   "shared": 171
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "ruralkg",
+   "scheme": "ZIP5",
+   "shared": 5145
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "scales",
+   "scheme": "ZIP5",
+   "shared": 19089
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "spoke-okn",
+   "scheme": "ZIP5",
+   "shared": 19563
+  },
+  {
+   "a": "medical-device-kg",
+   "b": "sudokn",
+   "scheme": "ZIP5",
+   "shared": 11183
+  },
+  {
+   "a": "ruralkg",
+   "b": "scales",
+   "scheme": "ZIP5",
+   "shared": 5327
+  },
+  {
+   "a": "ruralkg",
+   "b": "spoke-okn",
+   "scheme": "ZIP5",
+   "shared": 5420
+  },
+  {
+   "a": "ruralkg",
+   "b": "sudokn",
+   "scheme": "ZIP5",
+   "shared": 4032
+  },
+  {
+   "a": "scales",
+   "b": "spoke-okn",
+   "scheme": "ZIP5",
+   "shared": 40911
+  },
+  {
+   "a": "scales",
+   "b": "sudokn",
+   "scheme": "ZIP5",
+   "shared": 13450
+  },
+  {
+   "a": "spoke-okn",
+   "b": "sudokn",
+   "scheme": "ZIP5",
+   "shared": 13742
+  },
+  {
+   "a": "geoconnex",
+   "b": "nikg",
+   "scheme": "county_FIPS",
+   "shared": 2
+  },
+  {
+   "a": "geoconnex",
+   "b": "ruralkg",
+   "scheme": "county_FIPS",
+   "shared": 3222
+  },
+  {
+   "a": "geoconnex",
+   "b": "sockg",
+   "scheme": "county_FIPS",
+   "shared": 31
+  },
+  {
+   "a": "geoconnex",
+   "b": "spatialkg",
+   "scheme": "county_FIPS",
+   "shared": 3114
+  },
+  {
+   "a": "geoconnex",
+   "b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "shared": 3184
+  },
+  {
+   "a": "nikg",
+   "b": "ruralkg",
+   "scheme": "county_FIPS",
+   "shared": 2
+  },
+  {
+   "a": "nikg",
+   "b": "spatialkg",
+   "scheme": "county_FIPS",
+   "shared": 2
+  },
+  {
+   "a": "nikg",
+   "b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "shared": 2
+  },
+  {
+   "a": "ruralkg",
+   "b": "sockg",
+   "scheme": "county_FIPS",
+   "shared": 31
+  },
+  {
+   "a": "ruralkg",
+   "b": "spatialkg",
+   "scheme": "county_FIPS",
+   "shared": 3104
+  },
+  {
+   "a": "ruralkg",
+   "b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "shared": 3196
+  },
+  {
+   "a": "sockg",
+   "b": "spatialkg",
+   "scheme": "county_FIPS",
+   "shared": 31
+  },
+  {
+   "a": "sockg",
+   "b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "shared": 31
+  },
+  {
+   "a": "spatialkg",
+   "b": "spoke-okn",
+   "scheme": "county_FIPS",
+   "shared": 3095
+  },
+  {
+   "a": "pankgraph",
+   "b": "prokn",
+   "scheme": "dbSNP",
+   "shared": 214
+  },
+  {
+   "a": "geoconnex",
+   "b": "sockg",
+   "scheme": "state_FIPS",
+   "shared": 18
+  },
+  {
+   "a": "geoconnex",
+   "b": "spatialkg",
+   "scheme": "state_FIPS",
+   "shared": 51
+  },
+  {
+   "a": "geoconnex",
+   "b": "spoke-okn",
+   "scheme": "state_FIPS",
+   "shared": 52
+  },
+  {
+   "a": "sockg",
+   "b": "spatialkg",
+   "scheme": "state_FIPS",
+   "shared": 18
+  },
+  {
+   "a": "sockg",
+   "b": "spoke-okn",
+   "scheme": "state_FIPS",
+   "shared": 18
+  },
+  {
+   "a": "spatialkg",
+   "b": "spoke-okn",
+   "scheme": "state_FIPS",
+   "shared": 51
+  }
+ ],
+ "endpoints": [
+  {
+   "id": "60f4fd3a73",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "E3-cas-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://aopkb.org/aop_ontology#has_chemical_entity> ?v2 . } BIND(IRI(REPLACE(STR(?v2),'https://identifiers.org/cas/','http://identifiers.org/cas/')) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 391
+   }
+  },
+  {
+   "id": "f5c34cedc0",
+   "graph": "biobricks-toxcast",
+   "hints": [
+    "CAS",
+    "CHEBI"
+   ],
+   "crosswalks": [
+    "E3-cas-aopwiki",
+    "E1-cas",
+    "B2-chebi-cas-bridge",
+    "ET1-cas-sawgraph-toxcast",
+    "ET4-cas-sockg-biobricks-toxcast"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-toxcast> { ?v1 <http://edamontology.org/has_identifier> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 9117
+   }
+  },
+  {
+   "id": "ac2951e1a7",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "F2-ensembl-aopwiki",
+    "F1-ensembl-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/ensembl/')) } BIND(IRI(REPLACE(STR(?v2),'https://identifiers.org/ensembl/','http://identifiers.org/ensembl/')) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 1478
+   }
+  },
+  {
+   "id": "24fc7ae226",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "F2-ensembl-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 ?v1 ?v2 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "Ensembl": 281467
+   }
+  },
+  {
+   "id": "6dafd36d36",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G1-uniprot-aopwiki-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 ?v2 ?v3 . } FILTER(STRSTARTS(STR(?v1),'https://identifiers.org/uniprot/')) } } BIND(IRI(CONCAT('http://purl.uniprot.org/uniprot/',REPLACE(STR(?v1),'^.*/uniprot/',''))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 7883
+   }
+  },
+  {
+   "id": "2cec9c5126",
+   "graph": "prokn",
+   "hints": [
+    "UniProt",
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "G1-uniprot-aopwiki-prokn",
+    "G3-uniprot-biomarkerkg-prokn",
+    "C14-ensembl-pankgraph-prokn",
+    "G5-uniprot-nestkg-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?k0 ?v1 ?v2 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "UniProt": 119548
+   }
+  },
+  {
+   "id": "c0302c4921",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C8-entrez-aopwiki-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/ncbigene/')) } BIND(IRI(REPLACE(STR(?v2),'https://identifiers.org/ncbigene/','http://identifiers.org/ncbigene/')) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 1480
+   }
+  },
+  {
+   "id": "123bb40dca",
+   "graph": "rdkg",
+   "hints": [
+    "Entrez",
+    "MONDO"
+   ],
+   "crosswalks": [
+    "C8-entrez-aopwiki-rdkg",
+    "A16-doid-mondo-biomarkerkg-rdkg",
+    "C12-entrez-digcfdekg-rdkg",
+    "C10-entrez-biobricks-ice-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?k0 ?v1 ?v2 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 9293,
+    "MONDO": 22176
+   }
+  },
+  {
+   "id": "8b2e6481ef",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C7-entrez-aopwiki-spokegenelab"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/ncbigene/')) } BIND(IRI(CONCAT('http://www.ncbi.nlm.nih.gov/gene/',REPLACE(STR(?v2),'^.*/ncbigene/',''))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 1480
+   }
+  },
+  {
+   "id": "d7f6148afe",
+   "graph": "spoke-genelab",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C7-entrez-aopwiki-spokegenelab",
+    "C6-entrez-rdkg-spokegenelab",
+    "C11-entrez-digcfdekg-spokegenelab"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?k0 ?v1 ?v2 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "Entrez": 130778
+   }
+  },
+  {
+   "id": "5248b8e520",
+   "graph": "spoke-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "F1-ensembl-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 ?v2 ?k0 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "Ensembl": 16316
+   }
+  },
+  {
+   "id": "dba367cb1d",
+   "graph": "biobricks-ice",
+   "hints": [
+    "CAS",
+    "CHEBI"
+   ],
+   "crosswalks": [
+    "B1-cas",
+    "E2-cas",
+    "B3-chebi-cas-bridge-ice",
+    "ET2-cas-sawgraph-ice",
+    "ET3-cas-sockg-biobricks-ice"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-ice> { ?v1 <http://edamontology.org/has_identifier> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 198562
+   }
+  },
+  {
+   "id": "40d2322c50",
+   "graph": "biobricks-toxcast",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "B1-cas"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-toxcast> { ?v1 <http://edamontology.org/has_identifier> ?k0 . } FILTER(STRSTARTS(STR(?k0),'http://identifiers.org/cas/'))",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 9117
+   }
+  },
+  {
+   "id": "e8d5c13ddc",
+   "graph": "spoke-okn",
+   "hints": [
+    "MeSH"
+   ],
+   "crosswalks": [
+    "M2-mesh-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 ?v2 ?v3 . VALUES ?v2 { <https://purl.org/okn/frink/kg/spoke-okn/schema/mesh_list> <https://purl.org/okn/frink/kg/spoke-okn/schema/mesh_ids> } } BIND(REPLACE(STR(?v3),'^https://id.nlm.nih.gov/mesh/','') AS ?v4) BIND(IRI(CONCAT('http://id.nlm.nih.gov/mesh/',?v4)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "MeSH": 165
+   }
+  },
+  {
+   "id": "9e480dfbe5",
+   "graph": "biobricks-mesh",
+   "hints": [
+    "MeSH"
+   ],
+   "crosswalks": [
+    "M2-mesh-spokeokn",
+    "M1-mesh-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-mesh> { ?k0 ?v1 ?v2 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "4113bc1827",
+   "graph": "ubergraph",
+   "hints": [
+    "MeSH"
+   ],
+   "crosswalks": [
+    "M1-mesh-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v2 . FILTER(STRSTARTS(STR(?v2),'MESH:')) } BIND(IRI(CONCAT('http://id.nlm.nih.gov/mesh/',REPLACE(STR(?v2),'^MESH:',''))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "MeSH": 9471,
+    "UMLS": 1
+   }
+  },
+  {
+   "id": "139aed0876",
+   "graph": "spoke-okn",
+   "hints": [
+    "PubChem_CID"
+   ],
+   "crosswalks": [
+    "P1-pubchem-cid-biobricks-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v2 . FILTER(STRSTARTS(STR(?v2),'http://identifiers.org/pubchem.compound/')) } BIND(REPLACE(STR(?v2),'^http://identifiers.org/pubchem.compound/','') AS ?v3) BIND(IRI(CONCAT('http://rdf.ncbi.nlm.nih.gov/pubchem/compound/CID',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "PubChem_CID": 762
+   }
+  },
+  {
+   "id": "3b0961e6be",
+   "graph": "biobricks-pubchem-annotations",
+   "hints": [
+    "PubChem_CID"
+   ],
+   "crosswalks": [
+    "P1-pubchem-cid-biobricks-spokeokn",
+    "P2-pubchem-aopwiki-pubchemannotations"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-pubchem-annotations> { ?v1 <http://www.w3.org/ns/oa#hasTarget> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "32329b7641",
+   "graph": "biobricks-tox21",
+   "hints": [
+    "CAS",
+    "CHEBI"
+   ],
+   "crosswalks": [
+    "E2-cas",
+    "E1-cas",
+    "B4-chebi-cas-bridge-tox21"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-tox21> { ?k0 ?v1 ?v2 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 8747
+   }
+  },
+  {
+   "id": "320f0d245c",
+   "graph": "biomarkerkg",
+   "hints": [
+    "MONDO",
+    "DOID"
+   ],
+   "crosswalks": [
+    "A5-doid",
+    "A8-doid-spokeokn-biomarkerkg",
+    "A16-doid-mondo-biomarkerkg-rdkg",
+    "A17-doid-mondo-biomarkerkg-oardkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 ?v2 ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 912
+   }
+  },
+  {
+   "id": "f3c2fe84ed",
+   "graph": "prokn",
+   "hints": [
+    "MONDO",
+    "OMIM",
+    "Orphanet"
+   ],
+   "crosswalks": [
+    "A5-doid",
+    "A3-mondo",
+    "A12-omim-oardkg-prokn-via-ubergraph",
+    "A14-orphanet-oardkg-prokn-via-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 a <http://purl.uniprot.org/core/Disease> ; <http://www.w3.org/2004/02/skos/core#exactMatch> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "SNOMEDCT": 86,
+    "DOID": 5,
+    "GO": 4,
+    "HP": 275,
+    "MONDO": 3191,
+    "MP": 2,
+    "NCIT": 82,
+    "EFO": 1147,
+    "Orphanet": 2192,
+    "CHEBI": 1
+   }
+  },
+  {
+   "id": "ac8726d76d",
+   "graph": "fiokg",
+   "hints": [
+    "S2_L13",
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "N6-s2-fiokg-sawgraph",
+    "N1-s2-fiokg-spatialkg",
+    "N2-county-fips-fiokg-spatialkg",
+    "N3-county-fips-fiokg-spokeokn",
+    "O2-s2-ufokn-fiokg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/fiokg> { ?v1 <http://www.w3.org/2002/07/owl#sameAs> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "c9051506d3",
+   "graph": "sawgraph",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "N6-s2-fiokg-sawgraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?v1 <http://www.w3.org/2002/07/owl#sameAs> ?k0 . } FILTER(STRSTARTS(STR(?k0),'http://stko-kwg.geog.ucsb.edu/lod/resource/s2.level13.'))",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "53e91f2e8b",
+   "graph": "spatialkg",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "N1-s2-fiokg-spatialkg",
+    "D1-s2",
+    "D2-s2",
+    "H1-s2",
+    "O1-s2-ufokn-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/S2Cell_Level13> . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "1b4669c90b",
+   "graph": "spatialkg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "N2-county-fips-fiokg-spatialkg",
+    "L1-county-fips-geoconnex-spatialkg",
+    "L4-county-fips-scales-spatialkg",
+    "H2-county"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 6228
+   }
+  },
+  {
+   "id": "d12edd9a8b",
+   "graph": "spoke-okn",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "N3-county-fips-fiokg-spokeokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { BIND(IRI(CONCAT('https://schema.org/','AdministrativeArea')) AS ?v2) ?v3 a ?v2 . } BIND(REPLACE(STR(?v3),'^.*/location/','') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{5}$')) } } BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 3196
+   }
+  },
+  {
+   "id": "14cb62f583",
+   "graph": "spoke-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C1-ensembl",
+    "C3-ensembl-pankgraph-spokeokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <https://purl.org/okn/frink/kg/spoke-okn/schema/ensembl> ?k0 . } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 16316
+   }
+  },
+  {
+   "id": "5ad35fc994",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C1-ensembl"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 a <https://w3id.org/biolink/vocab/Gene> . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "cddf905973",
+   "graph": "geoconnex",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L1-county-fips-geoconnex-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 <http://gnis-ld.org/lod/gnis/ontology/county> ?v2 . } BIND(REPLACE(STR(?v2),'^.*/counties/([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 3243
+   }
+  },
+  {
+   "id": "799526de8a",
+   "graph": "geoconnex",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "L3-state-fips-geoconnex-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 <http://gnis-ld.org/lod/gnis/ontology/state> ?v2 . } BIND(REPLACE(STR(?v2),'^.*/states/([0-9]{2}).*$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "state_FIPS": 56
+   }
+  },
+  {
+   "id": "effa4ee732",
+   "graph": "spatialkg",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "L3-state-fips-geoconnex-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "state_FIPS": 102
+   }
+  },
+  {
+   "id": "4ebbf8c56b",
+   "graph": "geoconnex",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L2-county-fips-geoconnex-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 <http://gnis-ld.org/lod/gnis/ontology/county> ?v2 . } BIND(REPLACE(STR(?v2),'^.*/counties/([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 3243
+   }
+  },
+  {
+   "id": "e0f45be552",
+   "graph": "spoke-okn",
+   "hints": [
+    "county_FIPS",
+    "Entrez",
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "L2-county-fips-geoconnex-spokeokn",
+    "L7-county-fips-nikg-spokeokn",
+    "C5-entrez-rdkg-spokeokn",
+    "L5-county-fips-scales-spokeokn",
+    "K2-county-fips",
+    "K3-county-fips",
+    "K5-state-fips",
+    "K4-state-fips",
+    "C10-entrez-digcfdekg-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?k0 ?v1 ?v2 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "Entrez": 16346,
+    "state_FIPS": 52,
+    "county_FIPS": 3196
+   }
+  },
+  {
+   "id": "f064ca89c6",
+   "graph": "hydrologykg",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "D1-s2"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/hydrologykg> { ?v1 <http://stko-kwg.geog.ucsb.edu/lod/ontology/sfWithin> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://stko-kwg.geog.ucsb.edu/lod/resource/s2.level13.')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "S2_L13": 106138
+   }
+  },
+  {
+   "id": "12082be059",
+   "graph": "nde",
+   "hints": [
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A4-mondo"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nde> { ?v1 <http://schema.org/healthCondition> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 3364
+   }
+  },
+  {
+   "id": "cc396c6c73",
+   "graph": "oard-kg",
+   "hints": [
+    "MONDO",
+    "HP",
+    "DOID"
+   ],
+   "crosswalks": [
+    "A4-mondo",
+    "A2-mondo",
+    "A23-hp-gxa-oardkg",
+    "A11-doid-mondo-spokeokn-oardkg",
+    "A17-doid-mondo-biomarkerkg-oardkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/oard-kg> { { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 } UNION { ?v2 <https://w3id.org/biolink/vocab/subject> ?k0 } }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 6496,
+    "MONDO": 2297
+   }
+  },
+  {
+   "id": "f45efc85d9",
+   "graph": "nikg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L6-county-fips-nikg-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nikg> { ?v1 <http://stko-kwg.geog.ucsb.edu/lod/ontology/sfWithin> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://metadata.phila.gov/kwgr_administrativeRegion_USA_')) } BIND(REPLACE(STR(?v2),'^.*administrativeRegion_USA_([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 2
+   }
+  },
+  {
+   "id": "b477b94168",
+   "graph": "spatialkg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L6-county-fips-nikg-spatialkg",
+    "K1-county-fips"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?k0 ?v1 ?v2 . }",
+   "status": "count_failed",
+   "scheme_keys": {}
+  },
+  {
+   "id": "e98dae0063",
+   "graph": "nikg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L7-county-fips-nikg-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nikg> { ?v1 <http://stko-kwg.geog.ucsb.edu/lod/ontology/sfWithin> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://metadata.phila.gov/kwgr_administrativeRegion_USA_')) } BIND(REPLACE(STR(?v2),'^.*administrativeRegion_USA_([0-9]{5}).*$','$1') AS ?v3) BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 2
+   }
+  },
+  {
+   "id": "f4a1692366",
+   "graph": "wildlifekn",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L8-county-fips-wildlifekn-spatialkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/wildlifekn> { ?v1 a <https://wildlife.proto-okn.net/kg/Location> ; <http://www.w3.org/2000/01/rdf-schema#label> ?k0 . } FILTER(STRENDS(STR(?k0),'County')) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 137
+   }
+  },
+  {
+   "id": "518f1f1202",
+   "graph": "spatialkg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L8-county-fips-wildlifekn-spatialkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?v2 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> ; <http://www.w3.org/2000/01/rdf-schema#label> ?v3 . } FILTER(CONTAINS(STR(?v3),' County, Florida')) BIND(REPLACE(STR(?v3),'^.*?([^,]+ County), Florida.*$','$1') AS ?k0) BIND(SUBSTR(REPLACE(STR(?v2),'^.*administrativeRegion[.]USA[.]',''),1,5) AS ?v1) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 67
+   }
+  },
+  {
+   "id": "6adf514e3f",
+   "graph": "oard-kg",
+   "hints": [
+    "HP"
+   ],
+   "crosswalks": [
+    "A1-hp"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/oard-kg> { { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 } UNION { ?v2 <https://w3id.org/biolink/vocab/subject> ?k0 } FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/HP_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 6496
+   }
+  },
+  {
+   "id": "6e35e5bf89",
+   "graph": "prokn",
+   "hints": [
+    "HP",
+    "Entrez",
+    "HGNC",
+    "GO"
+   ],
+   "crosswalks": [
+    "A1-hp",
+    "C9-hgnc-prokn-via-wikidata",
+    "A24-hp-gxa-prokn",
+    "C13-entrez-digcfdekg-prokn-via-wikidata",
+    "GO1-go-pankgraph-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 ?v2 ?k0 . }",
+   "status": "count_failed",
+   "scheme_keys": {}
+  },
+  {
+   "id": "8eb81d10a5",
+   "graph": "oard-kg",
+   "hints": [
+    "MONDO",
+    "OMIM",
+    "Orphanet"
+   ],
+   "crosswalks": [
+    "A3-mondo",
+    "A12-omim-oardkg-prokn-via-ubergraph",
+    "A14-orphanet-oardkg-prokn-via-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/oard-kg> { { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 } UNION { ?v2 <https://w3id.org/biolink/vocab/subject> ?k0 } FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 2297
+   }
+  },
+  {
+   "id": "144e768811",
+   "graph": "pankgraph",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C3-ensembl-pankgraph-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?k0 a <https://w3id.org/biolink/vocab/Gene> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 78687
+   }
+  },
+  {
+   "id": "3aaee37983",
+   "graph": "pankgraph",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C15-ensembl-pankgraph-gxa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?v1 a <https://w3id.org/biolink/vocab/Gene> . BIND(STRAFTER(STR(?v1), \"ensembl/\") AS ?k0) FILTER(STRSTARTS(?k0, \"ENS\")) }",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 78687
+   }
+  },
+  {
+   "id": "cf2d137dc1",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C15-ensembl-pankgraph-gxa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <https://w3id.org/biolink/vocab/id> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "f015cc1feb",
+   "graph": "spoke-okn",
+   "hints": [
+    "Entrez",
+    "HGNC"
+   ],
+   "crosswalks": [
+    "C9-hgnc-prokn-via-wikidata"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://w3id.org/biolink/vocab/Gene> . } BIND(REPLACE(STR(?v1),'^.*/gene/','') AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 16346
+   }
+  },
+  {
+   "id": "d8c011d345",
+   "graph": "rdkg",
+   "hints": [
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A2-mondo"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?k0 ?v1 ?v2 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 22176
+   }
+  },
+  {
+   "id": "4b3ffb1481",
+   "graph": "rdkg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C6-entrez-rdkg-spokegenelab",
+    "C5-entrez-rdkg-spokeokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?v1 a <https://w3id.org/biolink/vocab/Gene> . FILTER(STRSTARTS(STR(?v1),'http://identifiers.org/ncbigene/')) } BIND(IRI(CONCAT('http://www.ncbi.nlm.nih.gov/gene/',REPLACE(STR(?v1),'^.*/ncbigene/',''))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 9293
+   }
+  },
+  {
+   "id": "a56532064a",
+   "graph": "sawgraph",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "D2-s2"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?v1 <http://www.w3.org/2002/07/owl#sameAs> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://stko-kwg.geog.ucsb.edu/lod/resource/s2.level13.')) }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "86b445820d",
+   "graph": "sawgraph",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D3-ncbitaxon",
+    "BH13-ncbitaxon-label-sawgraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?k0 <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?v1 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/NCBITaxon_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 160
+   }
+  },
+  {
+   "id": "e08eab6a77",
+   "graph": "ubergraph",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D3-ncbitaxon",
+    "D4-ncbitaxon-spokegenelab-ubergraph",
+    "D5-ncbitaxon-spokeokn-ubergraph",
+    "D6-ncbitaxon-gxa-ubergraph",
+    "D7-ncbitaxon-aopwiki-ubergraph",
+    "D8-ncbitaxon-nde-ubergraph",
+    "D10-ncbitaxon-spokegenelab-microbiome-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?k0 <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?v1 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "a47d7209ad",
+   "graph": "spoke-genelab",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D4-ncbitaxon-spokegenelab-ubergraph",
+    "BH15-ncbitaxon-label-spoke-genelab"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?v1 <https://purl.org/okn/frink/kg/spoke-genelab/schema/taxonomy> ?v2 . FILTER(STRSTARTS(STR(?v2),'http://purl.obolibrary.org/obo/NCBITaxon_')) } BIND(IRI(STR(?v2)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 9
+   }
+  },
+  {
+   "id": "fc2409333b",
+   "graph": "spoke-okn",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D5-ncbitaxon-spokeokn-ubergraph"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://w3id.org/biolink/vocab/OrganismTaxon> . } BIND(IRI(CONCAT('http://purl.obolibrary.org/obo/NCBITaxon_',REPLACE(STR(?v1),'^.*/organism/([0-9]+).*$','$1'))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 34570
+   }
+  },
+  {
+   "id": "63ab196f18",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D6-ncbitaxon-gxa-ubergraph",
+    "BH16-ncbitaxon-label-gene-expression-atlas-okn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <https://w3id.org/biolink/vocab/in_taxon> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/NCBITaxon_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 8
+   }
+  },
+  {
+   "id": "9a3afd3bee",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D7-ncbitaxon-aopwiki-ubergraph",
+    "BH14-ncbitaxon-label-biobricks-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://purl.org/dc/elements/1.1/identifier> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/NCBITaxon_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 166
+   }
+  },
+  {
+   "id": "5f7a5b8582",
+   "graph": "nde",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D8-ncbitaxon-nde-ubergraph",
+    "BH12-ncbitaxon-label-nde"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/nde> { ?v1 <http://schema.org/species> ?v2 . FILTER(CONTAINS(STR(?v2),'/taxonomy/')) } BIND(IRI(CONCAT('http://purl.obolibrary.org/obo/NCBITaxon_',REPLACE(STR(?v2),'^.*/taxonomy/([0-9]+).*$','$1'))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 1807
+   }
+  },
+  {
+   "id": "48759c0f84",
+   "graph": "spoke-genelab",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D10-ncbitaxon-spokegenelab-microbiome-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?v1 a <https://purl.org/okn/frink/kg/spoke-genelab/schema/Organism> . } BIND(IRI(CONCAT('http://purl.obolibrary.org/obo/NCBITaxon_',REPLACE(STR(?v1),'^.*/node/([0-9]+).*$','$1'))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 46
+   }
+  },
+  {
+   "id": "7ab040b07b",
+   "graph": "wildlifekn",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D13-ncbitaxon-wildlifekn-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/wildlifekn> { VALUES ?v1 { <https://wildlife.proto-okn.net/kg/Bird_name> <https://wildlife.proto-okn.net/kg/Amphibian_name> } ?v2 a ?v1 ; <http://www.w3.org/2000/01/rdf-schema#label> ?v3 . BIND(REPLACE(?v3,'^(\\\\S+\\\\s+\\\\S+).*$','$1') AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 361
+   }
+  },
+  {
+   "id": "1d9cea701d",
+   "graph": "ubergraph",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "D13-ncbitaxon-wildlifekn-ubergraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?v1 <http://www.w3.org/2000/01/rdf-schema#label> ?k0 . FILTER(STRSTARTS(STR(?v1),'http://purl.obolibrary.org/obo/NCBITaxon_')) }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "73ba7388fa",
+   "graph": "scales",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L4-county-fips-scales-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/scales> { ?v1 <http://schemas.scales-okn.org/rdf/scales#hasIdbCounty> ?v2 . FILTER(?v2 != 88888) } BIND(REPLACE(CONCAT('00000',STR(xsd:integer(?v2))),'^.*(.{5})$','$1') AS ?v3) BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.',?v3)) AS ?k0)",
+   "status": "empty",
+   "scheme_keys": {}
+  },
+  {
+   "id": "8e6e20d738",
+   "graph": "scales",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "L5-county-fips-scales-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/scales> { ?v1 <http://schemas.scales-okn.org/rdf/scales#hasIdbCounty> ?v2 . FILTER(?v2 != 88888) } BIND(REPLACE(CONCAT('00000',STR(xsd:integer(?v2))),'^.*(.{5})$','$1') AS ?v3) BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/',?v3)) AS ?k0)",
+   "status": "empty",
+   "scheme_keys": {}
+  },
+  {
+   "id": "d4efb55ca1",
+   "graph": "scales",
+   "hints": [],
+   "crosswalks": [
+    "CJ1-nibrs-offense-scales-ruralkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/scales> { ?v1 fbi:OffenseUCRCode ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 88
+   }
+  },
+  {
+   "id": "407d6813e8",
+   "graph": "ruralkg",
+   "hints": [],
+   "crosswalks": [
+    "CJ1-nibrs-offense-scales-ruralkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?v1 rk:answerContent ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 4352
+   }
+  },
+  {
+   "id": "01eca0b82e",
+   "graph": "securechainkg",
+   "hints": [],
+   "crosswalks": [
+    "I2-industry-sector"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/securechainkg> { ?v1 <http://asu.edu/semantics/SUDOKN/suppliesToIndustry> ?v2 . } BIND(LCASE(REPLACE(STR(?v2),'^.*/SUDOKN/(.*)-inst$','$1')) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 67
+   }
+  },
+  {
+   "id": "8cdd4e1c75",
+   "graph": "sudokn",
+   "hints": [],
+   "crosswalks": [
+    "I2-industry-sector"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { ?v1 <http://asu.edu/semantics/SUDOKN/suppliesToIndustry> ?v2 . } BIND(LCASE(REPLACE(REPLACE(STR(?v2),'^.*/SUDOKN/(.*)-industry-individual$','$1'),'%20','')) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 59
+   }
+  },
+  {
+   "id": "93fe5a7782",
+   "graph": "sockg",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "H1-s2",
+    "H3-s2-sockg-sawgraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sockg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/S2Cell_Level13> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "S2_L13": 1069
+   }
+  },
+  {
+   "id": "8bac151b41",
+   "graph": "sawgraph",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "H3-s2-sockg-sawgraph"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?v1 <http://www.w3.org/2002/07/owl#sameAs> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "bc08da311e",
+   "graph": "sockg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "H2-county"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sockg> { ?k0 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 62
+   }
+  },
+  {
+   "id": "a3c736c4c0",
+   "graph": "spoke-genelab",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C4-entrez-spoke"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?k0 a <https://w3id.org/biolink/vocab/Gene> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 139719
+   }
+  },
+  {
+   "id": "6fb125385c",
+   "graph": "spoke-okn",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C4-entrez-spoke"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?k0 a <https://w3id.org/biolink/vocab/Gene> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 16346
+   }
+  },
+  {
+   "id": "09f44964f3",
+   "graph": "spoke-okn",
+   "hints": [
+    "CHEBI",
+    "CAS"
+   ],
+   "crosswalks": [
+    "B2-chebi-cas-bridge",
+    "B3-chebi-cas-bridge-ice",
+    "B4-chebi-cas-bridge-tox21"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/CHEBI_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "CHEBI": 900
+   }
+  },
+  {
+   "id": "6f000b90b9",
+   "graph": "spoke-okn",
+   "hints": [
+    "MONDO",
+    "DOID"
+   ],
+   "crosswalks": [
+    "A8-doid-spokeokn-biomarkerkg",
+    "A9-doid-spokeokn-nde",
+    "A11-doid-mondo-spokeokn-oardkg",
+    "A7-doid-spokeokn-prokn",
+    "A10-doid-mondo-spokeokn-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?k0 a <https://w3id.org/biolink/vocab/Disease> . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/DOID_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "DOID": 180
+   }
+  },
+  {
+   "id": "92584408f5",
+   "graph": "spoke-okn",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J3-zip",
+    "J2-zip",
+    "J1-zip",
+    "J7-zip-medicaldevice-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <http://www.w3.org/2000/01/rdf-schema#label> ?k0 . FILTER(REGEX(STR(?v1),'/location/[A-Z]{2}-[0-9]+')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 42724
+   }
+  },
+  {
+   "id": "acc7f15005",
+   "graph": "dreamkg",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J3-zip"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/dreamkg> { ?v1 <http://schema.org/postalCode> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 235
+   }
+  },
+  {
+   "id": "3cf1a9cd5e",
+   "graph": "nde",
+   "hints": [
+    "DOID",
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A9-doid-spokeokn-nde",
+    "A18-doid-biomarkerkg-nde"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nde> { ?v1 <http://schema.org/healthCondition> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "DOID": 288,
+    "HP": 258,
+    "MONDO": 3364,
+    "NCIT": 703
+   }
+  },
+  {
+   "id": "db95cb685a",
+   "graph": "biomarkerkg",
+   "hints": [
+    "MONDO",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "A18-doid-biomarkerkg-nde",
+    "BH7-umls-mondo-doid-biohealth-biomarkerkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 ?v2 ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 912
+   }
+  },
+  {
+   "id": "49b5cf4c5f",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "HP"
+   ],
+   "crosswalks": [
+    "A23-hp-gxa-oardkg",
+    "A24-hp-gxa-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 a <https://w3id.org/biolink/vocab/Disease> . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/HP_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 13
+   }
+  },
+  {
+   "id": "375460c665",
+   "graph": "prokn",
+   "hints": [
+    "MONDO",
+    "DOID"
+   ],
+   "crosswalks": [
+    "A7-doid-spokeokn-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "11ce55c49a",
+   "graph": "rdkg",
+   "hints": [
+    "MONDO",
+    "DOID"
+   ],
+   "crosswalks": [
+    "A10-doid-mondo-spokeokn-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?v1 ?v2 ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 17205
+   }
+  },
+  {
+   "id": "bd28a492a0",
+   "graph": "ruralkg",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J2-zip"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/ruralkg> { BIND(IRI(CONCAT('https://schema.org/','postalCode')) AS ?v1) ?v2 ?v1 ?v3 . } BIND(REPLACE(STR(?v3),'[^0-9]','') AS ?v4) BIND(IF(STRLEN(?v4)=4, CONCAT('0',?v4), SUBSTR(?v4,1,5)) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 5420
+   }
+  },
+  {
+   "id": "299962528d",
+   "graph": "ruralkg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "K2-county-fips"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?v2 <http://sail.ua.edu/ruralkg/settlementtype/censusCounty> ?v3 . } FILTER(STRSTARTS(STR(?v3),'http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.')) BIND(REPLACE(STR(?v3),'^.*administrativeRegion[.]USA[.]([0-9]{5}).*$','$1') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{5}$')) } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 3234
+   }
+  },
+  {
+   "id": "dfc0b9346c",
+   "graph": "sockg",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "K3-county-fips"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v2 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> . } BIND(REPLACE(STR(?v2),'^.*administrativeRegion[.]USA[.]([0-9]{5}).*$','$1') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{5}$')) } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 31
+   }
+  },
+  {
+   "id": "6cddf97647",
+   "graph": "sockg",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "K5-state-fips"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v2 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . } BIND(REPLACE(STR(?v2),'^.*administrativeRegion[.]USA[.]([0-9]{2}).*$','$1') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{2}$')) } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "state_FIPS": 18
+   }
+  },
+  {
+   "id": "b6f4bde148",
+   "graph": "spoke-okn",
+   "hints": [
+    "county_FIPS"
+   ],
+   "crosswalks": [
+    "K1-county-fips"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { BIND(IRI(CONCAT('https://schema.org/','AdministrativeArea')) AS ?v2) ?v3 a ?v2 . FILTER(REGEX(STR(?v3),'/location/[0-9]{5}$')) } BIND(REPLACE(STR(?v3),'^.*/location/([0-9]{5})$','$1') AS ?v1) } } BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "county_FIPS": 3196
+   }
+  },
+  {
+   "id": "a3172a8ab1",
+   "graph": "spatialkg",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "K4-state-fips"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?v2 <http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS> ?v1 ; a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . } } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "state_FIPS": 51
+   }
+  },
+  {
+   "id": "779a1c9b8b",
+   "graph": "ubergraph",
+   "hints": [
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A6-mondo-expansion"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?k0 <http://www.w3.org/2000/01/rdf-schema#subClassOf>* <http://purl.obolibrary.org/obo/MONDO_0004995> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 1592
+   }
+  },
+  {
+   "id": "545096616e",
+   "graph": "oard-kg",
+   "hints": [
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A6-mondo-expansion"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/oard-kg> { { ?v1 <https://w3id.org/biolink/vocab/subject> ?k0 } UNION { ?v2 <https://w3id.org/biolink/vocab/object> ?k0 } }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 6496,
+    "MONDO": 2297
+   }
+  },
+  {
+   "id": "de98f3ad03",
+   "graph": "ufokn",
+   "hints": [
+    "S2_L13"
+   ],
+   "crosswalks": [
+    "O1-s2-ufokn-spatialkg",
+    "O2-s2-ufokn-fiokg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { { SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ufokn> { BIND(IRI(CONCAT('https://schema.org/','name')) AS ?v2) BIND(IRI(CONCAT('https://schema.org/','value')) AS ?v3) ?v4 ?v2 \"s2Level13\" ; ?v3 ?v1 . } } } BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/s2.level13.',STR(?v1))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "S2_L13": 97087
+   }
+  },
+  {
+   "id": "9077323d3b",
+   "graph": "rdkg",
+   "hints": [
+    "DrugBank"
+   ],
+   "crosswalks": [
+    "Q1-drugbank-rdkg-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?k0 a <https://w3id.org/biolink/vocab/Drug> . FILTER(STRSTARTS(STR(?k0),'http://identifiers.org/drugbank/')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "DrugBank": 2074
+   }
+  },
+  {
+   "id": "df850753d5",
+   "graph": "spoke-okn",
+   "hints": [
+    "DrugBank",
+    "PubChem_CID",
+    "ChEMBL"
+   ],
+   "crosswalks": [
+    "Q1-drugbank-rdkg-spokeokn",
+    "P3-pubchem-aopwiki-spokeokn",
+    "CB1-chembl-aopwiki-spokeokn",
+    "DB1-drugbank-aopwiki-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "ChEMBL": 746,
+    "DrugBank": 175,
+    "PubChem_CID": 762,
+    "CHEBI": 900
+   }
+  },
+  {
+   "id": "247b4034a7",
+   "graph": "ruralkg",
+   "hints": [
+    "DrugBank"
+   ],
+   "crosswalks": [
+    "Q2-drugbank-ruralkg-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?v1 <http://www.w3.org/2002/07/owl#sameAs> ?v2 . FILTER(CONTAINS(STR(?v2),'drugbank')) BIND(IRI(CONCAT('http://identifiers.org/drugbank/',REPLACE(STR(?v2),'^.*/(DB[0-9]+).*$','$1'))) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "DrugBank": 7
+   }
+  },
+  {
+   "id": "32de8da35f",
+   "graph": "rdkg",
+   "hints": [
+    "DrugBank"
+   ],
+   "crosswalks": [
+    "Q2-drugbank-ruralkg-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?k0 a <https://w3id.org/biolink/vocab/Drug> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "DrugBank": 2074
+   }
+  },
+  {
+   "id": "3d7132e0f7",
+   "graph": "sudokn",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "SU1-state-sudokn-spatialkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { ?v1 <http://asu.edu/semantics/SUDOKN/locatedInState>/<http://www.w3.org/2000/01/rdf-schema#label> ?k0 . } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 923
+   }
+  },
+  {
+   "id": "e8857ac71f",
+   "graph": "spatialkg",
+   "hints": [
+    "state_FIPS"
+   ],
+   "crosswalks": [
+    "SU1-state-sudokn-spatialkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spatialkg> { ?v1 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> ; <http://www.w3.org/2000/01/rdf-schema#label> ?k0 ; <http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS> ?v2 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 51
+   }
+  },
+  {
+   "id": "cf92afa22d",
+   "graph": "ubergraph",
+   "hints": [
+    "MONDO",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH1-umls-mondo-biohealth-rdkg",
+    "BH4-umls-mondo-biohealth-oardkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v2 . FILTER(STRSTARTS(STR(?v1), 'http://purl.obolibrary.org/obo/MONDO_')) FILTER(STRSTARTS(STR(?v2), 'UMLS:')) BIND(STRAFTER(STR(?v2), 'UMLS:') AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "UMLS": 21381
+   }
+  },
+  {
+   "id": "b2bbb96543",
+   "graph": "biohealth",
+   "hints": [
+    "MONDO",
+    "UMLS",
+    "HP",
+    "DOID",
+    "UBERON",
+    "MeSH"
+   ],
+   "crosswalks": [
+    "BH1-umls-mondo-biohealth-rdkg",
+    "BH2-umls-hp-biohealth-prokn",
+    "BH3-umls-mondo-doid-biohealth-spokeokn",
+    "BH4-umls-mondo-biohealth-oardkg",
+    "BH5-umls-hp-biohealth-oardkg",
+    "BH6-umls-mondo-biohealth-nde",
+    "BH7-umls-mondo-doid-biohealth-biomarkerkg",
+    "BH8-umls-hp-biohealth-gxa",
+    "BH9-umls-uberon-biohealth-gxa",
+    "BH10-umls-uberon-biohealth-spokegenelab",
+    "BH17-sdoh-mesh-umls-biohealth-spokeokn",
+    "BH19-umls-biobricks-ice-biohealth"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?k0 ?v1 ?v2 . }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "UMLS": 246723
+   }
+  },
+  {
+   "id": "54ba7f5119",
+   "graph": "ubergraph",
+   "hints": [
+    "HP",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH2-umls-hp-biohealth-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v2 . FILTER(STRSTARTS(STR(?v1), 'http://purl.obolibrary.org/obo/HP_')) FILTER(STRSTARTS(STR(?v2), 'UMLS:')) BIND(STRAFTER(STR(?v2), 'UMLS:') AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "UMLS": 12761
+   }
+  },
+  {
+   "id": "f64c1d75e8",
+   "graph": "ubergraph",
+   "hints": [
+    "MONDO",
+    "DOID",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH3-umls-mondo-doid-biohealth-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?v1 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v2 . FILTER(STRSTARTS(STR(?v1), 'http://purl.obolibrary.org/obo/MONDO_')) FILTER(STRSTARTS(STR(?v2), 'UMLS:')) BIND(STRAFTER(STR(?v2), 'UMLS:') AS ?k0) ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v3 . FILTER(STRSTARTS(STR(?v3), 'http://purl.obolibrary.org/obo/DOID_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "UMLS": 11127
+   }
+  },
+  {
+   "id": "037c49a5d5",
+   "graph": "oard-kg",
+   "hints": [
+    "HP",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH5-umls-hp-biohealth-oardkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/oard-kg> { { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 } UNION { ?v2 <https://w3id.org/biolink/vocab/subject> ?k0 } FILTER(STRSTARTS(STR(?k0), 'http://purl.obolibrary.org/obo/HP_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 6496
+   }
+  },
+  {
+   "id": "fdb40e492d",
+   "graph": "nde",
+   "hints": [
+    "MONDO",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH6-umls-mondo-biohealth-nde"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/nde> { ?v1 <http://schema.org/healthCondition> ?k0 . FILTER(STRSTARTS(STR(?k0), 'http://purl.obolibrary.org/obo/MONDO_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 3364
+   }
+  },
+  {
+   "id": "b73918f81f",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "HP",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH8-umls-hp-biohealth-gxa"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 a <https://w3id.org/biolink/vocab/Disease> . FILTER(STRSTARTS(STR(?k0), 'http://purl.obolibrary.org/obo/HP_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "HP": 13
+   }
+  },
+  {
+   "id": "ece0dc904d",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "UBERON",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH9-umls-uberon-biohealth-gxa"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <https://w3id.org/biolink/vocab/has_attribute> ?k0 . FILTER(STRSTARTS(STR(?k0), 'http://purl.obolibrary.org/obo/UBERON_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "UBERON": 362
+   }
+  },
+  {
+   "id": "5b011137b9",
+   "graph": "spoke-genelab",
+   "hints": [
+    "UBERON",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH10-umls-uberon-biohealth-spokegenelab",
+    "AN1-uberon-spokegenelab-gxa"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?v1 <https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiA> ?k0 } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "UBERON": 42
+   }
+  },
+  {
+   "id": "dac9d0c05d",
+   "graph": "spoke-okn",
+   "hints": [
+    "NCBITaxon"
+   ],
+   "crosswalks": [
+    "BH11-ncbitaxon-label-spoke-okn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://w3id.org/biolink/vocab/OrganismTaxon> } BIND(IRI(CONCAT('http://purl.obolibrary.org/obo/NCBITaxon_',REPLACE(STR(?v1),'^.*/organism/([0-9]+).*$','$1'))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "NCBITaxon": 34570
+   }
+  },
+  {
+   "id": "12b80d9c4a",
+   "graph": "biohealth",
+   "hints": [
+    "NCBITaxon",
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH11-ncbitaxon-label-spoke-okn",
+    "BH12-ncbitaxon-label-nde",
+    "BH13-ncbitaxon-label-sawgraph",
+    "BH14-ncbitaxon-label-biobricks-aopwiki",
+    "BH15-ncbitaxon-label-spoke-genelab",
+    "BH16-ncbitaxon-label-gene-expression-atlas-okn",
+    "BH18-sdoh-label-biohealth-spokeokn",
+    "SS1-label-dreamkg-biohealth"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?v1 <http://www.w3.org/2000/01/rdf-schema#label> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "PubChem_CID": 3,
+    "LABEL": 250754
+   }
+  },
+  {
+   "id": "7468b6b57c",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "UBERON",
+    "CL"
+   ],
+   "crosswalks": [
+    "AN1-uberon-spokegenelab-gxa",
+    "AN3-cl-spokegenelab-gxa",
+    "AN5-cl-biomarkerkg-gxa",
+    "AN7-uberon-biomarkerkg-gxa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <https://w3id.org/biolink/vocab/has_attribute> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "BTO": 11,
+    "CL": 223,
+    "DOID": 3,
+    "EFO": 342,
+    "FBBT": 6,
+    "FBDV": 3,
+    "FMA": 1,
+    "GO": 2,
+    "HANCESTRO": 10,
+    "HP": 10,
+    "MONDO": 27,
+    "NCBITaxon": 1,
+    "NCIT": 2,
+    "PATO": 7,
+    "PO": 165,
+    "UBERON": 362,
+    "WBLS": 2,
+    "Orphanet": 33
+   }
+  },
+  {
+   "id": "783193ccca",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "CL"
+   ],
+   "crosswalks": [
+    "AN2-cl-gxa-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <https://w3id.org/biolink/vocab/has_attribute> ?k0 . FILTER(STRSTARTS(STR(?k0), 'http://purl.obolibrary.org/obo/CL_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CL": 223
+   }
+  },
+  {
+   "id": "3282d095ee",
+   "graph": "prokn",
+   "hints": [
+    "CL"
+   ],
+   "crosswalks": [
+    "AN2-cl-gxa-prokn",
+    "AN4-cl-spokegenelab-prokn",
+    "AN6-cl-biomarkerkg-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "8e5b3443d8",
+   "graph": "spoke-genelab",
+   "hints": [
+    "CL"
+   ],
+   "crosswalks": [
+    "AN3-cl-spokegenelab-gxa",
+    "AN4-cl-spokegenelab-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?v1 <https://purl.org/okn/frink/kg/spoke-genelab/schema/INVESTIGATED_ASiCT> ?k0 } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CL": 7
+   }
+  },
+  {
+   "id": "7f64242b5c",
+   "graph": "digcfdekg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C10-entrez-digcfdekg-spokeokn",
+    "C11-entrez-digcfdekg-spokegenelab"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?k0 <https://purl.org/okn/frink/kg/digcfdekg/schema/geneToTrait> ?v1 . } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 21052
+   }
+  },
+  {
+   "id": "f1a58dc039",
+   "graph": "digcfdekg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C12-entrez-digcfdekg-rdkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?v1 <https://purl.org/okn/frink/kg/digcfdekg/schema/geneToTrait> ?v2 . } } } BIND(IRI(REPLACE(STR(?v1),'http://www.ncbi.nlm.nih.gov/gene/','http://identifiers.org/ncbigene/')) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 21052
+   }
+  },
+  {
+   "id": "3d2cd512ce",
+   "graph": "digcfdekg",
+   "hints": [
+    "Entrez",
+    "HGNC",
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C13-entrez-digcfdekg-prokn-via-wikidata",
+    "C17-ensembl-digcfdekg-prokn-via-wikidata"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?v1 <https://purl.org/okn/frink/kg/digcfdekg/schema/geneToTrait> ?v2 . } } } BIND(REPLACE(STR(?v1),'^.*/gene/','') AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 21052
+   }
+  },
+  {
+   "id": "c2ff8ca021",
+   "graph": "digcfdekg",
+   "hints": [
+    "MONDO",
+    "EFO",
+    "Orphanet"
+   ],
+   "crosswalks": [
+    "A29-efo-digcfdekg-gxa"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?v1 <https://purl.org/okn/frink/kg/digcfdekg/schema/geneToTrait> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://www.ebi.ac.uk/efo/EFO_') || STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/MONDO_') || CONTAINS(STR(?k0),'Orphanet_')) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 226,
+    "EFO": 1687,
+    "Orphanet": 1526
+   }
+  },
+  {
+   "id": "132788b675",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "MONDO",
+    "EFO",
+    "Orphanet"
+   ],
+   "crosswalks": [
+    "A29-efo-digcfdekg-gxa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 a <https://w3id.org/biolink/vocab/Disease> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "DOID": 4,
+    "EFO": 476,
+    "HP": 13,
+    "MONDO": 36,
+    "NCBITaxon": 1,
+    "NCIT": 1,
+    "PATO": 1,
+    "Orphanet": 52
+   }
+  },
+  {
+   "id": "684675688d",
+   "graph": "spoke-okn",
+   "hints": [
+    "UMLS",
+    "MeSH"
+   ],
+   "crosswalks": [
+    "BH17-sdoh-mesh-umls-biohealth-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://purl.org/okn/frink/kg/spoke-okn/schema/SDoH> ; <https://purl.org/okn/frink/kg/spoke-okn/schema/mesh_ids> ?v2 . } BIND(REPLACE(STR(?v2),'^.*/mesh/','') AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "MeSH": 10
+   }
+  },
+  {
+   "id": "edbe3e3ff9",
+   "graph": "spoke-okn",
+   "hints": [
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH18-sdoh-label-biohealth-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://purl.org/okn/frink/kg/spoke-okn/schema/SDoH> ; <http://www.w3.org/2000/01/rdf-schema#label> ?v2 . } BIND(IF(CONTAINS(?v2,' ('), STRBEFORE(?v2,' ('), STR(?v2)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 1426
+   }
+  },
+  {
+   "id": "8de1fb57cc",
+   "graph": "biomarkerkg",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G3-uniprot-biomarkerkg-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 <http://purl.obolibrary.org/obo/OBCI_1000009> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.uniprot.org/uniprot/')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 213
+   }
+  },
+  {
+   "id": "b99a73399c",
+   "graph": "biomarkerkg",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G4-uniprot-biomarkerkg-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 <http://purl.obolibrary.org/obo/OBCI_1000009> ?v2 . FILTER(STRSTARTS(STR(?v2),'http://purl.uniprot.org/uniprot/')) } BIND(REPLACE(STR(?v2),'^.*/uniprot/','') AS ?v3) BIND(IRI(CONCAT('https://identifiers.org/uniprot/',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 213
+   }
+  },
+  {
+   "id": "4b11a64263",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G4-uniprot-biomarkerkg-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "CHEBI": 415,
+    "ChEMBL": 333,
+    "DrugBank": 206,
+    "Ensembl": 1478,
+    "Entrez": 1480,
+    "PubChem_CID": 403,
+    "UniProt": 7437
+   }
+  },
+  {
+   "id": "b2435b07e5",
+   "graph": "biomarkerkg",
+   "hints": [
+    "CL"
+   ],
+   "crosswalks": [
+    "AN5-cl-biomarkerkg-gxa",
+    "AN6-cl-biomarkerkg-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 <http://purl.obolibrary.org/obo/OBCI_1000009> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/CL_')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "CL": 12
+   }
+  },
+  {
+   "id": "d8a18f9d88",
+   "graph": "pankgraph",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C14-ensembl-pankgraph-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?v2 <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?v1 . FILTER(STRSTARTS(STR(?v1),'https://www.ensembl.org/id/ENSG')) } } } BIND(IRI(STR(?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 78687
+   }
+  },
+  {
+   "id": "8f15f60ac2",
+   "graph": "spoke-okn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C16-ensembl-prokn-spokeokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v2 <https://purl.org/okn/frink/kg/spoke-okn/schema/ensembl> ?v1 . } } } BIND(IRI(CONCAT('https://www.ensembl.org/id/', REPLACE(STR(?v1),'^.*/',''))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Ensembl": 16316
+   }
+  },
+  {
+   "id": "4abf2d6a2c",
+   "graph": "prokn",
+   "hints": [
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C16-ensembl-prokn-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?k0 a <http://purl.uniprot.org/core/Gene> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "HGNC": 328,
+    "Ensembl": 38001
+   }
+  },
+  {
+   "id": "8116fd5f35",
+   "graph": "prokn",
+   "hints": [
+    "Entrez",
+    "Ensembl"
+   ],
+   "crosswalks": [
+    "C17-ensembl-digcfdekg-prokn-via-wikidata"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?k0 <http://semanticscience.org/resource/SIO_010078> ?v1 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "HGNC": 177,
+    "Ensembl": 8148
+   }
+  },
+  {
+   "id": "8ea254450c",
+   "graph": "pankgraph",
+   "hints": [
+    "GO"
+   ],
+   "crosswalks": [
+    "GO1-go-pankgraph-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?v1 <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://www.ebi.ac.uk/QuickGO/term/GO:')) } BIND(IRI(REPLACE(STR(?v2),'^.*/term/GO:','http://purl.obolibrary.org/obo/GO_')) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "GO": 17448
+   }
+  },
+  {
+   "id": "f1b329220d",
+   "graph": "gene-expression-atlas-okn",
+   "hints": [
+    "Reactome"
+   ],
+   "crosswalks": [
+    "PW1-reactome-gxa-prokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?v1 <http://purl.org/okn/wobd/enrichment_source> \"GXA:Reactome\" ; <https://w3id.org/biolink/vocab/object> ?v2 . FILTER(CONTAINS(STR(?v2),'R-HSA-')) } BIND(IRI(CONCAT('https://identifiers.org/reactome/',REPLACE(STR(?v2),'^.*/detail/',''))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "Reactome": 1483
+   }
+  },
+  {
+   "id": "3c0a9449d4",
+   "graph": "prokn",
+   "hints": [
+    "Reactome"
+   ],
+   "crosswalks": [
+    "PW1-reactome-gxa-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 <http://purl.obolibrary.org/obo/RO_0000056> ?k0 . }",
+   "status": "empty",
+   "scheme_keys": {}
+  },
+  {
+   "id": "edc06b92b9",
+   "graph": "sawgraph",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "ET1-cas-sawgraph-toxcast",
+    "ET2-cas-sawgraph-ice"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?v2 <http://w3id.org/coso/v1/contaminoso#casNumber> ?v3 . BIND(IF(REGEX(STR(?v3),'^[0-9]{5,10}$'), REPLACE(STR(?v3),'^([0-9]+)([0-9]{2})([0-9])$','$1-$2-$3'), STR(?v3)) AS ?v1) FILTER(REGEX(?v1,'^[0-9]{2,7}-[0-9]{2}-[0-9]$')) } } } BIND(IRI(CONCAT('http://identifiers.org/cas/', ?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 114
+   }
+  },
+  {
+   "id": "5e2ac75433",
+   "graph": "dreamkg",
+   "hints": [
+    "UMLS"
+   ],
+   "crosswalks": [
+    "SS1-label-dreamkg-biohealth"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/dreamkg> { ?v2 <http://schema.org/audienceType> ?v1 } } } BIND(CONCAT(UCASE(SUBSTR(?v1,1,1)), SUBSTR(?v1,2)) AS ?k0)",
+   "status": "empty",
+   "scheme_keys": {}
+  },
+  {
+   "id": "f95f69b500",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "P1-climate-deps"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?k0 a <https://climatepub4kg.github.io/ontology#Source> . }",
+   "status": "ok",
+   "scheme_keys": {}
+  },
+  {
+   "id": "e0b621e78b",
+   "graph": "securechainkg",
+   "hints": [],
+   "crosswalks": [
+    "P1-climate-deps"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/securechainkg> { ?k0 <https://w3id.org/secure-chain/dependsOn> ?v1 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "e3e5454950",
+   "graph": "sockg",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "ET3-cas-sockg-biobricks-ice",
+    "ET4-cas-sockg-biobricks-toxcast"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v1 <http://w3id.org/coso/v1/contaminoso#casNumber> ?v2 . } BIND(IRI(CONCAT('http://identifiers.org/cas/', STR(?v2))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 80
+   }
+  },
+  {
+   "id": "5cbd8f424c",
+   "graph": "biobricks-ice",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C10-entrez-biobricks-ice-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-ice> { ?v1 <https://ice.ntp.niehs.nih.gov/property/assay_entrez_gene_id> ?v2 . BIND(REPLACE(STR(?v2),'.*/gene/','') AS ?v3) FILTER(?v3 != 'None') } BIND(IRI(CONCAT('http://identifiers.org/ncbigene/', ?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 525
+   }
+  },
+  {
+   "id": "4953915508",
+   "graph": "biobricks-ice",
+   "hints": [
+    "UMLS"
+   ],
+   "crosswalks": [
+    "BH19-umls-biobricks-ice-biohealth"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-ice> { ?v1 <https://ice.ntp.niehs.nih.gov/property/throughMechanisticTarget_NCIm> ?v2 . FILTER(CONTAINS(STR(?v2),'umls')) BIND(REPLACE(STR(?v2),'^.*?(C[0-9]{6,}).*$','$1') AS ?v3) } BIND(IRI(CONCAT('https://biohealthkg.proto-okn.net/kg/node/', ?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "UMLS": 55
+   }
+  },
+  {
+   "id": "caa25f1f3c",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "GN1-geonames-spokeokn-climatemodelskg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?v1 <https://climatepub4kg.github.io/ontology#geonameid> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {}
+  },
+  {
+   "id": "67692f7308",
+   "graph": "spoke-okn",
+   "hints": [],
+   "crosswalks": [
+    "GN1-geonames-spokeokn-climatemodelskg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 <https://purl.org/okn/frink/kg/spoke-okn/schema/code> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {}
+  },
+  {
+   "id": "06707e970b",
+   "graph": "spoke-okn",
+   "hints": [
+    "InChIKey"
+   ],
+   "crosswalks": [
+    "C11-inchikey-spokeokn-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?v1 a <https://w3id.org/biolink/vocab/ChemicalEntity> . FILTER(CONTAINS(STR(?v1),'/inchikey/')) BIND(REPLACE(STR(?v1),'.*/inchikey/','') AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "InChIKey": 762
+   }
+  },
+  {
+   "id": "10b7604b21",
+   "graph": "prokn",
+   "hints": [
+    "InChIKey"
+   ],
+   "crosswalks": [
+    "C11-inchikey-spokeokn-prokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 <https://chemkg.github.io/chemrof/inchi_key_string> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "InChIKey": 304376
+   }
+  },
+  {
+   "id": "5410ce983e",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "PB1-doi-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?v1 <https://climatepub4kg.github.io/ontology#doi> ?v2 . BIND(LCASE(REPLACE(STR(?v2),\"^https?://(dx[.])?v3[.]org/\",\"\")) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {}
+  },
+  {
+   "id": "d2a441718a",
+   "graph": "nasa-gesdisc-kg",
+   "hints": [],
+   "crosswalks": [
+    "PB1-doi-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?v1 <http://purl.org/ontology/bibo/doi> ?v2 . BIND(LCASE(REPLACE(STR(?v2),\"^https?://(dx[.])?v3[.]org/\",\"\")) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 1
+   }
+  },
+  {
+   "id": "dd78bfce24",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "EO1-instrument-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?v1 a <https://climatepub4kg.github.io/ontology#Instrument> ; <https://climatepub4kg.github.io/ontology#name> ?v2 . BIND(LCASE(STR(?v2)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "dbSNP": 1,
+    "LABEL": 5463
+   }
+  },
+  {
+   "id": "bc9c64aab3",
+   "graph": "nasa-gesdisc-kg",
+   "hints": [],
+   "crosswalks": [
+    "EO1-instrument-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?v1 <https://purl.org/okn/frink/kg/nasa-gesdisc/schema/HAS_INSTRUMENT> ?v2 . ?v2 <http://www.w3.org/2000/01/rdf-schema#label> ?v3 . BIND(LCASE(STR(?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 918
+   }
+  },
+  {
+   "id": "f7194587dc",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "EO2-platform-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?v1 a <https://climatepub4kg.github.io/ontology#Platform> ; <https://climatepub4kg.github.io/ontology#name> ?v2 . BIND(LCASE(STR(?v2)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 4134
+   }
+  },
+  {
+   "id": "cf73836cc9",
+   "graph": "nasa-gesdisc-kg",
+   "hints": [],
+   "crosswalks": [
+    "EO2-platform-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?v1 <https://purl.org/okn/frink/kg/nasa-gesdisc/schema/HAS_PLATFORM> ?v2 . ?v2 <http://www.w3.org/2000/01/rdf-schema#label> ?v3 . BIND(LCASE(STR(?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 441
+   }
+  },
+  {
+   "id": "0b89152444",
+   "graph": "geoconnex",
+   "hints": [],
+   "crosswalks": [
+    "HY1-comid-geoconnex-hydrologykg"
+   ],
+   "fragment": "{ { SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 wd:P885 ?k0 . } } } UNION { SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/geoconnex> { ?v1 wd:P403 ?k0 . } } } }",
+   "status": "ok",
+   "scheme_keys": {}
+  },
+  {
+   "id": "478cd0d8b2",
+   "graph": "hydrologykg",
+   "hints": [],
+   "crosswalks": [
+    "HY1-comid-geoconnex-hydrologykg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/hydrologykg> { ?k0 nhd:hasCOMID ?v1 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "56f9a82780",
+   "graph": "biobricks-ice",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M3-cas-mesh-ice"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-ice> { ?v1 <http://edamontology.org/has_identifier> ?v2 . FILTER(STRSTARTS(STR(?v2),'http://identifiers.org/cas/')) BIND(REPLACE(STR(?v2),'^https?://identifiers.org/cas/','') AS ?k0) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 198562
+   }
+  },
+  {
+   "id": "fb8de602df",
+   "graph": "biobricks-mesh",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M3-cas-mesh-ice",
+    "M4-cas-mesh-toxcast",
+    "M5-cas-mesh-aopwiki",
+    "M6-cas-mesh-sawgraph",
+    "M7-cas-mesh-sockg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-mesh> { ?v1 <http://id.nlm.nih.gov/mesh/vocab#registryNumber> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 67043
+   }
+  },
+  {
+   "id": "66faa9d9f3",
+   "graph": "biobricks-toxcast",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M4-cas-mesh-toxcast"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-toxcast> { ?v1 <http://edamontology.org/has_identifier> ?v2 . FILTER(STRSTARTS(STR(?v2),'http://identifiers.org/cas/')) BIND(REPLACE(STR(?v2),'^https?://identifiers.org/cas/','') AS ?k0) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 9117
+   }
+  },
+  {
+   "id": "0a8dab3a41",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M5-cas-mesh-aopwiki"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://aopkb.org/aop_ontology#has_chemical_entity> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/cas/')) BIND(REPLACE(STR(?v2),'^https?://identifiers.org/cas/','') AS ?k0) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 391
+   }
+  },
+  {
+   "id": "97f7b1bc74",
+   "graph": "sawgraph",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M6-cas-mesh-sawgraph"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sawgraph> { ?v1 <http://w3id.org/coso/v1/contaminoso#casNumber> ?v2 . FILTER(REGEX(STR(?v2),'^[0-9]{5,10}$')) BIND(REPLACE(STR(?v2),'^([0-9]+)([0-9]{2})([0-9])$','$1-$2-$3') AS ?k0) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 78
+   }
+  },
+  {
+   "id": "753075cee5",
+   "graph": "sockg",
+   "hints": [
+    "CAS"
+   ],
+   "crosswalks": [
+    "M7-cas-mesh-sockg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v1 <http://w3id.org/coso/v1/contaminoso#casNumber> ?v2 . FILTER(REGEX(STR(?v2),'^[0-9]{2,7}-[0-9]{2}-[0-9]$')) BIND(STR(?v2) AS ?k0) } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "CAS": 80
+   }
+  },
+  {
+   "id": "7b6f3bb386",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "PubChem_CID"
+   ],
+   "crosswalks": [
+    "P2-pubchem-aopwiki-pubchemannotations"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://semanticscience.org/resource/CHEMINF_000140> ?v2 . BIND(STR(?v2) AS ?v3) BIND(IRI(CONCAT('http://rdf.ncbi.nlm.nih.gov/pubchem/compound/CID', ?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "PubChem_CID": 403
+   }
+  },
+  {
+   "id": "30d37e4e67",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "PubChem_CID"
+   ],
+   "crosswalks": [
+    "P3-pubchem-aopwiki-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://semanticscience.org/resource/CHEMINF_000140> ?v2 . BIND(STR(?v2) AS ?v3) BIND(IRI(CONCAT('http://identifiers.org/pubchem.compound/', ?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "PubChem_CID": 403
+   }
+  },
+  {
+   "id": "e5d0d35629",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "ChEMBL"
+   ],
+   "crosswalks": [
+    "CB1-chembl-aopwiki-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://semanticscience.org/resource/CHEMINF_000412> ?v2 . BIND(STR(?v2) AS ?v3) BIND(IRI(CONCAT('http://identifiers.org/chembl.compound/', ?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "ChEMBL": 333
+   }
+  },
+  {
+   "id": "0b43047448",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "DrugBank"
+   ],
+   "crosswalks": [
+    "DB1-drugbank-aopwiki-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://semanticscience.org/resource/CHEMINF_000406> ?v2 . BIND(STR(?v2) AS ?v3) BIND(IRI(CONCAT('http://identifiers.org/drugbank/', ?v3)) AS ?k0) }",
+   "status": "ok",
+   "scheme_keys": {
+    "DrugBank": 206
+   }
+  },
+  {
+   "id": "34e0a04096",
+   "graph": "ruralkg",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J4-zip-ruralkg-scales",
+    "J6-zip-dreamkg-ruralkg",
+    "J10-zip-medicaldevice-ruralkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/ruralkg> { BIND(IRI(CONCAT('https://schema.org/','postalCode')) AS ?v1) ?v2 ?v1 ?v3 . } BIND(REPLACE(STR(?v3),\"[^0-9]\",\"\") AS ?v4) BIND(IF(STRLEN(?v4)=4, CONCAT(\"0\",?v4), SUBSTR(?v4,1,5)) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 5420
+   }
+  },
+  {
+   "id": "eaf43eae1e",
+   "graph": "scales",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J4-zip-ruralkg-scales",
+    "J5-zip-dreamkg-scales",
+    "J8-zip-medicaldevice-scales"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/scales> { ?v1 <http://release.niem.gov/niem/niem-core/5.0/#AddressPostalCode> ?v2 . } BIND(REPLACE(STR(?v2),\"[^0-9]\",\"\") AS ?v3) BIND(IF(STRLEN(?v3)=3, CONCAT(\"00\",?v3), IF(STRLEN(?v3)=4, CONCAT(\"0\",?v3), SUBSTR(?v3,1,5))) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 40918
+   }
+  },
+  {
+   "id": "bf8826814d",
+   "graph": "dreamkg",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J5-zip-dreamkg-scales",
+    "J6-zip-dreamkg-ruralkg",
+    "J11-zip-medicaldevice-dreamkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/dreamkg> { ?v1 <http://schema.org/postalCode> ?v2 . } BIND(REPLACE(STR(?v2),\"[^0-9]\",\"\") AS ?v3) BIND(IF(STRLEN(?v3)=4, CONCAT(\"0\",?v3), SUBSTR(?v3,1,5)) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 235
+   }
+  },
+  {
+   "id": "188181a9b0",
+   "graph": "climatemodelskg",
+   "hints": [],
+   "crosswalks": [
+    "PB2-authorname-climatemodelskg-nasa"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/climatemodelskg> { ?v1 a <https://climatepub4kg.github.io/ontology#Author> ; <https://climatepub4kg.github.io/ontology#name> ?k0 . } } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 39196
+   }
+  },
+  {
+   "id": "a41c1e5600",
+   "graph": "nasa-gesdisc-kg",
+   "hints": [],
+   "crosswalks": [
+    "PB2-authorname-climatemodelskg-nasa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nasa-gesdisc-kg> { ?v1 a <https://purl.org/okn/frink/kg/nasa-gesdisc/schema/Author> ; <http://www.w3.org/2000/01/rdf-schema#label> ?k0 . }",
+   "status": "too_large",
+   "scheme_keys": {}
+  },
+  {
+   "id": "6ea34df257",
+   "graph": "sudokn",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J1-zip"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { BIND(IRI(CONCAT('https://schema.org/','postalCode')) AS ?v1) ?v2 ?v1 ?v3 . } BIND(REPLACE(STR(?v3),'[^0-9]','') AS ?v4) BIND(IF(STRLEN(?v4)=4, CONCAT('0',?v4), SUBSTR(?v4,1,5)) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 15925
+   }
+  },
+  {
+   "id": "3194993714",
+   "graph": "nestkg",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G5-uniprot-nestkg-prokn",
+    "G6-uniprot-nestkg-aopwiki",
+    "G8-uniprot-nestkg-biomarkerkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nestkg> { ?k0 a <http://semanticscience.org/resource/SIO_010043> . }",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 16767
+   }
+  },
+  {
+   "id": "fa6ecbab56",
+   "graph": "biobricks-aopwiki",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G6-uniprot-nestkg-aopwiki"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/uniprot/')) } BIND(IRI(CONCAT('http://purl.uniprot.org/uniprot/',REPLACE(STR(?v2),'^.*/uniprot/',''))) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 7437
+   }
+  },
+  {
+   "id": "ada730b040",
+   "graph": "biomarkerkg",
+   "hints": [
+    "UniProt"
+   ],
+   "crosswalks": [
+    "G8-uniprot-nestkg-biomarkerkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 ?v2 ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.uniprot.org/uniprot/')) }",
+   "status": "ok",
+   "scheme_keys": {
+    "UniProt": 244
+   }
+  },
+  {
+   "id": "16c60a28e5",
+   "graph": "nestkg",
+   "hints": [
+    "MONDO"
+   ],
+   "crosswalks": [
+    "A30-mondo-nestkg-biomarkerkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/nestkg> { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 14
+   }
+  },
+  {
+   "id": "8d125f5d87",
+   "graph": "biomarkerkg",
+   "hints": [
+    "MONDO",
+    "dbSNP"
+   ],
+   "crosswalks": [
+    "A30-mondo-nestkg-biomarkerkg",
+    "V1-dbsnp-pankgraph-biomarkerkg",
+    "V2-dbsnp-prokn-biomarkerkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 ?v2 ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "MONDO": 912
+   }
+  },
+  {
+   "id": "1de7a336ab",
+   "graph": "medical-device-kg",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J7-zip-medicaldevice-spokeokn",
+    "J8-zip-medicaldevice-scales",
+    "J9-zip-medicaldevice-sudokn",
+    "J10-zip-medicaldevice-ruralkg",
+    "J11-zip-medicaldevice-dreamkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/medical-device-kg> { { ?v1 <http://medicaldevice.com/ontology/zip> ?v2 } UNION { ?v1 <http://medicaldevice.com/ontology/postalCode> ?v2 } } BIND(REPLACE(STR(?v2),\"[^0-9]\",\"\") AS ?v3) BIND(IF(STRLEN(?v3)=4, CONCAT(\"0\",?v3), SUBSTR(?v3,1,5)) AS ?k0) FILTER(REGEX(?k0,\"^[0-9]{5}$\")) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 24317
+   }
+  },
+  {
+   "id": "627b13748e",
+   "graph": "sudokn",
+   "hints": [
+    "ZIP5"
+   ],
+   "crosswalks": [
+    "J9-zip-medicaldevice-sudokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { BIND(IRI(CONCAT('https://schema.org/','postalCode')) AS ?v1) ?v2 ?v1 ?v3 . } BIND(REPLACE(STR(?v3),\"[^0-9]\",\"\") AS ?v4) BIND(IF(STRLEN(?v4)=4, CONCAT(\"0\",?v4), SUBSTR(?v4,1,5)) AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "ZIP5": 15925
+   }
+  },
+  {
+   "id": "eae3c94fc8",
+   "graph": "biomarkerkg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C18-entrez-biomarkerkg-spokeokn",
+    "C19-entrez-biomarkerkg-spokegenelab",
+    "C20-entrez-biomarkerkg-digcfdekg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { VALUES ?v2 { <http://purl.obolibrary.org/obo/OBCI_1000009> <http://purl.obolibrary.org/obo/OBCI_1000015> <http://purl.obolibrary.org/obo/OBCI_1000016> <http://purl.obolibrary.org/obo/OBCI_1000017> } ?v3 ?v2 ?v4 . FILTER(STRSTARTS(STR(?v4),'https://pubchem.ncbi.nlm.nih.gov/rest/rdf/gene/GID')) } BIND(REPLACE(STR(?v4),'^.*/gene/GID','') AS ?v1) } } BIND(IRI(CONCAT('http://www.ncbi.nlm.nih.gov/gene/',?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 201
+   }
+  },
+  {
+   "id": "94d349092a",
+   "graph": "spoke-okn",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C18-entrez-biomarkerkg-spokeokn"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?k0 ?v1 ?v2 }",
+   "status": "ok_truncated",
+   "scheme_keys": {
+    "ChEMBL": 1,
+    "CHEBI": 35,
+    "DOID": 180,
+    "ENVO": 2,
+    "InChIKey": 762,
+    "Entrez": 16346,
+    "state_FIPS": 52,
+    "county_FIPS": 3196
+   }
+  },
+  {
+   "id": "949ef5c414",
+   "graph": "spoke-genelab",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C19-entrez-biomarkerkg-spokegenelab"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> { ?k0 ?v1 ?v2 }",
+   "status": "ok_truncated",
+   "scheme_keys": {
+    "CL": 7,
+    "UBERON": 42,
+    "Entrez": 139719
+   }
+  },
+  {
+   "id": "75d73e9ad5",
+   "graph": "digcfdekg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C20-entrez-biomarkerkg-digcfdekg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?k0 ?v1 ?v2 }",
+   "status": "ok_truncated",
+   "scheme_keys": {
+    "CHEBI": 9,
+    "GO": 38,
+    "HP": 65,
+    "MONDO": 226,
+    "NBO": 1,
+    "NCIT": 2,
+    "OBA": 91,
+    "PATO": 1,
+    "PR": 3,
+    "EFO": 1687,
+    "Entrez": 41373,
+    "Orphanet": 2313
+   }
+  },
+  {
+   "id": "44f24afb14",
+   "graph": "biomarkerkg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C21-entrez-biomarkerkg-rdkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { VALUES ?v2 { <http://purl.obolibrary.org/obo/OBCI_1000009> <http://purl.obolibrary.org/obo/OBCI_1000015> <http://purl.obolibrary.org/obo/OBCI_1000016> <http://purl.obolibrary.org/obo/OBCI_1000017> } ?v3 ?v2 ?v4 . FILTER(STRSTARTS(STR(?v4),'https://pubchem.ncbi.nlm.nih.gov/rest/rdf/gene/GID')) } BIND(REPLACE(STR(?v4),'^.*/gene/GID','') AS ?v1) } } BIND(IRI(CONCAT('http://identifiers.org/ncbigene/',?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "Entrez": 201
+   }
+  },
+  {
+   "id": "4da0d1255e",
+   "graph": "rdkg",
+   "hints": [
+    "Entrez"
+   ],
+   "crosswalks": [
+    "C21-entrez-biomarkerkg-rdkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?k0 ?v1 ?v2 }",
+   "status": "ok_uncounted",
+   "scheme_keys": {
+    "DrugBank": 2074,
+    "Entrez": 9293,
+    "HP": 11708,
+    "MONDO": 22176,
+    "CHEBI": 21,
+    "CL": 21,
+    "GO": 151,
+    "HGNC": 33,
+    "OMIM": 1,
+    "Orphanet": 2660,
+    "UBERON": 75
+   }
+  },
+  {
+   "id": "f972526a55",
+   "graph": "pankgraph",
+   "hints": [
+    "dbSNP"
+   ],
+   "crosswalks": [
+    "V1-dbsnp-pankgraph-biomarkerkg"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?v1 <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/')) } BIND(REPLACE(STR(?v2),'^.*/refsnp/','') AS ?v3) BIND(IRI(CONCAT('https://www.ncbi.nlm.nih.gov/snp/rs',?v3)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "dbSNP": 19448
+   }
+  },
+  {
+   "id": "1d4a35d29b",
+   "graph": "biomarkerkg",
+   "hints": [
+    "UBERON"
+   ],
+   "crosswalks": [
+    "AN7-uberon-biomarkerkg-gxa"
+   ],
+   "fragment": "GRAPH <https://purl.org/okn/frink/kg/biomarkerkg> { ?v1 <http://purl.obolibrary.org/obo/OBCI_1000018> ?k0 . }",
+   "status": "ok",
+   "scheme_keys": {
+    "UBERON": 50,
+    "PubChem_CID": 1
+   }
+  },
+  {
+   "id": "b5436140be",
+   "graph": "medical-device-kg",
+   "hints": [],
+   "crosswalks": [
+    "I3-companyname-medicaldevice-sudokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/medical-device-kg> { ?v1 <http://medicaldevice.com/ontology/establishmentName> ?v2 } BIND(LCASE(STR(?v2)) AS ?v3) BIND(REPLACE(?v3, \"[^a-z0-9 ]\", \" \") AS ?v4) BIND(REPLACE(?v4, \" +\", \" \") AS ?v5) BIND(REPLACE(?v5, \"^ | $\", \"\") AS ?v6) BIND(REPLACE(?v6, \" (inc|incorporated|llc|llp|lp|corp|corporation|co|company|ltd|limited|plc|gmbh|sa|ag|nv|bv|pty)$\", \"\") AS ?v7) BIND(REPLACE(?v7, \" (inc|incorporated|llc|llp|lp|corp|corporation|co|company|ltd|limited|plc|gmbh|sa|ag|nv|bv|pty)$\", \"\") AS ?v8) BIND(REPLACE(?v8, \"^ | $\", \"\") AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 23713
+   }
+  },
+  {
+   "id": "645d2852bc",
+   "graph": "sudokn",
+   "hints": [],
+   "crosswalks": [
+    "I3-companyname-medicaldevice-sudokn"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/sudokn> { ?v1 <http://asu.edu/semantics/SUDOKN/organizationLocatedIn> ?v2 ; <http://www.w3.org/2000/01/rdf-schema#label> ?v3 } BIND(LCASE(STR(?v3)) AS ?v4) BIND(REPLACE(?v4, \"[^a-z0-9 ]\", \" \") AS ?v5) BIND(REPLACE(?v5, \" +\", \" \") AS ?v6) BIND(REPLACE(?v6, \"^ | $\", \"\") AS ?v7) BIND(REPLACE(?v7, \" (inc|incorporated|llc|llp|lp|corp|corporation|co|company|ltd|limited|plc|gmbh|sa|ag|nv|bv|pty)$\", \"\") AS ?v8) BIND(REPLACE(?v8, \" (inc|incorporated|llc|llp|lp|corp|corporation|co|company|ltd|limited|plc|gmbh|sa|ag|nv|bv|pty)$\", \"\") AS ?v9) BIND(REPLACE(?v9, \"^ | $\", \"\") AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "LABEL": 30518
+   }
+  },
+  {
+   "id": "ab81ace6e7",
+   "graph": "prokn",
+   "hints": [
+    "dbSNP"
+   ],
+   "crosswalks": [
+    "V2-dbsnp-prokn-biomarkerkg"
+   ],
+   "fragment": "{ SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v2 a <http://purl.uniprot.org/core/Natural_Variant_Annotation> ; <http://schema.org/description> ?v3 . } FILTER(CONTAINS(STR(?v3),'dbSNP:rs')) BIND(REPLACE(STR(?v3),'^.*dbSNP:rs([0-9]+).*$','$1') AS ?v1) } } BIND(IRI(CONCAT('https://www.ncbi.nlm.nih.gov/snp/rs',?v1)) AS ?k0)",
+   "status": "ok",
+   "scheme_keys": {
+    "dbSNP": 68695
+   }
+  },
+  {
+   "id": "8c3ee042c3",
+   "graph": "prokn",
+   "hints": [
+    "dbSNP"
+   ],
+   "crosswalks": [
+    "V3-dbsnp-prokn-pankgraph"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/prokn> { ?v1 a <http://purl.uniprot.org/core/Natural_Variant_Annotation> ; <http://schema.org/description> ?v2 . } FILTER(CONTAINS(STR(?v2),'dbSNP:rs')) BIND(REPLACE(STR(?v2),'^.*dbSNP:rs([0-9]+).*$','$1') AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "dbSNP": 68695
+   }
+  },
+  {
+   "id": "b8ecd03f55",
+   "graph": "pankgraph",
+   "hints": [
+    "dbSNP"
+   ],
+   "crosswalks": [
+    "V3-dbsnp-prokn-pankgraph"
+   ],
+   "fragment": "{ SELECT DISTINCT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?v1 <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?v2 . } FILTER(CONTAINS(STR(?v2),'/refsnp/')) BIND(REPLACE(STR(?v2),'^.*/refsnp/','') AS ?k0) } }",
+   "status": "ok",
+   "scheme_keys": {
+    "dbSNP": 19448
+   }
+  }
+ ],
+ "keys": {
+  "state_FIPS": {
+   "geoconnex": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "06",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "53",
+    "54",
+    "55",
+    "56",
+    "60",
+    "66",
+    "69",
+    "72",
+    "78"
+   ],
+   "sockg": [
+    "01",
+    "08",
+    "13",
+    "16",
+    "18",
+    "19",
+    "21",
+    "27",
+    "30",
+    "31",
+    "38",
+    "41",
+    "42",
+    "45",
+    "46",
+    "48",
+    "55",
+    "56"
+   ],
+   "spatialkg": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "06",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "spoke-okn": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "06",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "53",
+    "54",
+    "55",
+    "56",
+    "72"
+   ],
+   "sudokn": []
+  }
+ },
+ "releases": {
+  "biobricks-aopwiki": {
+   "kgf_version": "v0.0.4",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-03-18T17:29:20.631+00:00",
+   "triples": 184333,
+   "kgf_namespaces": [
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 1149
+    },
+    {
+     "prefix": "uniprotkb",
+     "namespace": "http://purl.uniprot.org/uniprot/",
+     "distinct_iris": 526
+    },
+    {
+     "prefix": "mesh",
+     "namespace": "http://id.nlm.nih.gov/mesh/",
+     "distinct_iris": 68
+    },
+    {
+     "prefix": "sio",
+     "namespace": "http://semanticscience.org/resource/",
+     "distinct_iris": 13
+    },
+    {
+     "prefix": "aopo",
+     "namespace": "http://aopkb.org/aop_ontology#",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "void",
+     "namespace": "http://rdfs.org/ns/void#",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "biobricks-ice": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-03-30T19:15:32.854+00:00",
+   "triples": 27386547,
+   "kgf_namespaces": [
+    {
+     "prefix": "ice-data",
+     "namespace": "http://example.com/ice/",
+     "distinct_iris": 3431071
+    },
+    {
+     "prefix": "comptox",
+     "namespace": "https://comptox.epa.gov/dashboard/chemical/details/",
+     "distinct_iris": 538131
+    },
+    {
+     "prefix": "bao",
+     "namespace": "http://www.bioassayontology.org/bao#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "biobricks-mesh": {
+   "kgf_version": "v0.0.4",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-04-03T16:03:25.972+00:00",
+   "triples": 18194666,
+   "kgf_namespaces": [
+    {
+     "prefix": "mesh",
+     "namespace": "http://id.nlm.nih.gov/mesh/",
+     "distinct_iris": 2437743
+    },
+    {
+     "prefix": "meshv",
+     "namespace": "http://id.nlm.nih.gov/mesh/vocab#",
+     "distinct_iris": 67
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "sd",
+     "namespace": "http://www.w3.org/ns/sparql-service-description#",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "void",
+     "namespace": "http://rdfs.org/ns/void#",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "biobricks-pubchem-annotations": {
+   "kgf_version": "v0.0.2",
+   "federation_version": "v0.0.2",
+   "federation_last_updated": "2026-03-16T17:10:17.628+00:00",
+   "triples": 87425612,
+   "kgf_namespaces": [
+    {
+     "prefix": "pubchem-annotation",
+     "namespace": "http://rdf.ncbi.nlm.nih.gov/pubchem/annotation/",
+     "distinct_iris": 21436186
+    },
+    {
+     "prefix": "pubchem-substance",
+     "namespace": "http://rdf.ncbi.nlm.nih.gov/pubchem/substance/",
+     "distinct_iris": 7768046
+    },
+    {
+     "prefix": "pubchem-compound",
+     "namespace": "http://rdf.ncbi.nlm.nih.gov/pubchem/compound/",
+     "distinct_iris": 6591894
+    },
+    {
+     "prefix": "oa",
+     "namespace": "http://www.w3.org/ns/oa#",
+     "distinct_iris": 3
+    }
+   ]
+  },
+  "biobricks-tox21": {
+   "kgf_version": "v0.0.2",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-05-07T15:04:26.331+00:00",
+   "triples": 26939,
+   "kgf_namespaces": [
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "biobricks-toxcast": {
+   "kgf_version": "v0.0.2",
+   "federation_version": "v0.0.2",
+   "federation_last_updated": "2026-03-18T15:36:10.940+00:00",
+   "triples": 30246162,
+   "kgf_namespaces": [
+    {
+     "prefix": "toxcast-data",
+     "namespace": "http://example.com/toxcast/",
+     "distinct_iris": 6697562
+    },
+    {
+     "prefix": "comptox",
+     "namespace": "https://comptox.epa.gov/dashboard/",
+     "distinct_iris": 11747
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "biohealth": {
+   "kgf_version": "v0.0.4",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-03-16T01:45:58.314+00:00",
+   "triples": 110866002,
+   "kgf_namespaces": [
+    {
+     "prefix": "biohealth-rel",
+     "namespace": "https://biohealthkg.proto-okn.net/kg/relationship/",
+     "distinct_iris": 18352179
+    },
+    {
+     "prefix": "biohealth-node",
+     "namespace": "https://biohealthkg.proto-okn.net/kg/node/",
+     "distinct_iris": 250976
+    },
+    {
+     "prefix": "biohealth-semtype",
+     "namespace": "https://biohealthkg.proto-okn.net/kg/semtype/",
+     "distinct_iris": 1007
+    },
+    {
+     "prefix": "biohealth",
+     "namespace": "https://biohealthkg.proto-okn.net/kg/schema/",
+     "distinct_iris": 47
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "biomarkerkg": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-10-09T14:03:28.536+00:00",
+   "triples": 1215057,
+   "kgf_namespaces": [
+    {
+     "prefix": "biomarker",
+     "namespace": "https://biomarkerkb.org/biomarker/",
+     "distinct_iris": 202942
+    },
+    {
+     "prefix": "dbsnp",
+     "namespace": "https://www.ncbi.nlm.nih.gov/snp/",
+     "distinct_iris": 147386
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 1769
+    },
+    {
+     "prefix": "uniprotkb",
+     "namespace": "http://purl.uniprot.org/uniprot/",
+     "distinct_iris": 245
+    }
+   ]
+  },
+  "climatemodelskg": {
+   "kgf_version": "v0.0.16",
+   "federation_version": "v0.0.16",
+   "federation_last_updated": "2026-07-28T18:39:34.788+00:00",
+   "triples": 4118610,
+   "kgf_namespaces": [
+    {
+     "prefix": "climatepub4-id",
+     "namespace": "https://climatepub4kg.github.io/id/",
+     "distinct_iris": 362341
+    },
+    {
+     "prefix": "climatepub4",
+     "namespace": "https://climatepub4kg.github.io/ontology#",
+     "distinct_iris": 174
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "bibo",
+     "namespace": "http://purl.org/ontology/bibo/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "digcfdekg": {
+   "kgf_version": "v0.0.1",
+   "federation_version": "v0.0.1",
+   "federation_last_updated": "2026-06-21T16:55:33.595+00:00",
+   "triples": 330535806,
+   "kgf_namespaces": [
+    {
+     "prefix": "digcfdekg-rel",
+     "namespace": "https://purl.org/okn/frink/kg/digcfdekg/relationship/",
+     "distinct_iris": 29999697
+    },
+    {
+     "prefix": "digcfdekg-node",
+     "namespace": "https://purl.org/okn/frink/kg/digcfdekg/node/",
+     "distinct_iris": 284210
+    },
+    {
+     "prefix": "ncbigene",
+     "namespace": "http://www.ncbi.nlm.nih.gov/gene/",
+     "distinct_iris": 41373
+    },
+    {
+     "prefix": "ordo",
+     "namespace": "http://www.orpha.net/ORDO/",
+     "distinct_iris": 2313
+    },
+    {
+     "prefix": "EFO",
+     "namespace": "http://www.ebi.ac.uk/efo/EFO_",
+     "distinct_iris": 1687
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 436
+    },
+    {
+     "prefix": "digcfdekg",
+     "namespace": "https://purl.org/okn/frink/kg/digcfdekg/schema/",
+     "distinct_iris": 31
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "dreamkg": {
+   "kgf_version": "v0.0.5",
+   "federation_version": "v0.0.5",
+   "federation_last_updated": "2026-05-13T17:06:32.947+00:00",
+   "triples": 94780,
+   "kgf_namespaces": [
+    {
+     "prefix": "dreamkg",
+     "namespace": "https://purl.org/okn/frink/kg/dreamkg/",
+     "distinct_iris": 28840
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 235
+    },
+    {
+     "prefix": "schema",
+     "namespace": "http://schema.org/",
+     "distinct_iris": 56
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 6
+    }
+   ]
+  },
+  "fiokg": {
+   "kgf_version": "v0.0.11",
+   "federation_version": "v0.0.11",
+   "federation_last_updated": "2026-03-18T16:38:50.584+00:00",
+   "triples": 294890110,
+   "kgf_namespaces": [
+    {
+     "prefix": "fio-epa-data",
+     "namespace": "http://w3id.org/fio/v1/epa-frs-data#",
+     "distinct_iris": 17658066
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 684477
+    },
+    {
+     "prefix": "datacommons",
+     "namespace": "https://datacommons.org/browser/",
+     "distinct_iris": 32181
+    },
+    {
+     "prefix": "fio-naics",
+     "namespace": "http://w3id.org/fio/v1/naics#",
+     "distinct_iris": 4342
+    },
+    {
+     "prefix": "fio-epa",
+     "namespace": "http://w3id.org/fio/v1/epa-frs#",
+     "distinct_iris": 269
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 80
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 38
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 23
+    },
+    {
+     "prefix": "sawgraph-wqp",
+     "namespace": "http://w3id.org/sawgraph/v1/us-wqp#",
+     "distinct_iris": 32
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 16
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "fio",
+     "namespace": "http://w3id.org/fio/v1/fio#",
+     "distinct_iris": 13
+    },
+    {
+     "prefix": "contaminoso",
+     "namespace": "http://w3id.org/coso/v1/contaminoso#",
+     "distinct_iris": 17
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "prov",
+     "namespace": "http://www.w3.org/ns/prov#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "orcid",
+     "namespace": "https://orcid.org/",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "schema",
+     "namespace": "http://schema.org/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "spatial-full",
+     "namespace": "http://purl.org/spatialai/spatial/spatial-full#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "dc",
+     "namespace": "http://purl.org/dc/elements/1.1/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "protonsys",
+     "namespace": "http://proton.semanticweb.org/protonsys#",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "qudt",
+     "namespace": "http://qudt.org/schema/qudt/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "sosa",
+     "namespace": "http://www.w3.org/ns/sosa/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "gene-expression-atlas-okn": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-03-18T16:07:41.993+00:00",
+   "triples": 66623837,
+   "kgf_namespaces": [
+    {
+     "prefix": "wobd",
+     "namespace": "http://purl.org/okn/wobd/",
+     "distinct_iris": 9137992
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 6252
+    },
+    {
+     "prefix": "EFO",
+     "namespace": "http://www.ebi.ac.uk/efo/EFO_",
+     "distinct_iris": 599
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 29
+    }
+   ]
+  },
+  "geoconnex": {
+   "kgf_version": "v0.0.4",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-04-02T00:58:17.214+00:00",
+   "triples": 424331377,
+   "kgf_namespaces": [
+    {
+     "prefix": "geoconnex-nqhash",
+     "namespace": "https://docs.geoconnex.us/nqhash/",
+     "distinct_iris": 35542336
+    },
+    {
+     "prefix": "iow-nqhash",
+     "namespace": "https://iow.io/nqhash/",
+     "distinct_iris": 32096754
+    },
+    {
+     "prefix": "geoconnex",
+     "namespace": "https://geoconnex.us/",
+     "distinct_iris": 4179518
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 56
+    },
+    {
+     "prefix": "sf",
+     "namespace": "http://www.opengis.net/ont/sf#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "hyf",
+     "namespace": "https://www.opengis.net/def/schema/hy_features/hyf/",
+     "distinct_iris": 17
+    },
+    {
+     "prefix": "gnis",
+     "namespace": "http://gnis-ld.org/lod/gnis/ontology/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "hyf2",
+     "namespace": "https://www.opengis.net/def/appschema/hy_features/hyf/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "ogc-crs",
+     "namespace": "http://www.opengis.net/def/crs/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "hydrologykg": {
+   "kgf_version": "v0.0.9",
+   "federation_version": "v0.0.9",
+   "federation_last_updated": "2026-03-16T17:57:36.708+00:00",
+   "triples": 521561008,
+   "kgf_namespaces": [
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 7407813
+    },
+    {
+     "prefix": "nhdplusv2-comid",
+     "namespace": "https://geoconnex.us/nhdplusv2/comid/",
+     "distinct_iris": 1883974
+    },
+    {
+     "prefix": "isgs-data",
+     "namespace": "http://sawgraph.spatialai.org/v1/il-isgs-data#",
+     "distinct_iris": 1401080
+    },
+    {
+     "prefix": "mgs-data",
+     "namespace": "http://sawgraph.spatialai.org/v1/me-mgs-data#",
+     "distinct_iris": 534081
+    },
+    {
+     "prefix": "datacommons",
+     "namespace": "https://datacommons.org/browser/",
+     "distinct_iris": 35535
+    },
+    {
+     "prefix": "efive",
+     "namespace": "http://www.semanticweb.org/efive/",
+     "distinct_iris": 130
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 83
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 38
+    },
+    {
+     "prefix": "sawgraph-sdwis-h",
+     "namespace": "http://sawgraph.spatialai.org/v1/us-sdwis#",
+     "distinct_iris": 37
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 23
+    },
+    {
+     "prefix": "hyf",
+     "namespace": "https://www.opengis.net/def/schema/hy_features/hyf/",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "qudt",
+     "namespace": "http://qudt.org/schema/qudt/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "stad",
+     "namespace": "http://purl.org/spatialai/stad/v2/core/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "swrl",
+     "namespace": "http://www.w3.org/2003/11/swrl#",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "isgs",
+     "namespace": "http://sawgraph.spatialai.org/v1/il-isgs#",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "mgs",
+     "namespace": "http://sawgraph.spatialai.org/v1/me-mgs#",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "nhdplusv2",
+     "namespace": "http://nhdplusv2.spatialai.org/v1/nhdplusv2#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "stad-mls",
+     "namespace": "http://purl.org/spatialai/stad/v2/mls/",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "hyfo",
+     "namespace": "http://hyfo.spatialai.org/v1/hyfo#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "medical-device-kg": {
+   "kgf_version": "v0.0.5",
+   "federation_version": "v0.0.4",
+   "federation_last_updated": "2026-09-09T00:26:46.368+00:00",
+   "triples": 1285482635,
+   "kgf_namespaces": [
+    {
+     "prefix": "mdkg-id",
+     "namespace": "https://bmedesign.org/medical-device-kg/id/",
+     "distinct_iris": 39997685
+    },
+    {
+     "prefix": "mdkg",
+     "namespace": "https://bmedesign.org/medical-device-kg/ns/",
+     "distinct_iris": 375
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "sudokn",
+     "namespace": "http://asu.edu/semantics/SUDOKN/",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "nasa-gesdisc-kg": {
+   "kgf_version": "v0.0.7",
+   "federation_version": "v0.0.7",
+   "federation_last_updated": "2026-06-26T20:31:57.549+00:00",
+   "triples": 30013241,
+   "kgf_namespaces": [
+    {
+     "prefix": "nasa-gesdisc-rel",
+     "namespace": "https://purl.org/okn/frink/kg/nasa-gesdisc/relationship/",
+     "distinct_iris": 3173783
+    },
+    {
+     "prefix": "nasa-gesdisc-node",
+     "namespace": "https://purl.org/okn/frink/kg/nasa-gesdisc/node/",
+     "distinct_iris": 1409253
+    },
+    {
+     "prefix": "nasa-gesdisc-schema",
+     "namespace": "https://purl.org/okn/frink/kg/nasa-gesdisc/schema/",
+     "distinct_iris": 35
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "nde": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-03-16T17:01:50.186+00:00",
+   "triples": 5980642,
+   "kgf_namespaces": [
+    {
+     "prefix": "wobd-okn",
+     "namespace": "https://okn.wobd.org/",
+     "distinct_iris": 582916
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 4613
+    },
+    {
+     "prefix": "uniprot-taxonomy",
+     "namespace": "https://www.uniprot.org/taxonomy/",
+     "distinct_iris": 3941
+    },
+    {
+     "prefix": "ror",
+     "namespace": "https://ror.org/",
+     "distinct_iris": 36
+    },
+    {
+     "prefix": "schema",
+     "namespace": "http://schema.org/",
+     "distinct_iris": 39
+    },
+    {
+     "prefix": "orcid",
+     "namespace": "https://orcid.org/",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "nestkg": {
+   "kgf_version": "v0.0.1",
+   "federation_version": "v0.0.1",
+   "federation_last_updated": "2026-08-11T20:56:10.264+00:00",
+   "triples": 1318130,
+   "kgf_namespaces": [
+    {
+     "prefix": "nest",
+     "namespace": "https://www.ndexbio.org/identifiers/",
+     "distinct_iris": 211053
+    },
+    {
+     "prefix": "uniprotkb",
+     "namespace": "http://purl.uniprot.org/uniprot/",
+     "distinct_iris": 16767
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 18
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 16
+    },
+    {
+     "prefix": "ndexv",
+     "namespace": "https://www.ndexbio.org/vocab/",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "nestv",
+     "namespace": "https://www.ndexbio.org/vocab/nest/",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "prov",
+     "namespace": "http://www.w3.org/ns/prov#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "sio",
+     "namespace": "http://semanticscience.org/resource/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "void",
+     "namespace": "http://rdfs.org/ns/void#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "nikg": {
+   "kgf_version": "v0.0.7",
+   "federation_version": "v0.0.6",
+   "federation_last_updated": "2026-03-16T00:38:01.139+00:00",
+   "triples": 1338339,
+   "kgf_namespaces": [
+    {
+     "prefix": "phila",
+     "namespace": "https://metadata.phila.gov/",
+     "distinct_iris": 166632
+    },
+    {
+     "prefix": "wd",
+     "namespace": "http://www.wikidata.org/entity/",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "oard-kg": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-06-05T13:58:34.004+00:00",
+   "triples": 58394394,
+   "kgf_namespaces": [
+    {
+     "prefix": "cohd",
+     "namespace": "https://rare.cohd.io/",
+     "distinct_iris": 10117759
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 8794
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 25
+    }
+   ]
+  },
+  "pankgraph": {
+   "kgf_version": "v0.0.1",
+   "federation_version": "v0.0.1",
+   "federation_last_updated": "2026-03-23T20:23:00.696+00:00",
+   "triples": 27115636,
+   "kgf_namespaces": [
+    {
+     "prefix": "pankgraph-rel",
+     "namespace": "https://purl.org/okn/frink/kg/pankgraph/relationship/",
+     "distinct_iris": 1438419
+    },
+    {
+     "prefix": "pankgraph-node",
+     "namespace": "https://purl.org/okn/frink/kg/pankgraph/node/",
+     "distinct_iris": 18970
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 17462
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "pankgraph",
+     "namespace": "https://purl.org/okn/frink/kg/pankgraph/schema/",
+     "distinct_iris": 87
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "prokn": {
+   "kgf_version": "v0.0.6",
+   "federation_version": "v0.0.6",
+   "federation_last_updated": "2026-09-09T15:55:21.173+00:00",
+   "triples": 99302327,
+   "kgf_namespaces": [
+    {
+     "prefix": "prokn",
+     "namespace": "https://research.bioinformatics.udel.edu/ProKN/rdf/",
+     "distinct_iris": 13211373
+    },
+    {
+     "prefix": "uniprotkb",
+     "namespace": "http://purl.uniprot.org/uniprot/",
+     "distinct_iris": 213501
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 58901
+    },
+    {
+     "prefix": "EFO",
+     "namespace": "http://www.ebi.ac.uk/efo/EFO_",
+     "distinct_iris": 1287
+    },
+    {
+     "prefix": "meshv",
+     "namespace": "https://id.nlm.nih.gov/mesh/",
+     "distinct_iris": 21
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "uniprot-core",
+     "namespace": "http://purl.uniprot.org/core/",
+     "distinct_iris": 29
+    },
+    {
+     "prefix": "biolink-model",
+     "namespace": "https://biolink.github.io/biolink-model/",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "sio",
+     "namespace": "http://semanticscience.org/resource/",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "schema",
+     "namespace": "http://schema.org/",
+     "distinct_iris": 16
+    },
+    {
+     "prefix": "bao",
+     "namespace": "http://www.bioassayontology.org/bao#",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "prov",
+     "namespace": "http://www.w3.org/ns/prov#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "reproduceme",
+     "namespace": "https://w3id.org/reproduceme#",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "allotrope-result",
+     "namespace": "http://purl.allotrope.org/ontologies/result#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "cito",
+     "namespace": "http://purl.org/spar/cito/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "sct",
+     "namespace": "http://snomed.info/id/",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "rdkg": {
+   "kgf_version": "v0.0.1",
+   "federation_version": "v0.0.1",
+   "federation_last_updated": "2026-05-04T19:19:45.042+00:00",
+   "triples": 1332747,
+   "kgf_namespaces": [
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 33884
+    },
+    {
+     "prefix": "rdaccelerate",
+     "namespace": "https://rdaccelerate.org/resource/",
+     "distinct_iris": 27118
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 28
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 3
+    }
+   ]
+  },
+  "ruralkg": {
+   "kgf_version": "v0.2.10",
+   "federation_version": "v0.2.10",
+   "federation_last_updated": "2026-09-03T22:57:32.814+00:00",
+   "triples": 885098,
+   "kgf_namespaces": [
+    {
+     "prefix": "ruralkg",
+     "namespace": "http://sail.ua.edu/ruralkg/",
+     "distinct_iris": 43001
+    },
+    {
+     "prefix": "ruralkg-var",
+     "namespace": "http://sail.ua.edu/ruralkg/variable/",
+     "distinct_iris": 30226
+    },
+    {
+     "prefix": "gnis-feature",
+     "namespace": "http://gnis-ld.org/lod/gnis/feature/",
+     "distinct_iris": 30971
+    },
+    {
+     "prefix": "ruralkg-treatment",
+     "namespace": "http://sail.ua.edu/ruralkg/treatment/",
+     "distinct_iris": 9242
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 3309
+    },
+    {
+     "prefix": "ruralkg-settlement",
+     "namespace": "http://sail.ua.edu/ruralkg/settlementtype/",
+     "distinct_iris": 3255
+    },
+    {
+     "prefix": "ruralkg-sa",
+     "namespace": "http://sail.ua.edu/ruralkg/substanceabuse/",
+     "distinct_iris": 100
+    },
+    {
+     "prefix": "ruralkg-justice",
+     "namespace": "http://sail.ua.edu/ruralkg/justice/",
+     "distinct_iris": 71
+    },
+    {
+     "prefix": "jxdm",
+     "namespace": "http://release.niem.gov/niem/domains/jxdm/7.2/#",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "nibrs",
+     "namespace": "http://fbi.gov/cjis/nibrs/2023.0/",
+     "distinct_iris": 12
+    },
+    {
+     "prefix": "wd",
+     "namespace": "http://www.wikidata.org/entity/",
+     "distinct_iris": 23
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "niem-core",
+     "namespace": "http://release.niem.gov/niem/niem-core/5.0/#",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "ruralkg-prop",
+     "namespace": "http://sail.ua.edu/ruralkg/property/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "sawgraph": {
+   "kgf_version": "v0.0.16",
+   "federation_version": "v0.0.16",
+   "federation_last_updated": "2026-08-28T20:27:40.089+00:00",
+   "triples": 161265076,
+   "kgf_namespaces": [
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 7404211
+    },
+    {
+     "prefix": "sawgraph-wqp",
+     "namespace": "http://w3id.org/sawgraph/v1/us-wqp#",
+     "distinct_iris": 985
+    },
+    {
+     "prefix": "sawgraph-me",
+     "namespace": "http://w3id.org/sawgraph/v1/me-egad#",
+     "distinct_iris": 544
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 429
+    },
+    {
+     "prefix": "dsstox",
+     "namespace": "http://w3id.org/DSSTox/v1/",
+     "distinct_iris": 150
+    },
+    {
+     "prefix": "contaminoso",
+     "namespace": "http://w3id.org/coso/v1/contaminoso#",
+     "distinct_iris": 100
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 79
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 38
+    },
+    {
+     "prefix": "qudt",
+     "namespace": "http://qudt.org/vocab/unit/",
+     "distinct_iris": 21
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "sosa",
+     "namespace": "http://www.w3.org/ns/sosa/",
+     "distinct_iris": 13
+    },
+    {
+     "prefix": "stad",
+     "namespace": "http://purl.org/spatialai/stad/v2/core/",
+     "distinct_iris": 13
+    },
+    {
+     "prefix": "time",
+     "namespace": "http://www.w3.org/2006/time#",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "oboInOwl",
+     "namespace": "http://www.geneontology.org/formats/oboInOwl#",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "orcid",
+     "namespace": "https://orcid.org/",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "prov",
+     "namespace": "http://www.w3.org/ns/prov#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "vaem",
+     "namespace": "http://www.linkedmodel.org/schema/vaem#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "PMID",
+     "namespace": "http://www.ncbi.nlm.nih.gov/pubmed/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "dc",
+     "namespace": "http://purl.org/dc/elements/1.1/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "vann",
+     "namespace": "http://purl.org/vocab/vann/",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "scales": {
+   "kgf_version": "v0.0.25",
+   "federation_version": "v0.0.25",
+   "federation_last_updated": "2026-09-04T23:03:58.418+00:00",
+   "triples": 1084783977,
+   "kgf_namespaces": [
+    {
+     "prefix": "scales",
+     "namespace": "http://schemas.scales-okn.org/rdf/scales#",
+     "distinct_iris": 174395057
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 2957
+    },
+    {
+     "prefix": "sudokn",
+     "namespace": "http://asu.edu/semantics/SUDOKN/",
+     "distinct_iris": 100
+    },
+    {
+     "prefix": "jxdm",
+     "namespace": "http://release.niem.gov/niem/domains/jxdm/7.2/#",
+     "distinct_iris": 52
+    },
+    {
+     "prefix": "ruralkg-provider",
+     "namespace": "http://sail.ua.edu/ruralkg/treatmentprovider/",
+     "distinct_iris": 30
+    },
+    {
+     "prefix": "niem-core",
+     "namespace": "http://release.niem.gov/niem/niem-core/5.0/#",
+     "distinct_iris": 35
+    },
+    {
+     "prefix": "nibrs",
+     "namespace": "http://fbi.gov/cjis/nibrs/2023.0/",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "occs",
+     "namespace": "http://release.niem.gov/niem/codes/occs/5.0/#",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 2
+    }
+   ]
+  },
+  "securechainkg": {
+   "kgf_version": "v0.0.11",
+   "federation_version": "v0.0.11",
+   "federation_last_updated": "2026-03-23T20:04:56.930+00:00",
+   "triples": 75238886,
+   "kgf_namespaces": [
+    {
+     "prefix": "pypi",
+     "namespace": "https://pypi.org/project/",
+     "distinct_iris": 7575194
+    },
+    {
+     "prefix": "crates",
+     "namespace": "https://crates.io/crates/",
+     "distinct_iris": 1692435
+    },
+    {
+     "prefix": "sudokn",
+     "namespace": "http://asu.edu/semantics/SUDOKN/",
+     "distinct_iris": 334205
+    },
+    {
+     "prefix": "nvd",
+     "namespace": "https://nvd.nist.gov/vuln/detail/",
+     "distinct_iris": 312388
+    },
+    {
+     "prefix": "cwe",
+     "namespace": "https://cwe.mitre.org/data/definitions/",
+     "distinct_iris": 741
+    },
+    {
+     "prefix": "spdx-license",
+     "namespace": "https://spdx.org/licenses/",
+     "distinct_iris": 294
+    },
+    {
+     "prefix": "secure-chain",
+     "namespace": "https://w3id.org/secure-chain/",
+     "distinct_iris": 17
+    },
+    {
+     "prefix": "schema",
+     "namespace": "http://schema.org/",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "iof-core",
+     "namespace": "https://spec.industrialontologies.org/ontology/core/Core/",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "climatepub4",
+     "namespace": "https://climatepub4kg.github.io/ontology#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "sockg": {
+   "kgf_version": "v0.0.10",
+   "federation_version": "v0.0.10",
+   "federation_last_updated": "2026-03-16T17:09:55.397+00:00",
+   "triples": 27142983,
+   "kgf_namespaces": [
+    {
+     "prefix": "sockg-ind",
+     "namespace": "https://idir.uta.edu/sockg-ontology/individuals/",
+     "distinct_iris": 7116099
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 1120
+    },
+    {
+     "prefix": "sockg",
+     "namespace": "https://idir.uta.edu/sockg-ontology#",
+     "distinct_iris": 155
+    },
+    {
+     "prefix": "qudt",
+     "namespace": "http://qudt.org/vocab/unit/",
+     "distinct_iris": 36
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "spatial-full",
+     "namespace": "http://purl.org/spatialai/spatial/spatial-full#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 15
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 9
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "bibo",
+     "namespace": "http://purl.org/ontology/bibo/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "nalt",
+     "namespace": "https://lod.nal.usda.gov/nalt/",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "spatialkg": {
+   "kgf_version": "v0.0.6",
+   "federation_version": "v0.0.6",
+   "federation_last_updated": "2026-08-10T18:04:25.686+00:00",
+   "triples": 437177601,
+   "kgf_namespaces": [
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 16693513
+    },
+    {
+     "prefix": "datacommons",
+     "namespace": "https://datacommons.org/browser/",
+     "distinct_iris": 38653
+    },
+    {
+     "prefix": "saw-geo",
+     "namespace": "http://sawgraph.spatialai.org/v1/saw_geo#",
+     "distinct_iris": 35458
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 79
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 37
+    },
+    {
+     "prefix": "kwg-ont",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/ontology/",
+     "distinct_iris": 21
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 19
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 8
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "orcid",
+     "namespace": "https://orcid.org/",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "dc",
+     "namespace": "http://purl.org/dc/elements/1.1/",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "prov",
+     "namespace": "http://www.w3.org/ns/prov#",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "spatial-full",
+     "namespace": "http://purl.org/spatialai/spatial/spatial-full#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "spoke-genelab": {
+   "kgf_version": "v0.0.2",
+   "federation_version": "v0.0.2",
+   "federation_last_updated": "2026-03-13T18:36:44.259+00:00",
+   "triples": 552036759,
+   "kgf_namespaces": [
+    {
+     "prefix": "spoke-genelab-rel",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-genelab/relationship/",
+     "distinct_iris": 50235722
+    },
+    {
+     "prefix": "ncbigene",
+     "namespace": "http://www.ncbi.nlm.nih.gov/gene/",
+     "distinct_iris": 139719
+    },
+    {
+     "prefix": "spoke-genelab-node",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-genelab/node/",
+     "distinct_iris": 13455
+    },
+    {
+     "prefix": "spoke-genelab",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-genelab/schema/",
+     "distinct_iris": 8084
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 59
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  },
+  "spoke-okn": {
+   "kgf_version": "v0.0.6",
+   "federation_version": "v0.0.6",
+   "federation_last_updated": "2026-03-16T02:27:00.564+00:00",
+   "triples": 42860270,
+   "kgf_namespaces": [
+    {
+     "prefix": "spoke-okn-rel",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-okn/relationship/",
+     "distinct_iris": 4307034
+    },
+    {
+     "prefix": "spoke-okn-organism",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-okn/organism/",
+     "distinct_iris": 321442
+    },
+    {
+     "prefix": "spoke-okn-location",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-okn/location/",
+     "distinct_iris": 113881
+    },
+    {
+     "prefix": "ncbigene",
+     "namespace": "http://www.ncbi.nlm.nih.gov/gene/",
+     "distinct_iris": 16346
+    },
+    {
+     "prefix": "spoke-okn-sdoh",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-okn/sdoh/",
+     "distinct_iris": 1426
+    },
+    {
+     "prefix": "pubchem-inchikey",
+     "namespace": "http://rdf.ncbi.nlm.nih.gov/pubchem/inchikey/",
+     "distinct_iris": 762
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 1117
+    },
+    {
+     "prefix": "spoke-okn",
+     "namespace": "https://purl.org/okn/frink/kg/spoke-okn/schema/",
+     "distinct_iris": 118
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "wd",
+     "namespace": "http://www.wikidata.org/entity/",
+     "distinct_iris": 3
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 6
+    }
+   ]
+  },
+  "sudokn": {
+   "kgf_version": "v0.0.10",
+   "federation_version": "v0.0.10",
+   "federation_last_updated": "2026-05-08T03:24:17.032+00:00",
+   "triples": 8733981,
+   "kgf_namespaces": [
+    {
+     "prefix": "sudokn",
+     "namespace": "http://asu.edu/semantics/SUDOKN/",
+     "distinct_iris": 2821817
+    },
+    {
+     "prefix": "iof-core",
+     "namespace": "https://spec.industrialontologies.org/ontology/core/Core/",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "iof-sc",
+     "namespace": "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "iof-av",
+     "namespace": "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 2
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 4
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 7
+    }
+   ]
+  },
+  "ubergraph": {
+   "kgf_version": "v0.0.2",
+   "federation_version": "v0.0.2",
+   "federation_last_updated": "2026-05-01T03:45:16.066+00:00",
+   "triples": 600183608,
+   "kgf_namespaces": [
+    {
+     "prefix": "obo",
+     "namespace": "http://purl.obolibrary.org/obo/",
+     "distinct_iris": 3791116
+    },
+    {
+     "prefix": "bican",
+     "namespace": "https://purl.brain-bican.org/taxonomy/",
+     "distinct_iris": 6939
+    },
+    {
+     "prefix": "ncbigene",
+     "namespace": "http://www.ncbi.nlm.nih.gov/gene/",
+     "distinct_iris": 6210
+    },
+    {
+     "prefix": "EFO",
+     "namespace": "http://www.ebi.ac.uk/efo/EFO_",
+     "distinct_iris": 2408
+    },
+    {
+     "prefix": "biolink",
+     "namespace": "https://w3id.org/biolink/vocab/",
+     "distinct_iris": 1242
+    },
+    {
+     "prefix": "orcid",
+     "namespace": "https://orcid.org/",
+     "distinct_iris": 599
+    },
+    {
+     "prefix": "wd",
+     "namespace": "http://www.wikidata.org/entity/",
+     "distinct_iris": 728
+    },
+    {
+     "prefix": "jcvi-nsf2",
+     "namespace": "http://www.jcvi.org/framework/nsf2_full_mtg#",
+     "distinct_iris": 104
+    },
+    {
+     "prefix": "oboInOwl",
+     "namespace": "http://www.geneontology.org/formats/oboInOwl#",
+     "distinct_iris": 96
+    },
+    {
+     "prefix": "dct",
+     "namespace": "http://purl.org/dc/terms/",
+     "distinct_iris": 26
+    },
+    {
+     "prefix": "owl",
+     "namespace": "http://www.w3.org/2002/07/owl#",
+     "distinct_iris": 54
+    },
+    {
+     "prefix": "bican-ccn",
+     "namespace": "https://purl.brain-bican.org/taxonomy/CCN20230722#",
+     "distinct_iris": 35
+    },
+    {
+     "prefix": "linkml",
+     "namespace": "https://w3id.org/linkml/",
+     "distinct_iris": 99
+    },
+    {
+     "prefix": "sio",
+     "namespace": "http://semanticscience.org/resource/",
+     "distinct_iris": 13
+    },
+    {
+     "prefix": "dc",
+     "namespace": "http://purl.org/dc/elements/1.1/",
+     "distinct_iris": 18
+    },
+    {
+     "prefix": "rdfs",
+     "namespace": "http://www.w3.org/2000/01/rdf-schema#",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "skos",
+     "namespace": "http://www.w3.org/2004/02/skos/core#",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "xsd",
+     "namespace": "http://www.w3.org/2001/XMLSchema#",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "PMID",
+     "namespace": "http://www.ncbi.nlm.nih.gov/pubmed/",
+     "distinct_iris": 14
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 10
+    },
+    {
+     "prefix": "mesh",
+     "namespace": "http://id.nlm.nih.gov/mesh/",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "foaf",
+     "namespace": "http://xmlns.com/foaf/0.1/",
+     "distinct_iris": 7
+    },
+    {
+     "prefix": "pav",
+     "namespace": "http://purl.org/pav/",
+     "distinct_iris": 6
+    },
+    {
+     "prefix": "ubergraph-axioms",
+     "namespace": "http://translator.renci.org/ubergraph-axioms.ofn#",
+     "distinct_iris": 5
+    },
+    {
+     "prefix": "chemrof",
+     "namespace": "https://w3id.org/chemrof/",
+     "distinct_iris": 8
+    }
+   ]
+  },
+  "ufokn": {
+   "kgf_version": "v0.0.3",
+   "federation_version": "v0.0.3",
+   "federation_last_updated": "2026-03-19T02:52:03.426+00:00",
+   "triples": 294466999,
+   "kgf_namespaces": [
+    {
+     "prefix": "ufokn",
+     "namespace": "https://ufokn.org/id/",
+     "distinct_iris": 5886271
+    },
+    {
+     "prefix": "schema",
+     "namespace": "https://schema.org/",
+     "distinct_iris": 21
+    },
+    {
+     "prefix": "kwg-ont-https",
+     "namespace": "https://stko-kwg.geog.ucsb.edu/lod/ontology#",
+     "distinct_iris": 1
+    }
+   ]
+  },
+  "wikidata": {
+   "kgf_version": null,
+   "federation_version": null,
+   "federation_last_updated": null,
+   "triples": null,
+   "kgf_namespaces": []
+  },
+  "wildlifekn": {
+   "kgf_version": "v0.0.7",
+   "federation_version": "v0.0.7",
+   "federation_last_updated": "2026-09-28T18:32:18.855+00:00",
+   "triples": 9424687,
+   "kgf_namespaces": [
+    {
+     "prefix": "wildlifekn",
+     "namespace": "https://wildlife.proto-okn.net/kg/",
+     "distinct_iris": 6267
+    },
+    {
+     "prefix": "inaturalist",
+     "namespace": "https://www.inaturalist.org/observations/",
+     "distinct_iris": 4875
+    },
+    {
+     "prefix": "kwg",
+     "namespace": "http://stko-kwg.geog.ucsb.edu/lod/resource/",
+     "distinct_iris": 2644
+    },
+    {
+     "prefix": "geo",
+     "namespace": "http://www.opengis.net/ont/geosparql#",
+     "distinct_iris": 1
+    },
+    {
+     "prefix": "rdf",
+     "namespace": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+     "distinct_iris": 5
+    }
+   ]
+  }
+ }
+}

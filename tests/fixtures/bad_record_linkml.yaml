@@ -1,0 +1,11 @@
+id: states-bad-fixture
+title: "A record that must fail schema validation"
+problem_type: missing_join
+identifier_type: state identifier
+graphs:
+  - graph: geoconnex
+    namespace: to_be_confirmed
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: Fixture only.
+status: finished

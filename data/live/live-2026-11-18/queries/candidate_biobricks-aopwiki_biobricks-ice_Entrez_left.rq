@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://www.w3.org/2004/02/skos/core#exactMatch> ?v2 . FILTER(STRSTARTS(STR(?v2),'https://identifiers.org/ncbigene/')) } BIND(IRI(REPLACE(STR(?v2),'https://identifiers.org/ncbigene/','http://identifiers.org/ncbigene/')) AS ?k0) FILTER(STR(?k0) = "http://identifiers.org/ncbigene/10013") } LIMIT 1

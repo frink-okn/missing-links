@@ -1,0 +1,14 @@
+SELECT (COUNT(DISTINCT ?fips5) AS ?n) WHERE {
+  { SELECT DISTINCT ?county WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/wildlifekn> {
+        ?loc a <https://wildlife.proto-okn.net/kg/Location> ;
+             <http://www.w3.org/2000/01/rdf-schema#label> ?county . }
+      FILTER(STRENDS(STR(?county),'County')) } }
+  { SELECT DISTINCT ?county ?fips5 WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/spatialkg> {
+        ?reg a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_2> ;
+             <http://www.w3.org/2000/01/rdf-schema#label> ?rl . }
+      FILTER(CONTAINS(STR(?rl),' County, Florida'))
+      BIND(REPLACE(STR(?rl),'^.*?([^,]+ County), Florida.*$','$1') AS ?county)
+      BIND(SUBSTR(REPLACE(STR(?reg),'^.*administrativeRegion[.]USA[.]',''),1,5) AS ?fips5) } }
+}

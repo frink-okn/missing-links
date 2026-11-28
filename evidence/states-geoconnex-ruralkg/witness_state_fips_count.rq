@@ -1,0 +1,20 @@
+# GeoConnex x RuralKG on state FIPS: how many states are shared?
+# RESULT: HTTP 500 on 2026-11-28 (the endpoint tried to allocate 238 GB; see
+# live_log.jsonl). It drives from GeoConnex's large side. Superseded by
+# witness_state_fips_count_v2.rq, which drives from RuralKG's 56 state IRIs.
+# GeoConnex side as in catalog L3 (extract the FIPS from the GNIS state
+# object); rebuild the KWG state IRI; probe RuralKG's containedInPlace
+# objects with it. RuralKG's KWG IRIs have no rdf:type
+# (ruralkg_kwg_types.rq, 2026-11-28), so the probe matches the IRI itself.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/witness_state_fips_count.rq
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  { SELECT DISTINCT ?fips WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/geoconnex> {
+        ?x <http://gnis-ld.org/lod/gnis/ontology/state> ?st . }
+      BIND(REPLACE(STR(?st), '^.*/states/([0-9]{2}).*$', '$1') AS ?fips)
+      FILTER(REGEX(?fips, '^[0-9]{2}$')) } }
+  BIND(IRI(CONCAT('http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.', ?fips)) AS ?reg)
+  BIND(IRI(CONCAT("https://schema.org/", "containedInPlace")) AS ?p)
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?y ?p ?reg . }
+}

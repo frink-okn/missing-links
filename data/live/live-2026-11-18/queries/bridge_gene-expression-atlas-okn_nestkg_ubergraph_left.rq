@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?k0 a <https://w3id.org/biolink/vocab/Disease> . } FILTER(STR(?k0) = "http://www.ebi.ac.uk/efo/EFO_0000181") } LIMIT 1

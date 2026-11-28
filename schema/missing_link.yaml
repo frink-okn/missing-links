@@ -3,25 +3,38 @@
 # This file is the LinkML schema for one record in this repository.
 # One YAML file under records/ is one record. The schema is kept
 # small on purpose: a record must say what the problem is, which
-# graphs are involved, what each one uses, what is proposed, and
-# what evidence was checked.
+# graphs are involved, what each one uses, what is proposed, what
+# evidence was checked, and what the federation's crosswalk catalog
+# and computed connection map say about the pair.
 #
-# The validator in scripts/validate_records.py checks the same
-# shape. It does not need LinkML installed; it checks the fields,
-# the allowed values, and that the evidence field is not empty.
+# Two checkers use it:
+# - scripts/validate_records.py checks the same shape without LinkML
+#   installed, and then checks each record against the pinned
+#   evidence in data/ (graph names, namespaces, query paths, and the
+#   connection_map block, which it recomputes and compares).
+# - CI also runs linkml-validate with this schema on every record.
+#
+# The connection_map block is generated, never written by hand:
+#   python3 scripts/connection_map.py pair A B --scheme S --yaml
 
-id: missing-links
-name: missing-links
+id: https://w3id.org/frink-okn/missing-links
+name: missing_links
 title: Missing Links record schema
 description: One structured record of a federation connection problem.
 license: BSD-3-Clause
+version: 0.2.0
 prefixes:
   linkml: https://w3id.org/linkml/
+  missing_links: https://w3id.org/frink-okn/missing-links/
+default_prefix: missing_links
 default_range: string
+imports:
+  - linkml:types
 
 classes:
   MissingLinkRecord:
     description: One federation connection problem.
+    tree_root: true
     slots:
       - id
       - title
@@ -30,6 +43,7 @@ classes:
       - graphs
       - proposed_standard_namespace
       - evidence
+      - connection_map
       - failed_matches
       - status
       - reviewer
@@ -39,38 +53,27 @@ classes:
       id:
         required: true
         pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"
-        description: Short stable id, for example states-geoconnex-ruralkg.
+        description: Short stable id, equal to the file name, for example states-geoconnex-ruralkg.
       title:
         required: true
       problem_type:
         required: true
-        range: ProblemType
       identifier_type:
         required: true
-        description: The kind of identifier, for example state identifier.
       graphs:
         required: true
-        multivalued: true
-        minimum_cardinality: 2
         range: GraphRepresentation
+        minimum_cardinality: 2
+        inlined_as_list: true
       proposed_standard_namespace:
         required: true
-        description: The namespace proposed as the standard, or "to_be_confirmed" while the research is not done.
       evidence:
         required: true
-        range: Evidence
-      failed_matches:
-        multivalued: true
-        range: FailedMatch
+      connection_map:
+        required: true
+        minimum_cardinality: 1
       status:
         required: true
-        range: RecordStatus
-      reviewer:
-        description: Who reviewed it, once it has been reviewed.
-      created:
-        description: Date the record was drafted, YYYY-MM-DD.
-      notes:
-        description: Anything else a reviewer needs to know.
 
   GraphRepresentation:
     description: How one graph represents the identifier.
@@ -84,11 +87,6 @@ classes:
         required: true
       namespace:
         required: true
-        description: The IRI namespace the graph uses, or "to_be_confirmed" while the research is not done.
-      example_id:
-        description: One example identifier in this graph, if known.
-      representation:
-        description: How the identifier is written in this graph, for example as a full IRI, a code, or a label.
 
   Evidence:
     description: What was checked, so a reviewer can repeat it.
@@ -100,15 +98,6 @@ classes:
     slot_usage:
       summary:
         required: true
-        description: One or two sentences saying what was checked and what it showed.
-      queries:
-        multivalued: true
-        description: Queries run, or a pointer to where they live.
-      counts:
-        multivalued: true
-        description: Counts observed, with the date they were read.
-      source:
-        description: Where the evidence came from, for example a computed map run, a live query, or a catalog entry.
 
   FailedMatch:
     description: A join that was tried and did not work.
@@ -119,15 +108,213 @@ classes:
     slot_usage:
       graphs:
         required: true
-        multivalued: true
+        range: string
       attempted_identifier:
         required: true
       reason:
         required: true
-        description: Why it did not work, in one sentence.
+
+  ConnectionMap:
+    description: >-
+      What the pinned evidence in data/ says about one pair and one
+      identifier scheme. The validator recomputes every slot except
+      note from data/ and fails on any difference.
+    slots:
+      - graphs
+      - scheme
+      - finding
+      - catalog
+      - computed
+      - november
+      - live_witness
+      - note
+    slot_usage:
+      graphs:
+        range: string
+        description: The pair; required only when the record names more than two graphs.
+      scheme:
+        required: true
+      finding:
+        required: true
+      catalog:
+        required: true
+      computed:
+        required: true
+
+  CatalogEvidence:
+    description: What the MCP-OKN crosswalk catalog says about the pair.
+    slots:
+      - snapshot
+      - entries
+      - other_entries_for_pair
+      - tool_status
+      - refusal_basis
+    slot_usage:
+      snapshot:
+        required: true
+
+  CatalogEntry:
+    description: One catalog entry for this pair and scheme.
+    slots:
+      - id
+      - verified_count
+      - skeleton_verified
+    slot_usage:
+      id:
+        required: true
+        pattern: ".+"
+
+  ComputedEvidence:
+    description: The computed connection map's direct overlap.
+    slots:
+      - snapshot
+      - shared_keys
+    slot_usage:
+      snapshot:
+        required: true
+
+  NovemberEvidence:
+    description: The November re-extraction's overlap.
+    slots:
+      - snapshot
+      - raw_exact_keys
+      - canonical_direct_keys
+    slot_usage:
+      snapshot:
+        required: true
+
+  LiveWitness:
+    description: One shared key checked live in both graphs.
+    slots:
+      - snapshot
+      - sample_key
+      - result
+    slot_usage:
+      snapshot:
+        required: true
+
+slots:
+  id:
+    identifier: true
+    description: A stable identifier.
+  title:
+    description: One line saying what the problem is.
+  problem_type:
+    range: ProblemType
+    description: The kind of connection problem.
+  identifier_type:
+    description: The kind of identifier, for example state identifier.
+  graphs:
+    multivalued: true
+    description: The graphs involved.
+  proposed_standard_namespace:
+    description: The namespace proposed as the standard, or "to_be_confirmed" while the research is not done.
+  evidence:
+    range: Evidence
+    description: What was checked, so a reviewer can repeat it.
+  connection_map:
+    range: ConnectionMap
+    multivalued: true
+    inlined_as_list: true
+    description: What the crosswalk catalog and the computed connection map say about the pair, one block per scheme.
+  failed_matches:
+    range: FailedMatch
+    description: Joins that were tried and did not work, kept so nobody retries them blindly.
+    multivalued: true
+    inlined_as_list: true
+  status:
+    range: RecordStatus
+    description: Where the record stands in review.
+  reviewer:
+    description: Who reviewed it, once it has been reviewed. Required when status is accepted or rejected.
+  created:
+    range: date
+    description: Date the record was drafted, YYYY-MM-DD.
+  notes:
+    description: Anything else a reviewer needs to know.
+  graph:
+    description: The graph's FRINK shortname, as in https://purl.org/okn/frink/kg/{graph}.
+  namespace:
+    description: >-
+      The IRI namespace the graph uses; "to_be_confirmed" while the
+      research is not done; or "none" when the evidence shows the
+      graph has no IRI for this identifier (for example, it holds only
+      a label). A namespace must appear in the pinned evidence for that
+      graph, or in a file under evidence/<record id>/.
+  example_id:
+    description: One example identifier in this graph, if known. Starts with the namespace.
+  representation:
+    description: How the identifier is written in this graph.
+  summary:
+    description: One or two sentences saying what was checked and what it showed.
+  queries:
+    multivalued: true
+    description: Queries run, as repository paths that exist (data/ or evidence/).
+  counts:
+    multivalued: true
+    description: Counts observed, each with its snapshot or date.
+  source:
+    description: Where the evidence came from.
+  attempted_identifier:
+    description: The identifier the failed join tried.
+  reason:
+    description: Why it did not work, in one sentence.
+  scheme:
+    description: The connection-map identifier scheme, for example state_FIPS.
+  finding:
+    range: Finding
+    description: What the catalog and the computed map together say about the pair.
+  catalog:
+    range: CatalogEvidence
+    description: What the crosswalk catalog says.
+  computed:
+    range: ComputedEvidence
+    description: What the computed connection map says.
+  november:
+    range: NovemberEvidence
+    description: Absent or null when the November re-extraction has no row for this pair.
+  live_witness:
+    range: LiveWitness
+    description: Present only when the live audit checked this route.
+  note:
+    description: Free text for the reviewer. The only connection_map slot the validator does not recompute.
+  snapshot:
+    description: Id of a pinned snapshot listed in data/sources.json.
+  entries:
+    range: CatalogEntry
+    multivalued: true
+    inlined_as_list: true
+    description: Catalog entries for this pair and this scheme. Empty means none.
+  other_entries_for_pair:
+    multivalued: true
+    description: Catalog entry ids for this pair on other schemes.
+  tool_status:
+    description: The catalog join tool's status for the pair, when the live audit recorded it.
+  refusal_basis:
+    description: Why the tool refuses the pair (pair_specific or single_graph_inherited).
+  verified_count:
+    range: integer
+    description: The catalog's verified count for the entry.
+  skeleton_verified:
+    range: boolean
+    description: Whether the catalog marks the entry's count query as verified.
+  shared_keys:
+    range: integer
+    description: Distinct shared canonical keys, or null when none.
+  raw_exact_keys:
+    range: integer
+    description: Keys shared as raw values, before canonicalisation.
+  canonical_direct_keys:
+    range: integer
+    description: Keys shared after canonicalisation.
+  sample_key:
+    description: The canonical key checked live, for example state_FIPS:01.
+  result:
+    description: The live result for the two sides, for example found+found.
 
 enums:
   ProblemType:
+    description: Kinds of connection problem.
     permissible_values:
       different_namespaces:
         description: The graphs use different namespaces for the same thing.
@@ -139,8 +326,20 @@ enums:
         description: A join was tried and failed.
       other:
   RecordStatus:
+    description: Review states of a record.
     permissible_values:
       open:
       under_review:
       accepted:
       rejected:
+  Finding:
+    description: What the pinned evidence says about a pair.
+    permissible_values:
+      cataloged:
+        description: The catalog has an entry for this scheme and the computed map finds shared keys.
+      uncataloged_route:
+        description: The computed map finds shared keys, but the catalog has no entry for this scheme.
+      catalog_only:
+        description: The catalog has an entry, but the computed map finds no shared identifier keys.
+      no_evidence:
+        description: Neither the catalog nor the computed map has anything for this pair and scheme.

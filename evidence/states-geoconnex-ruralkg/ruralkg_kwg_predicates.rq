@@ -1,0 +1,16 @@
+# Step 2 of 2: which RuralKG predicates point at KWG resource IRIs, and
+# do any of those objects look like states (administrativeRegion.USA.NN)?
+# Object role only (KGF counts 3,303 KWG IRIs as objects). One pass over
+# RuralKG (~885k triples); the REGEX runs only on rows that already
+# passed the namespace prefix check. Catalog entry K2 says counties are
+# reached through http://sail.ua.edu/ruralkg/settlementtype/censusCounty.
+# Run with (allow longer than the default if needed):
+#   python3 scripts/kgf_live.py sparql evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.rq --timeout 180
+SELECT ?p (COUNT(DISTINCT ?r) AS ?n) (COUNT(DISTINCT ?state) AS ?state_shaped) (SAMPLE(?r) AS ?example)
+WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/ruralkg> { ?s ?p ?r . }
+  FILTER(isIRI(?r) && STRSTARTS(STR(?r), "http://stko-kwg.geog.ucsb.edu/lod/resource/"))
+  BIND(IF(REGEX(STR(?r), "administrativeRegion[.]USA[.][0-9]{2}$"), ?r, ?unbound) AS ?state)
+}
+GROUP BY ?p
+ORDER BY DESC(?n)

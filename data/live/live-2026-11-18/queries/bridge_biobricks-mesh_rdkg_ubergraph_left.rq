@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-mesh> { ?v1 <http://id.nlm.nih.gov/mesh/vocab#registryNumber> ?k0 . } FILTER(STR(?k0) = "1317-60-8") } LIMIT 1

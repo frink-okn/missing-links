@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/prokn> { ?k0 a <http://purl.uniprot.org/core/Gene> . } FILTER(STR(?k0) = "https://www.ensembl.org/id/ENSG00000112116") } LIMIT 1

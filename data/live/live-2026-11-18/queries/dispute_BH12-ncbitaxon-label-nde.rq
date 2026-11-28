@@ -1,0 +1,8 @@
+SELECT (COUNT(DISTINCT ?taxon) AS ?n) WHERE {
+  { SELECT DISTINCT ?taxon WHERE {
+    GRAPH <https://purl.org/okn/frink/kg/nde> { ?s <http://schema.org/species> ?o . FILTER(CONTAINS(STR(?o),'/taxonomy/')) }
+    BIND(IRI(CONCAT('http://purl.obolibrary.org/obo/NCBITaxon_',REPLACE(STR(?o),'^.*/taxonomy/([0-9]+).*$','$1'))) AS ?taxon)
+  } }
+  GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?taxon <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh <http://www.w3.org/2000/01/rdf-schema#label> ?name . }
+}

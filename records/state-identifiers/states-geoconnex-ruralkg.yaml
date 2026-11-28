@@ -1,36 +1,82 @@
 id: states-geoconnex-ruralkg
-title: Whether GeoConnex and RuralKG can join on US states is not yet established
-problem_type: other
+title: "RuralKG holds the same 56 state codes as GeoConnex, but neither the catalog nor the connection map knows RuralKG has states"
+problem_type: missing_join
 identifier_type: state identifier
 graphs:
   - graph: geoconnex
-    namespace: to_be_confirmed
-    example_id: to_be_confirmed
-    representation: object of http://gnis-ld.org/lod/gnis/ontology/state, value ending /states/NN, canonicalised to the KWG IRI for the same state
+    namespace: https://geoconnex.us/ref/states/
+    example_id: https://geoconnex.us/ref/states/01
+    representation: "object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)"
   - graph: ruralkg
-    namespace: to_be_confirmed
-    example_id: to_be_confirmed
-    representation: to_be_confirmed
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "object of https://schema.org/containedInPlace, a KWG administrativeRegion.USA.{FIPS2} IRI with no rdf:type in RuralKG (live, 2026-11-28)"
 proposed_standard_namespace: to_be_confirmed
 evidence:
   summary: >
-    GeoConnex states are partly verified from the saved runs, but
-    RuralKG has no state_FIPS endpoint in the saved ablation at
-    all, so the saved runs do not establish whether RuralKG
-    represents US states at all, or under what predicate. The
-    county overlap below is county evidence, not state evidence,
-    and must not be read as a state join.
+    RuralKG does hold US states, and nothing in the federation's
+    evidence knew it. A live query on 2026-11-28 found 56 KWG state
+    IRIs (administrativeRegion.USA.NN) as objects of
+    schema:containedInPlace in RuralKG, beside its counties. The
+    catalog has no entry for this pair on any scheme, and the computed
+    map never looked, because it only reads the patterns catalog
+    entries point at (for RuralKG, censusCounty, which holds counties
+    only). RuralKG's 56 state codes are exactly GeoConnex's 56 (50
+    states, DC and five territories). GeoConnex writes them as
+    geoconnex.us reference IRIs and RuralKG as KWG IRIs, so the join
+    needs the FIPS extraction used by catalog L3. A first live join
+    count failed (HTTP 500, out of memory); a cheaper query that
+    drives from RuralKG's side is in evidence/.
   queries:
-    - "live_catalog_2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_left.rq"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_state_codes.csv"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.rq"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_kwg_predicates.csv"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.rq"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_kwg_types.csv"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_kwg_state_iris.rq"
+    - "evidence/states-geoconnex-ruralkg/ruralkg_state_codes.rq"
+    - "evidence/states-geoconnex-ruralkg/live_log.jsonl"
+    - "evidence/states-geoconnex-ruralkg/witness_state_fips_count_v2.rq"
+    - "evidence/states-geoconnex-ruralkg/witness_state_fips_count.rq"
   counts:
-    - "County FIPS overlap, GeoConnex x RuralKG: 3,222 shared counties, from the October 2026 connection-map run"
-    - "RuralKG endpoints in the saved ablation: county_FIPS 3,234, ZIP5 5,420, DrugBank 7, one untyped pattern, no state_FIPS"
-  source: "NewAnalysis.zip, ablation_release_2026-11-19/endpoint_status_change.csv and pair_scheme_coverage.csv; connection-map run, October 2026"
+    - "Live, 2026-11-28: RuralKG's 56 state codes (ruralkg_state_codes.csv): 01-56 less the unused codes, plus 60, 66, 69, 72, 78"
+    - "Live, 2026-11-28: schema:containedInPlace has 3,268 distinct KWG objects, 56 of them state IRIs; settlementtype:censusCounty has 3,234, none of them states (ruralkg_kwg_predicates.csv)"
+    - "Live, 2026-11-28: no RuralKG KWG IRI has an rdf:type (ruralkg_kwg_types.csv, header only)"
+    - "RuralKG endpoints in the saved runs: county_FIPS 3,234, ZIP5 5,420 (two endpoints), DrugBank 7, one untyped pattern, no state_FIPS (ablation-2026-11-19)"
+    - "KGF namespace inventory: 3,309 RuralKG IRIs in http://stko-kwg.geog.ucsb.edu/lod/resource/ (map-2026-10-15c releases)"
+    - "Shared state codes, by comparing RuralKG's live list with GeoConnex's codes in map-2026-10-15c: 56 of 56 (a list comparison, not a live join)"
+    - "Live join count, 2026-11-28: failed, HTTP 500 (the endpoint ran out of memory); v2 query not yet run"
+    - "County FIPS, GeoConnex x RuralKG: 3,222 shared (map-2026-10-15c; November raw 3,222, canonical 3,222). County evidence, not state evidence"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: no_evidence
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries: []
+      other_entries_for_pair: []
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: null
+    november: null
+    note: >
+      no_evidence describes the pinned snapshots only. The live query of
+      2026-11-28 (evidence/states-geoconnex-
+      ruralkg/ruralkg_kwg_predicates.csv) shows RuralKG holds 56 KWG
+      state IRIs; the next connection-map run should extract
+      schema:containedInPlace for RuralKG.
 failed_matches: []
 status: open
-created: 2026-11-21
+created: "2026-11-21"
 notes: >
-  Fill the RuralKG fields only from a live query that finds a
-  state representation. If no such query finds one, record that
-  explicitly, with the query that was tried, rather than assuming
-  RuralKG represents states.
+  This is a missing link that the connection map cannot see by
+  construction: it only extracts identifiers from patterns the
+  catalog already names, so a graph's other identifier-bearing
+  predicates stay invisible until someone looks. KGF's inventory
+  hinted at it: 3,309 RuralKG IRIs in the KWG namespace against
+  3,234 counties. RuralKG's 56 codes also contain all of SPOKE-OKN's
+  52 and SOCKG's 18, so RuralKG x SPOKE-OKN and RuralKG x SOCKG are
+  likely further uncataloged state routes, not yet recorded.
+  Counties are a separate question: GeoConnex and RuralKG share
+  3,222 counties with no catalog entry for the pair at all, which is
+  a county-level missing link for a later record.

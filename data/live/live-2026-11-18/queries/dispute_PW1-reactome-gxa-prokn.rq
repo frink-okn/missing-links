@@ -1,0 +1,7 @@
+SELECT (COUNT(DISTINCT ?proknReact) AS ?n) WHERE {
+  { SELECT DISTINCT ?proknReact WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/gene-expression-atlas-okn> { ?s <http://purl.org/okn/wobd/enrichment_source> "GXA:Reactome" ; <https://w3id.org/biolink/vocab/object> ?gxaReact . FILTER(CONTAINS(STR(?gxaReact),'R-HSA-')) }
+      BIND(IRI(CONCAT('https://identifiers.org/reactome/',REPLACE(STR(?gxaReact),'^.*/detail/',''))) AS ?proknReact)
+  } }
+  GRAPH <https://purl.org/okn/frink/kg/prokn> { ?prot <https://w3id.org/biolink/vocab/participates_in> ?proknReact . }
+}

@@ -1,0 +1,2 @@
+
+SELECT ?k0 ?k1 WHERE { GRAPH <https://purl.org/okn/frink/kg/wikidata> { ?v1 <http://www.wikidata.org/prop/direct/P351> ?k0 ; <http://www.wikidata.org/prop/direct/P594> ?v2 . } BIND(IRI(CONCAT('https://www.ensembl.org/id/', ?v2)) AS ?k1) FILTER(STRENDS(STR(?k0), "100005148") && STRENDS(STR(?k1), "ENSDARG00000067976")) } LIMIT 50

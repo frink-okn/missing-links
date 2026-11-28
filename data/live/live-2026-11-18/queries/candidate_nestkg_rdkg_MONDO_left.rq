@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/nestkg> { ?v1 <https://w3id.org/biolink/vocab/object> ?k0 . } FILTER(STR(?k0) = "http://purl.obolibrary.org/obo/MONDO_0000553") } LIMIT 1

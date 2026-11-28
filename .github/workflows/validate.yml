@@ -1,12 +1,47 @@
-name: Validate records
+name: Validate
+
+# Runs on every pull request and on every push to main.
+# Nothing here calls a language model, reaches the federation, or
+# accepts, rejects, merges or changes a record. It only checks.
+#
+#   tests    - the unit tests (standard library unittest; the live
+#              client is tested against a local stand-in server)
+#   records  - every record against the schema shape and against the
+#              pinned evidence in data/; LinkML validation of every
+#              record; and that the committed views in docs/ are up
+#              to date with the records
+#   skills   - every agent skill under .claude/skills/: front matter,
+#              paths, commands, and its offline example commands run
 
 on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  validate:
+  tests:
+    name: Unit tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install PyYAML
+        run: pip install pyyaml
+      - name: Run the tests
+        run: python3 -m unittest discover -s tests -v
+
+  records:
+    name: Validate records and views
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -15,7 +50,39 @@ jobs:
           python-version: "3.12"
       - name: Install PyYAML
         run: pip install pyyaml
-      - name: Validate records
+      - name: Validate records against the schema and the pinned evidence
         run: python3 scripts/validate_records.py
-      - name: Build views (check only, do not publish)
-        run: python3 scripts/build_views.py --out /tmp/missing-links-views
+      - name: Check the committed views are up to date
+        run: |
+          python3 scripts/build_views.py --out /tmp/views
+          if ! diff -r -x LOCAL_TEST.md docs /tmp/views; then
+            echo "::error::docs/ is out of date. Run: python3 scripts/build_views.py, and commit docs/."
+            exit 1
+          fi
+      - name: Install LinkML
+        run: pip install "linkml>=1.9,<2"
+      - name: Lint the schema
+        run: linkml-lint schema/missing_link.yaml
+      - name: Validate every record with LinkML
+        run: |
+          find records -name '*.yaml' -print0 | sort -z | \
+            xargs -0 linkml-validate -s schema/missing_link.yaml -C MissingLinkRecord
+      - name: Check LinkML rejects a bad record
+        run: |
+          if linkml-validate -s schema/missing_link.yaml -C MissingLinkRecord tests/fixtures/bad_record_linkml.yaml; then
+            echo "::error::LinkML accepted tests/fixtures/bad_record_linkml.yaml, which must fail."
+            exit 1
+          fi
+
+  skills:
+    name: Validate agent skills
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PyYAML
+        run: pip install pyyaml
+      - name: Validate skills and run their offline examples
+        run: python3 scripts/validate_skills.py

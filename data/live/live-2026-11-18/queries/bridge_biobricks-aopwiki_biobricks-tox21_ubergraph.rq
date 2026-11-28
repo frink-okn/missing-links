@@ -1,0 +1,2 @@
+
+SELECT ?k0 ?k1 WHERE { GRAPH <https://purl.org/okn/frink/kg/ubergraph> { ?k0 <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?v1 . FILTER(STRSTARTS(STR(?v1),'cas:')) } BIND(IRI(CONCAT('http://identifiers.org/cas/',SUBSTR(STR(?v1),5))) AS ?k1) FILTER(STRENDS(STR(?k0), "100246") && STRENDS(STR(?k1), "70458-96-7")) } LIMIT 50

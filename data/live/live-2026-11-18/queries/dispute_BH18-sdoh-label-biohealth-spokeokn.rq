@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?s) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?s a <https://purl.org/okn/frink/kg/spoke-okn/schema/SDoH> ; <http://www.w3.org/2000/01/rdf-schema#label> ?sl . }
+  BIND(IF(CONTAINS(?sl,' ('), STRBEFORE(?sl,' ('), STR(?sl)) AS ?clean)
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh <http://www.w3.org/2000/01/rdf-schema#label> ?clean . }
+}

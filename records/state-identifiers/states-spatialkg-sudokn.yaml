@@ -1,0 +1,52 @@
+id: states-spatialkg-sudokn
+title: "SUDOKN has no state identifier: it joins SpatialKG on 51 states by exact state-name label only"
+problem_type: other
+identifier_type: state identifier
+graphs:
+  - graph: spatialkg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS"
+  - graph: sudokn
+    namespace: none
+    example_id: to_be_confirmed
+    representation: "no state IRI or FIPS; the state is a free-text rdfs:label reached by SUDOKN:locatedInState (catalog SU1)"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    Catalog entry SU1 joins the pair on 51 states, and its skeleton
+    query returned 51 live on 2026-11-19. But SUDOKN holds no state
+    IRI or FIPS code: the join matches SUDOKN's free-text state label
+    to SpatialKG's rdfs:label. The computed map therefore finds no
+    shared identifier keys, which is why the finding is catalog_only.
+  queries:
+    - "data/live/live-2026-11-18/queries/dispute_SU1-state-sudokn-spatialkg.rq"
+  counts:
+    - "Catalog SU1 verified_count: 51 (catalog-2026-11-18, verified_on 2026-11-09)"
+    - "SU1 skeleton query re-run live: 51 (live-2026-11-18, logged 2026-11-19T01:06Z)"
+    - "Computed map: no state_FIPS keys for SUDOKN; its state endpoint returns 938 label values (map-2026-10-15c, ablation-2026-11-19)"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: catalog_only
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries:
+        - id: SU1-state-sudokn-spatialkg
+          verified_count: 51
+          skeleton_verified: true
+      other_entries_for_pair: [SU2-s2computed-sudokn-spatialkg]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: null
+    november: null
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  A label join is weaker than an identifier join: it depends on
+  exact spelling, and non-US regions drop out. SU1's hinge note says
+  the 51 regions are "50 states + DC/PR", but SpatialKG's 51 state
+  codes in map-2026-10-15c include DC and not Puerto Rico; the note
+  may need correcting. The fix on SUDOKN's side would be to carry
+  the FIPS code or a KWG state IRI.

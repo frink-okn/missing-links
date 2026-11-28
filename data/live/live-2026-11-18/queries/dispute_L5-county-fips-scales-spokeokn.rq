@@ -1,0 +1,7 @@
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (COUNT(DISTINCT ?fips) AS ?n) WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/scales> { ?x <http://schemas.scales-okn.org/rdf/scales#IdbCounty> ?c . FILTER(?c != 88888) }
+  BIND(REPLACE(CONCAT('00000',STR(xsd:integer(?c))),'^.*(.{5})$','$1') AS ?fips)
+  BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/',?fips)) AS ?loc)
+  GRAPH <https://purl.org/okn/frink/kg/spoke-okn> { ?loc ?p ?o . }
+}

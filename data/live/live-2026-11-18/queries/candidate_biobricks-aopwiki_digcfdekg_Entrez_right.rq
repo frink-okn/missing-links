@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/digcfdekg> { ?k0 ?v1 ?v2 } FILTER(STR(?k0) = "http://www.ncbi.nlm.nih.gov/gene/100037417") } LIMIT 1

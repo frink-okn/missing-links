@@ -1,38 +1,65 @@
 id: states-geoconnex-spatialkg
-title: GeoConnex and SpatialKG join on states only after canonicalisation to a shared form
+title: "GeoConnex and SpatialKG join on states only after rewriting GeoConnex's reference IRI to the KWG form"
 problem_type: different_namespaces
 identifier_type: state identifier
 graphs:
   - graph: geoconnex
-    namespace: to_be_confirmed
-    example_id: to_be_confirmed
-    representation: object of http://gnis-ld.org/lod/gnis/ontology/state, value ending /states/NN, canonicalised to the KWG IRI for the same state
+    namespace: https://geoconnex.us/ref/states/
+    example_id: https://geoconnex.us/ref/states/01
+    representation: "object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)"
   - graph: spatialkg
     namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
     example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
-    representation: instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1 with http://stko-kwg.geog.ucsb.edu/lod/ontology/hasFIPS
+    representation: "node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS"
 proposed_standard_namespace: to_be_confirmed
 evidence:
   summary: >
-    Corrected from the saved runs. This pair does join on states.
-    Catalog entry L3-state-fips-geoconnex-spatialkg, state_FIPS,
-    records 51 shared keys, reproduced 51/51. The problem is
-    narrower than a missing join. The two graphs use different
-    native forms, GeoConnex GNIS /states/NN against SpatialKG
-    native KWG IRI, and they join only after canonicalisation
-    to the KWG form.
+    The pair joins on states. Catalog entry L3 (verified 2026-11-09)
+    records 51 shared states, and the computed map and the November
+    re-extraction both find 51. The two graphs write a state
+    differently: GeoConnex as a geoconnex.us reference IRI, SpatialKG
+    as a KWG administrative-region IRI, so the join works only after
+    extracting the 2-digit FIPS. GeoConnex also covers five
+    territories that SpatialKG does not (60, 66, 69, 72, 78).
   queries:
-    - "live_catalog_2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_left.rq"
-    - "live_catalog_2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_right.rq"
+    - "evidence/states-geoconnex-spatialkg/catalog_L3-state-fips-geoconnex-spatialkg.rq"
+    - "evidence/states-geoconnex-spatialkg/kgf_summary_geoconnex.json"
   counts:
-    - "State FIPS overlap, GeoConnex x SpatialKG: 51 shared keys, reproduced 51/51, catalog L3-state-fips-geoconnex-spatialkg"
-  source: "NewAnalysis.zip, baseline_2026-11-18/corrected_crosswalk_baseline.csv and ablation_release_2026-11-19/pair_scheme_coverage.csv"
+    - "Catalog L3 verified_count: 51 (catalog-2026-11-18, verified_on 2026-11-09); its skeleton query was not re-run by us"
+    - "Computed map, shared state keys: 51 (map-2026-10-15c)"
+    - "November re-extraction: raw exact 51, canonical 51 (ablation-2026-11-19)"
+    - "State codes per graph (map-2026-10-15c keys): GeoConnex 56, SpatialKG 51; only in GeoConnex: 60, 66, 69, 72, 78"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: cataloged
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries:
+        - id: L3-state-fips-geoconnex-spatialkg
+          verified_count: 51
+          skeleton_verified: true
+      other_entries_for_pair: [L1-county-fips-geoconnex-spatialkg]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 51
+    november:
+      snapshot: ablation-2026-11-19
+      raw_exact_keys: 51
+      canonical_direct_keys: 51
 failed_matches: []
 status: open
-created: 2026-11-21
+created: "2026-11-21"
 notes: >
-  The KWG namespace is the de facto canonical form the connection
-  map already uses for both graphs, and SpatialKG uses it natively.
-  It is a candidate for the proposed standard only. It stays
-  to_be_confirmed until GeoConnex full native IRI is known from a
-  live query and Jim and Patrick agree the standard.
+  Corrected 2026-11-27. The earlier draft cited
+  candidate_geoconnex_sockg_state_FIPS_*.rq as evidence; those
+  queries are a GeoConnex x SOCKG witness and are now cited by
+  states-geoconnex-sockg. GeoConnex's namespace is taken from
+  catalog L3's key_namespace and agrees with the GNIS /states/NN
+  pattern the map extracts. KGF's summary of GeoConnex v0.0.4,
+  checked 2026-11-28, lists https://geoconnex.us/ with 4,179,518
+  IRIs, the base that path sits under; the /ref/states/ path itself
+  has not been listed live. The KWG namespace is the de facto
+  canonical form the connection map already uses, and SpatialKG and
+  SOCKG use it natively; it is a candidate for the proposed standard
+  only, until the maintainers agree one.

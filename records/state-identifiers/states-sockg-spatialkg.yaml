@@ -1,0 +1,58 @@
+id: states-sockg-spatialkg
+title: "SOCKG and SpatialKG use the same KWG state IRI for 18 states, but the catalog has no state entry for the pair"
+problem_type: missing_join
+identifier_type: state identifier
+graphs:
+  - graph: sockg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI in the KWG form, instance of kwg-ont:AdministrativeRegion_1 (catalog K5, H2)"
+  - graph: spatialkg
+    namespace: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.
+    example_id: http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01
+    representation: "node IRI, instance of http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1, with kwg-ont:hasFIPS"
+proposed_standard_namespace: to_be_confirmed
+evidence:
+  summary: >
+    Both graphs write a state as the same KWG administrative-region
+    IRI. The computed map finds 18 shared states, and the November re-
+    extraction finds 18 raw exact matches, so no rewrite is needed.
+    The catalog links this pair on S2 cells (H1) and counties (H2),
+    but has no state entry. A live count on 2026-11-28 returned 18,
+    the same as the October key sets.
+  queries:
+    - "evidence/states-sockg-spatialkg/witness_state_fips_count.rq"
+    - "evidence/states-sockg-spatialkg/witness_state_fips_count.csv"
+    - "evidence/states-sockg-spatialkg/live_log.jsonl"
+  counts:
+    - "Live count of shared KWG state IRIs: 18 (2026-11-28T02:44Z, federation SPARQL endpoint, 0.3 s)"
+    - "Computed map, shared state keys: 18 (map-2026-10-15c)"
+    - "November re-extraction: raw exact 18, canonical 18 (ablation-2026-11-19)"
+    - "State codes per graph (map-2026-10-15c keys): SOCKG 18, SpatialKG 51; all 18 SOCKG states are in SpatialKG"
+    - "Catalog entries for the pair on other schemes: H1 (S2_L13), H2 (KWG county)"
+  source: "Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18"
+connection_map:
+  - scheme: state_FIPS
+    finding: uncataloged_route
+    catalog:
+      snapshot: catalog-2026-11-18
+      entries: []
+      other_entries_for_pair: [H1-s2, H2-county]
+    computed:
+      snapshot: map-2026-10-15c
+      shared_keys: 18
+    november:
+      snapshot: ablation-2026-11-19
+      raw_exact_keys: 18
+      canonical_direct_keys: 18
+failed_matches: []
+status: open
+created: "2026-11-27"
+notes: >
+  This pair already shares one namespace, which makes it the
+  simplest missing link found: only a catalog entry is missing, and
+  it is confirmed live (18 on 2026-11-28). Catalog K5 records about
+  36 SOCKG state nodes (verified_count_secondary), against 18
+  distinct state codes in the key set; SOCKG's county nodes appear
+  in two forms (KWG and Data Commons), which may explain it, but
+  that is not verified.

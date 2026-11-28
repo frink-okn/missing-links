@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?k0 a <https://w3id.org/biolink/vocab/Gene> . } FILTER(STR(?k0) = "http://identifiers.org/ensembl/ENSG00000000005") } LIMIT 1

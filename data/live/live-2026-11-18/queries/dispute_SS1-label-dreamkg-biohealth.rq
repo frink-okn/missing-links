@@ -1,0 +1,7 @@
+SELECT (COUNT(DISTINCT ?term) AS ?n) WHERE {
+  { SELECT DISTINCT ?term WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/dreamkg> { ?svc <http://schema.org/category> ?c .
+        FILTER(STRSTARTS(STR(?c),'https://purl.org/okn/frink/kg/dreamkg/category/audience/')) }
+      BIND(REPLACE(STRAFTER(STR(?c),'/category/audience/'),'([a-z])([A-Z])','$1 $2') AS ?term) } }
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh <http://www.w3.org/2000/01/rdf-schema#label> ?term . }
+}

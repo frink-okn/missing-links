@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { { SELECT DISTINCT ?v1 WHERE { GRAPH <https://purl.org/okn/frink/kg/sockg> { ?v2 a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . } BIND(REPLACE(STR(?v2),'^.*administrativeRegion[.]USA[.]([0-9]{2}).*$','$1') AS ?v1) FILTER(REGEX(?v1,'^[0-9]{2}$')) } } BIND(IRI(CONCAT('https://purl.org/okn/frink/kg/spoke-okn/location/', ?v1)) AS ?k0) FILTER(STR(?k0) = "https://purl.org/okn/frink/kg/spoke-okn/location/01") } LIMIT 1

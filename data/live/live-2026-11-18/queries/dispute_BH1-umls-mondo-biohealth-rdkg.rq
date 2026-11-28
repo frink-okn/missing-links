@@ -1,0 +1,14 @@
+# okn:prefilter
+SELECT (COUNT(DISTINCT ?cui) AS ?n) WHERE {
+  { SELECT DISTINCT ?cui WHERE {
+    GRAPH <https://purl.org/okn/frink/kg/ubergraph> {
+      ?mondo <http://www.geneontology.org/formats/oboInOwl#hasDbXref> ?x .
+      FILTER(STRSTARTS(STR(?mondo), 'http://purl.obolibrary.org/obo/MONDO_'))
+      FILTER(STRSTARTS(?x, 'UMLS:'))
+      BIND(STRAFTER(STR(?x), 'UMLS:') AS ?cui)
+    }
+    GRAPH <https://purl.org/okn/frink/kg/rdkg> { ?mondo ?p ?o . }
+  } }
+  BIND(IRI(CONCAT('https://biohealthkg.proto-okn.net/kg/node/', ?cui)) AS ?bh)
+  GRAPH <https://purl.org/okn/frink/kg/biohealth> { ?bh ?bp ?bo . }
+}

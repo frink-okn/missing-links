@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?ens) AS ?n) WHERE {
+  { SELECT DISTINCT ?lit WHERE { GRAPH <https://purl.org/okn/frink/kg/pankgraph> { ?s <http://www.w3.org/2000/01/rdf-schema#seeAlso> ?lit . FILTER(STRSTARTS(STR(?lit),'https://www.ensembl.org/id/ENSG')) } } }
+  BIND(IRI(STR(?lit)) AS ?ens)
+  GRAPH <https://purl.org/okn/frink/kg/prokn> { ?ens ?p ?o . }
+}

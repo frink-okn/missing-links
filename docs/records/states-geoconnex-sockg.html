@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>states-geoconnex-sockg — missing-links</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: #f2f2f2; }
+code { background: #f2f2f2; padding: 0.1rem 0.3rem; word-break: break-all; }
+pre { background: #f6f8fa; padding: 0.6rem; overflow-x: auto; font-size: 0.85rem; }
+a { color: #0b5cad; }
+td.cell a { display: block; }
+td.cell code { word-break: normal; overflow-wrap: normal; }
+.badge { display: inline-block; padding: 0 0.4rem; border-radius: 0.6rem; font-size: 0.8rem; border: 1px solid #999; white-space: nowrap; }
+.f-uncataloged_route { background: #fff1d6; border-color: #b7791f; }
+.f-cataloged { background: #e3f4e6; border-color: #2f7d3b; }
+.f-catalog_only { background: #e8eefb; border-color: #3a5ea8; }
+.f-no_evidence { background: #f0f0f0; border-color: #777; }
+.muted { color: #57606a; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.2rem 1rem; }
+dt { font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>missing-links</h1>
+<p><a href="../index.html">Records</a> · <a href="../matrix.html">Cross-graph matrix</a></p>
+<h2>states-geoconnex-sockg</h2>
+<p><strong>GeoConnex and SOCKG share 18 states but the catalog has no entry and its join tool refuses the pair</strong></p><dl><dt>Id</dt><dd><code>states-geoconnex-sockg</code></dd><dt>Status</dt><dd>open</dd><dt>Problem type</dt><dd>missing_join</dd><dt>Identifier</dt><dd>state identifier</dd><dt>Proposed standard</dt><dd><code>to_be_confirmed</code></dd><dt>Created</dt><dd>2026-11-27</dd><dt>Record file</dt><dd><a href="https://github.com/frink-okn/missing-links/blob/main/records/state-identifiers/states-geoconnex-sockg.yaml"><code>records/state-identifiers/states-geoconnex-sockg.yaml</code></a></dd></dl><h3>Graphs and what each uses</h3><table><tr><th>Graph</th><th>Namespace</th><th>Example</th><th>Representation</th><th>KGF release</th></tr><tr><td>geoconnex</td><td><code>https://geoconnex.us/ref/states/</code></td><td><code>https://geoconnex.us/ref/states/01</code></td><td>object of http://gnis-ld.org/lod/gnis/ontology/state, a reference IRI ending /states/{FIPS2} (catalog L3 key_namespace)</td><td>v0.0.4</td></tr><tr><td>sockg</td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.</code></td><td><code>http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01</code></td><td>node IRI in the KWG form, instance of kwg-ont:AdministrativeRegion_1 (catalog K5, H2)</td><td>v0.0.10</td></tr></table><h3>What the crosswalks and the connection map say</h3><table><tr><th>Pair</th><td>geoconnex × sockg</td></tr><tr><th>Scheme</th><td><code>state_FIPS</code></td></tr><tr><th>Finding</th><td><span class="badge f-uncataloged_route">missing from catalog</span> The computed map finds shared keys, but the catalog has no entry for this scheme.</td></tr><tr><th>Catalog entries for this scheme</th><td><strong>none</strong></td></tr><tr><th>Catalog entries on other schemes</th><td>none</td></tr><tr><th>Catalog join tool</th><td>known_non_join (single_graph_inherited)</td></tr><tr><th>Catalog snapshot</th><td><code>catalog-2026-11-18</code></td></tr><tr><th>Computed map, shared keys</th><td>18 <span class="muted">(map-2026-10-15c)</span></td></tr><tr><th>November re-extraction</th><td>raw exact 0, canonical 18 <span class="muted">(ablation-2026-11-19)</span></td></tr><tr><th>Live witness</th><td>state_FIPS:01: found+found <span class="muted">(live-2026-11-18)</span></td></tr><tr><th>Note</th><td>tool_status known_non_join comes from geoconnex&#x27;s single-graph notes in known_non_joins (S2 Level-13 and SAWGraph PWS reference IRIs); none of them concerns states.
+</td></tr></table><h3>Evidence</h3><p>The computed map finds 18 shared states, all of SOCKG&#x27;s states, and the November re-extraction finds the same 18 after canonicalisation (0 raw exact, because GeoConnex uses a geoconnex.us reference IRI and SOCKG the KWG IRI). A live witness on 2026-11-19 found state 01 in both graphs. The catalog has no entry for the pair, and its join tool reports known_non_join only by inheriting GeoConnex&#x27;s single-graph notes, which are about S2 cells and water-system IRIs, not states.
+</p><h4>Queries</h4><ul><li><a href="https://github.com/frink-okn/missing-links/blob/main/data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_left.rq"><code>data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_left.rq</code></a><details><summary>show</summary><pre>
+SELECT ?k0 WHERE { GRAPH &lt;https://purl.org/okn/frink/kg/geoconnex&gt; { ?v1 &lt;http://gnis-ld.org/lod/gnis/ontology/state&gt; ?v2 . } BIND(REPLACE(STR(?v2),&#x27;^.*/states/([0-9]{2}).*$&#x27;,&#x27;$1&#x27;) AS ?v3) BIND(IRI(CONCAT(&#x27;http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.&#x27;,?v3)) AS ?k0) FILTER(STR(?k0) = &quot;http://stko-kwg.geog.ucsb.edu/lod/resource/administrativeRegion.USA.01&quot;) } LIMIT 1
+</pre></details></li><li><a href="https://github.com/frink-okn/missing-links/blob/main/data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_right.rq"><code>data/live/live-2026-11-18/queries/candidate_geoconnex_sockg_state_FIPS_right.rq</code></a><details><summary>show</summary><pre>
+SELECT ?k0 WHERE { { SELECT DISTINCT ?v1 WHERE { GRAPH &lt;https://purl.org/okn/frink/kg/sockg&gt; { ?v2 a &lt;http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1&gt; . } BIND(REPLACE(STR(?v2),&#x27;^.*administrativeRegion[.]USA[.]([0-9]{2}).*$&#x27;,&#x27;$1&#x27;) AS ?v1) FILTER(REGEX(?v1,&#x27;^[0-9]{2}$&#x27;)) } } BIND(IRI(CONCAT(&#x27;https://purl.org/okn/frink/kg/spoke-okn/location/&#x27;, ?v1)) AS ?k0) FILTER(STR(?k0) = &quot;https://purl.org/okn/frink/kg/spoke-okn/location/01&quot;) } LIMIT 1
+</pre></details></li></ul><h4>Counts</h4><ul><li>Computed map, shared state keys: 18 (map-2026-10-15c)</li><li>November re-extraction: raw exact 0, canonical 18 (ablation-2026-11-19)</li><li>Live witness, sample state_FIPS:01: found in both graphs (live-2026-11-18, logged 2026-11-19T01:17Z as a retry of a 01:10Z attempt)</li><li>State codes per graph (map-2026-10-15c keys): GeoConnex 56, SOCKG 18; all 18 SOCKG states are in GeoConnex</li></ul><p class="muted">Source: Pinned in data/ (see data/sources.json): catalog-2026-11-18, map-2026-10-15c, ablation-2026-11-19, live-2026-11-18</p><h3>Failed matches</h3><p>None recorded.</p><h3>Notes</h3><p>The data supports the join; what is missing is the catalog entry, so an agent planning from the catalog will not join these graphs on states. The fix is a catalog entry, for example on the pattern of L3 and K5: extract the 2-digit FIPS from GeoConnex&#x27;s GNIS state object and from SOCKG&#x27;s KWG IRI, and intersect. The catalog&#x27;s own SU1 example question already names geoconnex and sockg as state_FIPS-keyed members. A full live count has not been run.
+</p>
+</body>
+</html>

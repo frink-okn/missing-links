@@ -1,0 +1,2 @@
+
+SELECT ?k0 WHERE { GRAPH <https://purl.org/okn/frink/kg/biobricks-aopwiki> { ?v1 <http://purl.org/dc/elements/1.1/identifier> ?k0 . FILTER(STRSTARTS(STR(?k0),'http://purl.obolibrary.org/obo/NCBITaxon_')) } FILTER(STR(?k0) = "http://purl.obolibrary.org/obo/NCBITaxon_33208") } LIMIT 1

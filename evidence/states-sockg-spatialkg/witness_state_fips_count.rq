@@ -1,0 +1,16 @@
+# SOCKG x SpatialKG on KWG state IRIs: how many states are shared?
+# Expected from the October key sets (map-2026-10-15c): 18. The November
+# re-extraction (ablation-2026-11-19) found 18 raw exact matches, so both
+# graphs already use the same KWG IRI. Run live 2026-11-28: 18 (see the .csv
+# and live_log.jsonl beside this file).
+# Drives from SOCKG's small typed side, as in catalog entry K5.
+# Run with:
+#   python3 scripts/kgf_live.py sparql evidence/states-sockg-spatialkg/witness_state_fips_count.rq
+SELECT (COUNT(DISTINCT ?reg) AS ?n) WHERE {
+  { SELECT DISTINCT ?reg WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/sockg> {
+        ?reg a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . }
+      FILTER(REGEX(STR(?reg), 'administrativeRegion[.]USA[.][0-9]{2}$')) } }
+  GRAPH <https://purl.org/okn/frink/kg/spatialkg> {
+    ?reg a <http://stko-kwg.geog.ucsb.edu/lod/ontology/AdministrativeRegion_1> . }
+}

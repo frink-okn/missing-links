@@ -1,0 +1,24 @@
+{
+ "graph": "geoconnex",
+ "kgf_version": "v0.0.4",
+ "checked_at": "2026-11-28T02:44:42.513870+00:00",
+ "url": "https://apps.okn.us/kgf/geoconnex/v/v0.0.4/summary",
+ "grep": "geoconnex.us",
+ "namespaces": [
+  {
+   "prefix": "geoconnex",
+   "namespace": "https://geoconnex.us/",
+   "distinct_iris": 4179518,
+   "subject": 3786996,
+   "object": 427771
+  },
+  {
+   "prefix": "geoconnex-nqhash",
+   "namespace": "https://docs.geoconnex.us/nqhash/",
+   "distinct_iris": 35542336,
+   "subject": 35542336,
+   "object": 35542336
+  }
+ ],
+ "recorded_from": "output of: python scripts/kgf_live.py summary geoconnex --grep geoconnex.us (run 2026-11-28, before --save existed)"
+}
